@@ -1,0 +1,250 @@
+# 👥 Sistema de RH — People Analytics com Machine Learning
+
+> Dashboard interativo para análise de recursos humanos com modelo de Machine Learning para previsão de turnover.
+
+![Python](https://img.shields.io/badge/Python-3.11+-blue?style=for-the-badge&logo=python)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.x-red?style=for-the-badge&logo=streamlit)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.x-green?style=for-the-badge&logo=fastapi)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange?style=for-the-badge&logo=scikitlearn)
+
+---
+
+##  Sobre o Projeto
+
+Este projeto é um sistema completo de **People Analytics** que permite analisar dados de funcionários, identificar setores problemáticos e prever quais colaboradores têm maior risco de desligamento usando Machine Learning.
+
+### Funcionalidades
+
+-  **Dashboard interativo** com KPIs e gráficos em tempo real
+-  **Análise de atestados** por setor, gênero e faixa etária
+-  **Análise de turnover** com evolução temporal e perfil de demissões
+-  **Previsão de risco de desligamento** via modelo de ML com 86% de ROC-AUC
+-  **API REST** para servir as previsões do modelo
+
+---
+
+##  Preview
+
+### Dashboard — Visão Geral
+> KPIs principais, distribuição por setor, gênero e faixa etária
+
+### Dashboard — Previsão IA
+> Formulário interativo com resultado de risco em tempo real
+
+---
+
+## Tecnologias Utilizadas
+
+| Tecnologia | Uso |
+|---|---|
+| Python 3.11+ | Linguagem principal |
+| Pandas / NumPy | Manipulação e análise de dados |
+| Faker | Geração de dados simulados realistas |
+| Scikit-learn | Machine Learning (Gradient Boosting) |
+| FastAPI | API REST para servir o modelo |
+| Streamlit | Dashboard interativo |
+| Plotly | Gráficos interativos |
+| Joblib | Serialização do modelo treinado |
+
+---
+
+## Estrutura do Projeto
+
+```
+sistema_rh/
+│
+├── data/
+│   ├── gerar_dados.py        # Script para gerar dados simulados
+│   ├── funcionarios.csv      # Base de funcionários (gerado)
+│   ├── atestados.csv         # Histórico de atestados (gerado)
+│   └── demissoes.csv         # Histórico de demissões (gerado)
+│
+├── models/
+│   ├── treinar_modelo.py     # Script de treinamento do modelo
+│   ├── modelo_turnover.pkl   # Modelo treinado (gerado)
+│   ├── le_genero.pkl         # Encoder de gênero (gerado)
+│   ├── le_setor.pkl          # Encoder de setor (gerado)
+│   ├── features.pkl          # Lista de features (gerado)
+│   ├── confusion_matrix.png  # Matriz de confusão (gerado)
+│   └── feature_importance.png# Importância das features (gerado)
+│
+├── app/
+│   ├── api.py                # API FastAPI
+│   └── dashboard.py          # Dashboard Streamlit
+│
+├── venv/                     # Ambiente virtual (não subir no GitHub)
+├── requirements.txt          # Dependências do projeto
+└── README.md                 # Este arquivo
+```
+
+---
+
+##  Como Rodar o Projeto
+
+### Pré-requisitos
+
+- Python 3.11 ou superior instalado
+- Git instalado
+
+### 1. Clonar o repositório
+
+```bash
+git clone https://github.com/SEU_USUARIO/sistema_rh.git
+cd sistema_rh
+```
+
+### 2. Criar e ativar o ambiente virtual
+
+```bash
+python -m venv venv
+```
+
+**Windows:**
+```bash
+venv\Scripts\activate
+```
+
+**Mac/Linux:**
+```bash
+source venv/bin/activate
+```
+
+### 3. Instalar as dependências
+
+```bash
+pip install -r requirements.txt
+```
+
+> Se não tiver o requirements.txt, instale manualmente:
+> ```bash
+> pip install pandas numpy faker scikit-learn matplotlib seaborn plotly streamlit fastapi uvicorn joblib xgboost
+> ```
+
+### 4. Gerar os dados simulados
+
+```bash
+python data/gerar_dados.py
+```
+
+Isso vai criar os 3 arquivos CSV dentro da pasta `data/`:
+- `funcionarios.csv` — 2000 funcionários simulados
+- `atestados.csv` — histórico de atestados médicos
+- `demissoes.csv` — histórico de desligamentos
+
+### 5. Treinar o modelo de Machine Learning
+
+```bash
+python models/treinar_modelo.py
+```
+
+Isso vai treinar o modelo e salvar os arquivos `.pkl` na pasta `models/`.
+
+Resultado esperado:
+```
+ROC-AUC: ~0.86
+Acurácia: ~78%
+```
+
+### 6. Iniciar a API (Terminal 1)
+
+```bash
+uvicorn app.api:app --reload --port 8000
+```
+
+Confirme que está funcionando acessando: http://localhost:8000
+
+Deve aparecer: `{"status": "API funcionando!"}`
+
+> Para ver a documentação interativa da API: http://localhost:8000/docs
+
+### 7. Iniciar o Dashboard (Terminal 2)
+
+Abra um **segundo terminal**, ative o ambiente virtual novamente e rode:
+
+```bash
+streamlit run app/dashboard.py
+```
+
+O dashboard vai abrir automaticamente em: http://localhost:8501
+
+---
+
+## Resultados do Modelo
+
+| Métrica | Valor |
+|---|---|
+| ROC-AUC | **0.86** |
+| Acurácia | **78%** |
+| Recall (Demitido) | **83%** |
+| Algoritmo | Gradient Boosting |
+
+### Features utilizadas
+
+| Feature | Descrição |
+|---|---|
+| idade | Idade do funcionário |
+| genero | Gênero (M/F) |
+| setor | Setor da empresa |
+| salario | Salário mensal |
+| tempo_empresa | Dias de empresa |
+| n_atestados | Número de atestados |
+| total_dias_atestado | Total de dias afastado |
+| media_dias_atestado | Média de dias por atestado |
+| taxa_atestado | Atestados por mês de trabalho |
+| jovem | Flag: idade menor que 26 anos |
+| salario_baixo | Flag: salário menor que R$2.500 |
+| tempo_curto | Flag: menos de 1 ano de empresa |
+
+### Exemplo de previsão
+
+**Perfil de alto risco:**
+```json
+{
+  "idade": 19,
+  "genero": "M",
+  "setor": "Manutenção",
+  "salario": 1500,
+  "tempo_empresa": 90,
+  "n_atestados": 25,
+  "total_dias_atestado": 60
+}
+```
+Resultado: 🔴 **Risco Alto — 84%**
+
+**Perfil de baixo risco:**
+```json
+{
+  "idade": 45,
+  "genero": "F",
+  "setor": "RH",
+  "salario": 7000,
+  "tempo_empresa": 2000,
+  "n_atestados": 1,
+  "total_dias_atestado": 2
+}
+```
+Resultado: 🟢 **Risco Baixo — 14%**
+
+---
+
+## Ordem de Execução (Resumo)
+
+```
+1. Ativar venv
+2. python data/gerar_dados.py
+3. python models/treinar_modelo.py
+4. Terminal 1: uvicorn app.api:app --reload
+5. Terminal 2: streamlit run app/dashboard.py
+6. Acessar: http://localhost:8501
+```
+
+---
+
+## Melhorias Futuras
+
+- [ ] Conectar a banco de dados real (PostgreSQL)
+- [ ] Adicionar SHAP values para explicabilidade do modelo
+- [ ] Implementar clustering de perfis de funcionários (K-Means)
+- [ ] Deploy na nuvem (Streamlit Cloud ou Railway)
+- [ ] Relatório PDF automático com os dados do dashboard
+- [ ] Autenticação de usuários no dashboard

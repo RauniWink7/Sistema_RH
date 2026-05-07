@@ -1,0 +1,2001 @@
+id,nome,genero,idade,setor,coordenador,salario,data_admissao,ativo
+1,Dr. Nicolas Siqueira,M,39,Administrativo,Ana Souza,6320.08,2025-05-03,False
+2,Davi Lucas Teixeira,M,33,Administrativo,Ana Souza,5338.2,2024-08-24,False
+3,Sr. João Freitas,M,41,RH,Juliana Costa,5148.09,2022-08-22,True
+4,Brayan Nunes,M,50,Vendas,Marcos Dias,4419.86,2019-04-06,True
+5,Ayla Moraes,F,32,TI,Pedro Alves,3711.63,2019-03-14,True
+6,Leonardo Aragão,M,32,Logística,Fernanda Nunes,2102.85,2021-12-30,True
+7,Ravi Cunha,M,50,Financeiro,Roberto Lima,6243.26,2020-03-23,True
+8,Pedro Miguel Moreira,M,42,Vendas,Marcos Dias,5088.26,2018-07-06,True
+9,Bryan Nogueira,M,30,Logística,Fernanda Nunes,6079.72,2021-06-20,False
+10,Bruno Cavalcanti,M,40,Financeiro,Roberto Lima,7059.57,2021-04-20,True
+11,Raquel Araújo,F,30,Manutenção,Ricardo Borges,2557.25,2024-01-22,True
+12,Luigi Farias,M,30,Administrativo,Ana Souza,4971.91,2020-09-24,True
+13,Augusto Monteiro,M,37,Financeiro,Roberto Lima,5949.99,2024-10-25,True
+14,Dr. Diego Pereira,M,18,RH,Juliana Costa,6732.8,2021-04-01,False
+15,Antônio Guerra,M,18,Logística,Fernanda Nunes,5760.35,2020-09-14,True
+16,Marcelo Machado,M,29,Manutenção,Ricardo Borges,3221.72,2021-04-22,True
+17,Maria Luísa Lopes,F,24,Financeiro,Roberto Lima,7335.85,2020-10-08,False
+18,Bruna da Rosa,F,38,TI,Pedro Alves,2090.91,2025-02-03,False
+19,Beatriz Pinto,F,25,TI,Pedro Alves,5376.66,2026-01-05,True
+20,Ana Carolina Guerra,F,20,Manutenção,Ricardo Borges,7812.01,2021-05-13,False
+21,Srta. Milena Marques,F,49,Administrativo,Ana Souza,6495.89,2022-07-30,True
+22,Maria Cecília Vieira,F,32,TI,Pedro Alves,1521.09,2020-08-25,True
+23,Ryan Rodrigues,M,35,TI,Pedro Alves,7158.37,2023-04-20,True
+24,Dr. Levi Camargo,M,20,RH,Juliana Costa,3930.44,2025-07-17,True
+25,Alícia Moreira,F,29,Operações,Carlos Silva,4675.94,2024-10-22,False
+26,Diogo Sampaio,M,36,Financeiro,Roberto Lima,1876.51,2024-02-20,True
+27,Sra. Olívia Teixeira,F,23,Administrativo,Ana Souza,6804.15,2019-10-09,True
+28,Valentim Gomes,M,38,TI,Pedro Alves,5788.38,2021-10-25,False
+29,Otávio Ramos,M,28,Vendas,Marcos Dias,7537.94,2024-11-11,True
+30,Emanuelly Câmara,F,32,Financeiro,Roberto Lima,7968.47,2021-03-01,True
+31,Caleb Pires,M,28,Manutenção,Ricardo Borges,3111.39,2021-02-20,False
+32,Vitor Novaes,M,53,RH,Juliana Costa,1546.74,2023-12-10,False
+33,Augusto da Cruz,M,34,Administrativo,Ana Souza,7087.63,2022-11-13,True
+34,Enzo Gabriel Pastor,M,24,Manutenção,Ricardo Borges,5005.02,2024-07-31,True
+35,João Miguel Sampaio,M,43,Manutenção,Ricardo Borges,6600.03,2021-06-11,False
+36,Luana da Conceição,F,22,Administrativo,Ana Souza,3802.93,2020-08-13,True
+37,Matheus Machado,M,37,Operações,Carlos Silva,1893.98,2021-05-04,True
+38,Asafe Moraes,M,18,Administrativo,Ana Souza,2745.34,2021-09-04,False
+39,Alana Ramos,F,21,TI,Pedro Alves,4507.08,2022-06-09,False
+40,Enrico Barbosa,M,36,Administrativo,Ana Souza,5738.94,2025-06-01,False
+41,Luigi Silva,M,42,Administrativo,Ana Souza,2581.02,2020-01-22,True
+42,Theodoro Aragão,M,36,Vendas,Marcos Dias,2570.14,2023-02-10,True
+43,Luiza da Mota,F,33,Manutenção,Ricardo Borges,4249.55,2022-11-23,True
+44,Sr. Gael Henrique Camargo,M,31,Manutenção,Ricardo Borges,2734.34,2026-03-25,False
+45,Luana Gonçalves,F,20,Operações,Carlos Silva,1871.57,2019-11-13,False
+46,Kaique Ribeiro,M,27,TI,Pedro Alves,7745.06,2021-10-31,False
+47,Emanuel Aragão,M,30,Administrativo,Ana Souza,4124.54,2020-10-30,True
+48,Felipe Barros,M,45,Operações,Carlos Silva,4224.96,2019-02-21,True
+49,Theodoro Vieira,M,38,Financeiro,Roberto Lima,5853.22,2018-06-16,True
+50,Camila Gonçalves,F,18,TI,Pedro Alves,4471.96,2025-03-22,True
+51,Sra. Maria Isis Viana,F,38,Operações,Carlos Silva,5537.54,2018-07-19,False
+52,Srta. Clarice Andrade,F,31,RH,Juliana Costa,2360.97,2021-11-07,False
+53,Luísa Pires,F,28,RH,Juliana Costa,3352.42,2021-11-12,True
+54,Sr. Lucas Borges,M,41,Financeiro,Roberto Lima,5841.11,2024-04-12,True
+55,Emanuel Cavalcante,M,45,Administrativo,Ana Souza,3219.03,2021-10-16,True
+56,Lívia Rodrigues,F,44,TI,Pedro Alves,3331.42,2026-03-28,True
+57,Mariah Silva,F,26,Financeiro,Roberto Lima,3132.29,2019-02-07,False
+58,Beatriz Cassiano,F,31,Vendas,Marcos Dias,1786.56,2021-01-02,False
+59,Kevin Moura,M,38,Financeiro,Roberto Lima,6318.0,2024-03-15,True
+60,Arthur Miguel Costela,M,44,Operações,Carlos Silva,1989.09,2023-07-18,True
+61,Srta. Eduarda Pacheco,F,30,Operações,Carlos Silva,5286.31,2020-01-26,False
+62,Maria Julia da Conceição,F,33,Financeiro,Roberto Lima,7343.38,2022-05-18,True
+63,Arthur Barbosa,M,23,Logística,Fernanda Nunes,5933.43,2020-01-01,False
+64,Daniel Pires,M,23,Vendas,Marcos Dias,7517.46,2024-07-01,False
+65,Gabrielly Cunha,F,43,TI,Pedro Alves,1661.11,2018-07-26,False
+66,Rhavi Gomes,M,48,Vendas,Marcos Dias,3234.24,2018-10-26,False
+67,Giovanna Porto,F,34,Operações,Carlos Silva,2945.82,2021-01-15,False
+68,Theodoro Rodrigues,M,45,Financeiro,Roberto Lima,2949.0,2019-04-20,True
+69,Henry Gabriel da Mata,M,38,Financeiro,Roberto Lima,7784.78,2025-05-28,True
+70,Fernanda Nascimento,F,28,Vendas,Marcos Dias,7605.04,2022-04-23,True
+71,Dra. Maria Sophia Pires,F,38,TI,Pedro Alves,1748.67,2019-01-20,False
+72,Isabelly Porto,F,50,Logística,Fernanda Nunes,5440.36,2022-10-08,False
+73,Maria Cecília Mendonça,F,34,RH,Juliana Costa,1788.51,2024-04-21,True
+74,Srta. Ana Julia Cassiano,F,50,RH,Juliana Costa,4303.43,2023-02-28,True
+75,Liam Novaes,M,18,Logística,Fernanda Nunes,6178.4,2026-04-23,False
+76,Catarina Sales,F,43,Vendas,Marcos Dias,4115.6,2019-09-11,False
+77,Giovanna Barros,F,35,Vendas,Marcos Dias,5902.57,2019-12-17,True
+78,Sra. Ana Beatriz Souza,F,32,Financeiro,Roberto Lima,5061.59,2023-11-23,True
+79,Mirella Mendes,F,35,Vendas,Marcos Dias,4522.42,2023-08-16,False
+80,Sr. Ryan Silveira,M,18,Manutenção,Ricardo Borges,5782.53,2024-09-29,False
+81,Arthur Alves,M,32,Logística,Fernanda Nunes,6819.75,2018-12-12,True
+82,Bryan Cirino,M,38,RH,Juliana Costa,2457.8,2022-06-20,True
+83,Natália da Rocha,F,49,Administrativo,Ana Souza,4193.87,2024-01-22,False
+84,Antonella Vasconcelos,F,29,Vendas,Marcos Dias,4097.74,2026-01-29,True
+85,Bella Vasconcelos,F,26,Administrativo,Ana Souza,2922.47,2023-08-31,True
+86,Yago Pastor,M,29,Manutenção,Ricardo Borges,5123.14,2021-08-03,False
+87,Anna Liz Farias,F,44,TI,Pedro Alves,5839.26,2021-02-11,True
+88,Isabela Costela,F,38,Manutenção,Ricardo Borges,6898.7,2020-01-23,True
+89,Maria Júlia Rocha,F,29,Manutenção,Ricardo Borges,3184.75,2018-07-02,True
+90,Anthony Macedo,M,40,Manutenção,Ricardo Borges,3284.88,2018-08-10,False
+91,Srta. Beatriz da Costa,F,35,Financeiro,Roberto Lima,3578.11,2019-06-03,False
+92,Maria Eduarda Montenegro,F,44,RH,Juliana Costa,6010.67,2025-12-05,False
+93,Sra. Hadassa Cassiano,F,27,Vendas,Marcos Dias,5026.97,2018-12-07,False
+94,Alícia Aparecida,F,31,Vendas,Marcos Dias,7381.45,2021-07-27,True
+95,Clarice Pires,F,31,Vendas,Marcos Dias,1538.32,2026-01-27,True
+96,Sr. Davi Luiz Santos,M,20,Vendas,Marcos Dias,4673.49,2022-10-06,False
+97,Marina Aparecida,F,37,Vendas,Marcos Dias,5847.68,2023-03-25,True
+98,Anthony Pastor,M,37,Manutenção,Ricardo Borges,7874.69,2024-04-09,True
+99,Sr. Antony Costa,M,35,Operações,Carlos Silva,5677.87,2022-01-25,True
+100,Emilly Andrade,F,32,Operações,Carlos Silva,3964.18,2024-03-29,False
+101,Esther Porto,F,20,Vendas,Marcos Dias,6388.06,2019-01-20,False
+102,Luara Lima,F,30,Administrativo,Ana Souza,1625.99,2025-04-26,True
+103,Raul Vieira,M,31,Logística,Fernanda Nunes,5725.94,2019-09-18,True
+104,Davi Miguel Camargo,M,26,Operações,Carlos Silva,2795.84,2026-01-26,False
+105,Sophie da Paz,F,33,TI,Pedro Alves,5851.48,2018-09-15,False
+106,Cecília Leão,F,39,Financeiro,Roberto Lima,2590.63,2019-04-12,True
+107,Henrique Mendonça,M,53,Administrativo,Ana Souza,7770.69,2019-05-09,False
+108,Aylla Sá,F,36,Financeiro,Roberto Lima,4078.25,2026-03-06,False
+109,Eduardo Teixeira,M,37,RH,Juliana Costa,6031.75,2023-01-26,True
+110,Sr. Fernando Andrade,M,34,Administrativo,Ana Souza,3756.82,2024-07-27,True
+111,Ravi Lucca Nascimento,M,18,Logística,Fernanda Nunes,7022.24,2023-05-22,False
+112,Esther Fernandes,F,34,Logística,Fernanda Nunes,6097.51,2023-09-04,True
+113,Dra. Bruna Almeida,F,35,Financeiro,Roberto Lima,4521.68,2022-12-30,True
+114,Davi Luiz Melo,M,59,Logística,Fernanda Nunes,6899.75,2025-07-04,True
+115,Rebeca da Rocha,F,33,RH,Juliana Costa,5204.02,2019-03-02,True
+116,Beatriz Jesus,F,38,Manutenção,Ricardo Borges,2681.96,2018-09-04,True
+117,Pietra Freitas,F,34,Logística,Fernanda Nunes,7222.08,2019-12-11,False
+118,Dr. Otto Pastor,M,23,Operações,Carlos Silva,2056.48,2025-02-10,False
+119,Sra. Ísis Borges,F,46,RH,Juliana Costa,5698.37,2023-10-18,True
+120,Melissa Pacheco,F,42,Administrativo,Ana Souza,2940.38,2019-03-02,True
+121,Maria Luísa da Rosa,F,42,Logística,Fernanda Nunes,5097.57,2022-05-27,True
+122,Dra. Maria Flor Sousa,F,25,Logística,Fernanda Nunes,6068.56,2024-02-19,False
+123,Luiz Gustavo Ramos,M,49,Administrativo,Ana Souza,3551.06,2023-07-11,True
+124,Pietro Peixoto,M,20,TI,Pedro Alves,2906.5,2024-08-16,True
+125,Felipe Martins,M,40,Financeiro,Roberto Lima,6912.08,2021-10-09,True
+126,Gustavo Sampaio,M,56,Financeiro,Roberto Lima,6102.12,2018-09-16,False
+127,Juliana Rocha,F,25,Operações,Carlos Silva,6033.21,2019-02-20,True
+128,João Vitor Melo,M,29,Manutenção,Ricardo Borges,7172.68,2023-05-30,False
+129,Bella Andrade,F,35,Manutenção,Ricardo Borges,2698.36,2024-10-23,True
+130,Sr. Lucca Albuquerque,M,29,Manutenção,Ricardo Borges,6843.75,2021-05-15,False
+131,Thiago Vasconcelos,M,19,Operações,Carlos Silva,2469.78,2023-02-24,False
+132,Caleb Monteiro,M,35,RH,Juliana Costa,5127.47,2025-01-02,True
+133,Dra. Rafaela da Paz,F,24,RH,Juliana Costa,4428.34,2023-11-14,True
+134,Alexia da Mata,F,39,Vendas,Marcos Dias,5196.09,2020-04-30,True
+135,Marcelo Lopes,M,25,Administrativo,Ana Souza,5565.85,2026-04-05,False
+136,Luiz Henrique Lima,M,50,RH,Juliana Costa,5087.95,2022-07-06,True
+137,Srta. Manuella Jesus,F,27,Manutenção,Ricardo Borges,1712.16,2020-03-23,False
+138,Gael Jesus,M,31,Manutenção,Ricardo Borges,5968.0,2018-08-02,True
+139,Lavínia Nunes,F,43,RH,Juliana Costa,2246.05,2025-07-31,False
+140,Valentim Câmara,M,22,Financeiro,Roberto Lima,1964.16,2020-03-16,False
+141,Lívia Vasconcelos,F,37,Financeiro,Roberto Lima,2308.3,2020-06-09,True
+142,Srta. Letícia Correia,F,48,Financeiro,Roberto Lima,4345.43,2020-01-09,True
+143,Raquel Caldeira,F,18,Logística,Fernanda Nunes,1668.12,2020-02-11,False
+144,Dra. Isabella Araújo,F,36,Operações,Carlos Silva,5245.61,2019-02-10,False
+145,Zoe Sousa,F,37,Manutenção,Ricardo Borges,2679.68,2023-05-07,True
+146,Fernando Rocha,M,42,Manutenção,Ricardo Borges,4555.07,2022-04-19,False
+147,Rafael da Mata,M,22,Administrativo,Ana Souza,3643.72,2022-01-02,False
+148,Carlos Eduardo Silva,M,21,Vendas,Marcos Dias,4456.37,2021-04-13,False
+149,Pedro Lucas Abreu,M,40,Vendas,Marcos Dias,5774.79,2018-11-27,False
+150,Maria Sophia Silva,F,37,RH,Juliana Costa,5547.12,2021-06-11,True
+151,Otávio Barbosa,M,37,Operações,Carlos Silva,3235.87,2023-09-11,False
+152,Sr. Gael Andrade,M,38,Manutenção,Ricardo Borges,1687.65,2024-02-27,True
+153,Eduarda da Rocha,F,28,TI,Pedro Alves,5080.45,2018-10-15,False
+154,Ana Laura Moura,F,37,Administrativo,Ana Souza,7655.89,2021-09-07,False
+155,Eloá Câmara,F,37,Financeiro,Roberto Lima,4200.69,2022-11-27,True
+156,Lucca Castro,M,27,Manutenção,Ricardo Borges,3993.31,2019-08-03,False
+157,Léo Ferreira,M,53,TI,Pedro Alves,3295.61,2020-09-23,True
+158,Dr. Enrico Vieira,M,39,Financeiro,Roberto Lima,3338.45,2022-03-10,True
+159,Luiz Felipe Lopes,M,23,Manutenção,Ricardo Borges,4402.56,2021-10-28,False
+160,Luna Mendonça,F,41,Vendas,Marcos Dias,7563.54,2020-02-09,True
+161,Ana Sophia Cavalcanti,F,25,RH,Juliana Costa,3018.16,2020-11-10,False
+162,Bruna Machado,F,42,Manutenção,Ricardo Borges,4009.51,2019-08-12,True
+163,Sra. Ana Vitória da Conceição,F,46,TI,Pedro Alves,7771.36,2021-03-24,True
+164,Vitor Hugo Monteiro,M,26,Logística,Fernanda Nunes,7182.24,2023-09-28,True
+165,Enzo Gabriel Lopes,M,44,Manutenção,Ricardo Borges,6195.88,2024-11-21,True
+166,Ravi Abreu,M,39,TI,Pedro Alves,4551.69,2025-08-24,True
+167,Yan Caldeira,M,43,Vendas,Marcos Dias,7036.47,2021-05-06,True
+168,Letícia da Rosa,F,53,Vendas,Marcos Dias,5574.19,2025-10-07,True
+169,Sr. Murilo Costela,M,32,Operações,Carlos Silva,3026.01,2022-10-02,False
+170,Arthur Miguel Siqueira,M,27,RH,Juliana Costa,4320.81,2020-12-18,True
+171,Evelyn Jesus,F,26,Administrativo,Ana Souza,2581.37,2018-05-29,False
+172,Igor Aparecida,M,26,Logística,Fernanda Nunes,3406.89,2020-06-24,False
+173,Vicente Martins,M,34,Vendas,Marcos Dias,2604.89,2020-11-16,True
+174,Maya Moreira,F,38,RH,Juliana Costa,7433.39,2025-03-17,True
+175,Dra. Alexia Fonseca,F,37,Financeiro,Roberto Lima,3159.62,2025-01-14,True
+176,João Miguel Pacheco,M,43,Financeiro,Roberto Lima,1980.1,2022-07-29,True
+177,Larissa Cirino,F,35,Financeiro,Roberto Lima,5987.04,2020-02-17,True
+178,Antonella Marques,F,49,Vendas,Marcos Dias,2193.25,2018-12-07,False
+179,Sra. Esther da Mata,F,32,Financeiro,Roberto Lima,1642.61,2023-06-12,False
+180,Kevin Camargo,M,62,Operações,Carlos Silva,7419.01,2021-06-29,True
+181,Josué Rocha,M,41,Financeiro,Roberto Lima,5445.92,2022-04-18,True
+182,Raul Azevedo,M,26,Financeiro,Roberto Lima,5583.61,2021-12-16,True
+183,Bella Viana,F,24,Financeiro,Roberto Lima,1716.87,2021-03-09,False
+184,Hadassa Camargo,F,39,Financeiro,Roberto Lima,6358.63,2018-10-11,False
+185,Ester Monteiro,F,32,Logística,Fernanda Nunes,6898.07,2024-02-17,True
+186,Jade Câmara,F,42,Manutenção,Ricardo Borges,6352.64,2024-01-02,False
+187,Levi Lopes,M,39,Administrativo,Ana Souza,6401.98,2021-08-18,True
+188,Bianca Ferreira,F,34,Vendas,Marcos Dias,2086.97,2021-03-14,False
+189,Agatha Peixoto,F,26,Administrativo,Ana Souza,3895.81,2018-07-06,True
+190,Sabrina Fonseca,F,19,Vendas,Marcos Dias,2204.25,2024-12-30,False
+191,Breno da Rosa,M,30,Logística,Fernanda Nunes,5709.74,2022-05-15,True
+192,Brenda Martins,F,43,Financeiro,Roberto Lima,2258.39,2021-05-08,False
+193,Thales da Cruz,M,37,Manutenção,Ricardo Borges,2131.75,2024-12-18,False
+194,Nina Gonçalves,F,22,Manutenção,Ricardo Borges,5858.16,2019-05-27,True
+195,Yan Mendes,M,36,Vendas,Marcos Dias,7255.19,2018-08-16,True
+196,Emanuella Siqueira,F,38,Vendas,Marcos Dias,1712.66,2018-05-28,False
+197,Maria Luísa Casa Grande,F,26,RH,Juliana Costa,2145.81,2024-06-28,True
+198,Dr. Theo Pimenta,M,36,Logística,Fernanda Nunes,4087.91,2022-04-08,False
+199,Erick Pereira,M,35,Manutenção,Ricardo Borges,5808.0,2018-07-13,True
+200,Dr. João Gabriel Caldeira,M,23,Operações,Carlos Silva,6614.16,2024-12-27,False
+201,Alexandre Cirino,M,38,RH,Juliana Costa,6893.82,2022-03-31,True
+202,Maria Clara Barbosa,F,40,RH,Juliana Costa,6533.4,2025-07-11,True
+203,Gael Albuquerque,M,45,Financeiro,Roberto Lima,7918.93,2022-12-06,True
+204,Cauê Fernandes,M,45,Administrativo,Ana Souza,2356.72,2018-12-27,True
+205,Pietro Macedo,M,21,Logística,Fernanda Nunes,2632.6,2019-05-13,True
+206,Guilherme Caldeira,M,25,Administrativo,Ana Souza,4595.6,2024-12-22,True
+207,Sara Correia,F,40,Administrativo,Ana Souza,4774.95,2023-06-19,False
+208,Sra. Beatriz Pinto,F,40,Financeiro,Roberto Lima,5681.71,2024-01-21,True
+209,Sabrina da Mota,F,40,Vendas,Marcos Dias,5959.63,2023-04-11,True
+210,Theodoro Nunes,M,65,Administrativo,Ana Souza,3593.73,2022-08-11,False
+211,Ana Beatriz Marques,F,40,Logística,Fernanda Nunes,7965.08,2022-10-28,True
+212,Luiz Felipe Costela,M,46,Vendas,Marcos Dias,6655.12,2026-03-27,True
+213,Sara Gonçalves,F,44,RH,Juliana Costa,4435.11,2023-09-26,True
+214,Lavínia Martins,F,41,Manutenção,Ricardo Borges,4203.93,2023-08-11,False
+215,Olivia Brito,F,31,Financeiro,Roberto Lima,7698.35,2024-11-23,True
+216,Leandro Casa Grande,M,42,Administrativo,Ana Souza,2106.0,2020-04-01,True
+217,Gael Henrique da Paz,M,27,TI,Pedro Alves,5312.02,2021-08-27,True
+218,Mariah Araújo,F,32,Administrativo,Ana Souza,3798.39,2024-11-30,True
+219,Giovanna Pacheco,F,30,Operações,Carlos Silva,5402.67,2025-08-02,True
+220,Vitor Hugo Cardoso,M,35,RH,Juliana Costa,5768.79,2022-06-26,False
+221,Sr. Francisco Sousa,M,58,Logística,Fernanda Nunes,6456.94,2023-05-01,True
+222,Maria Sophia Jesus,F,18,Operações,Carlos Silva,1688.2,2019-09-17,False
+223,Daniela Santos,F,41,Logística,Fernanda Nunes,1539.69,2022-11-07,False
+224,Luan Costela,M,18,Vendas,Marcos Dias,2422.19,2021-10-29,False
+225,Dra. Melissa Sales,F,30,RH,Juliana Costa,4228.91,2020-04-12,True
+226,Rael Brito,M,45,Logística,Fernanda Nunes,7241.72,2019-07-10,True
+227,Renan Cassiano,M,35,Operações,Carlos Silva,3268.67,2023-04-27,False
+228,Sara Câmara,F,24,Manutenção,Ricardo Borges,3275.58,2020-04-27,False
+229,Vinícius Carvalho,M,27,Vendas,Marcos Dias,3341.1,2024-02-10,True
+230,Dom Vieira,M,41,Financeiro,Roberto Lima,2933.37,2020-10-06,False
+231,Manuela da Rocha,F,27,RH,Juliana Costa,7644.61,2021-12-14,True
+232,Nicole Porto,F,37,Financeiro,Roberto Lima,2279.9,2025-12-06,True
+233,Srta. Clara Gomes,F,35,TI,Pedro Alves,4961.79,2022-12-30,True
+234,Thales Novaes,M,28,Logística,Fernanda Nunes,4080.96,2026-03-21,False
+235,Kevin Ferreira,M,56,Manutenção,Ricardo Borges,7103.72,2023-06-23,True
+236,Bianca Aragão,F,41,Vendas,Marcos Dias,2248.63,2019-09-17,False
+237,Isabel Cavalcante,F,18,Manutenção,Ricardo Borges,2072.84,2022-10-22,False
+238,Anthony Gabriel Martins,M,36,Vendas,Marcos Dias,4072.48,2024-06-10,False
+239,Sr. Lucca Correia,M,28,Logística,Fernanda Nunes,1996.47,2019-08-23,False
+240,Raquel Pimenta,F,43,RH,Juliana Costa,3782.15,2024-01-14,True
+241,Sr. Yago Viana,M,27,TI,Pedro Alves,2168.23,2019-08-08,False
+242,Sr. Henry Gabriel da Costa,M,33,TI,Pedro Alves,2651.45,2020-02-04,True
+243,Luna Nascimento,F,40,Manutenção,Ricardo Borges,7117.6,2021-06-27,False
+244,Ana Carolina Lopes,F,43,Administrativo,Ana Souza,4374.35,2023-10-08,True
+245,Milena Lima,F,22,Operações,Carlos Silva,4797.69,2020-05-09,False
+246,Emilly Vieira,F,31,Operações,Carlos Silva,6906.03,2020-02-21,True
+247,Manuella Ramos,F,30,Administrativo,Ana Souza,4507.63,2025-10-03,True
+248,Sra. Melissa Farias,F,28,Operações,Carlos Silva,7408.82,2018-07-15,False
+249,Rhavi Almeida,M,52,Manutenção,Ricardo Borges,7725.2,2019-08-08,True
+250,Rael Câmara,M,39,Logística,Fernanda Nunes,4779.57,2020-01-12,False
+251,Julia Freitas,F,22,Manutenção,Ricardo Borges,4906.45,2023-08-21,False
+252,Gabrielly Correia,F,44,Financeiro,Roberto Lima,4157.0,2025-04-30,True
+253,Thiago Vargas,M,56,Logística,Fernanda Nunes,3642.99,2025-12-08,False
+254,Breno Cassiano,M,45,Financeiro,Roberto Lima,3666.85,2021-01-20,False
+255,Esther Lima,F,19,Logística,Fernanda Nunes,7790.03,2022-11-01,False
+256,Maria Alice Viana,F,30,Administrativo,Ana Souza,5132.99,2022-01-04,True
+257,Matteo Jesus,M,47,TI,Pedro Alves,5699.16,2018-07-08,True
+258,Maria Flor da Mata,F,27,Logística,Fernanda Nunes,2671.71,2025-07-04,True
+259,Leandro Cardoso,M,39,Manutenção,Ricardo Borges,2972.53,2022-12-09,False
+260,Sr. Isaque Fernandes,M,42,Administrativo,Ana Souza,5802.54,2024-09-24,True
+261,Luiz Otávio da Luz,M,25,Vendas,Marcos Dias,2554.61,2023-08-12,True
+262,Melina Martins,F,34,TI,Pedro Alves,1784.0,2023-04-26,True
+263,Joana Aragão,F,18,Manutenção,Ricardo Borges,6390.54,2024-02-04,False
+264,Sofia Freitas,F,24,RH,Juliana Costa,7776.38,2022-04-15,True
+265,Isabelly da Mata,F,32,RH,Juliana Costa,5908.99,2021-05-08,True
+266,Bianca Borges,F,22,Financeiro,Roberto Lima,4768.89,2024-03-27,False
+267,Sr. Benjamin Vargas,M,51,RH,Juliana Costa,7174.51,2022-07-17,True
+268,Yuri Albuquerque,M,20,Logística,Fernanda Nunes,6124.11,2022-04-23,False
+269,João Pedro Câmara,M,30,Administrativo,Ana Souza,3273.14,2025-06-25,False
+270,Matteo Santos,M,36,Vendas,Marcos Dias,7651.69,2018-07-19,True
+271,Isaque Machado,M,49,Logística,Fernanda Nunes,4196.83,2020-11-27,False
+272,Isaac Castro,M,20,Vendas,Marcos Dias,3936.93,2021-12-06,True
+273,Dr. Rafael Azevedo,M,46,Logística,Fernanda Nunes,2394.4,2025-06-23,True
+274,Sara Pimenta,F,35,TI,Pedro Alves,4415.91,2022-12-30,False
+275,Isaque da Cruz,M,25,Financeiro,Roberto Lima,6927.26,2024-07-02,True
+276,João Vasconcelos,M,39,Vendas,Marcos Dias,6545.12,2019-07-06,False
+277,Júlia Montenegro,F,36,RH,Juliana Costa,5653.19,2020-11-18,False
+278,Rael Costa,M,28,Manutenção,Ricardo Borges,5607.71,2024-06-22,True
+279,Dra. Maria Eduarda Cunha,F,35,Financeiro,Roberto Lima,1510.17,2020-09-11,True
+280,Bernardo Albuquerque,M,31,TI,Pedro Alves,4902.65,2020-08-13,True
+281,Mariane Souza,F,36,Operações,Carlos Silva,7176.65,2022-08-05,False
+282,Sra. Heloisa Pacheco,F,41,Logística,Fernanda Nunes,6357.56,2022-02-16,False
+283,Luigi Montenegro,M,50,RH,Juliana Costa,6514.76,2019-11-26,True
+284,Maria Cecília Teixeira,F,22,Operações,Carlos Silva,5049.09,2024-11-24,False
+285,Isabela Aparecida,F,56,Manutenção,Ricardo Borges,5606.28,2019-11-30,False
+286,Dr. Juan Andrade,M,18,Manutenção,Ricardo Borges,3407.38,2020-05-11,False
+287,Ana Luiza Lopes,F,33,Operações,Carlos Silva,7566.91,2023-10-26,True
+288,Mariah Pacheco,F,40,Manutenção,Ricardo Borges,1738.04,2021-06-19,False
+289,Sara Rodrigues,F,37,Operações,Carlos Silva,3275.91,2019-01-20,False
+290,Mariana Novais,F,28,Vendas,Marcos Dias,7315.14,2018-08-21,True
+291,Ana Lívia Duarte,F,32,Manutenção,Ricardo Borges,3887.76,2025-10-21,False
+292,Srta. Gabrielly Cassiano,F,30,Administrativo,Ana Souza,2013.03,2022-01-09,True
+293,Srta. Marcela Cardoso,F,29,Financeiro,Roberto Lima,2166.89,2022-06-26,False
+294,Srta. Ana Liz Camargo,F,43,Manutenção,Ricardo Borges,2583.19,2021-06-19,False
+295,Dra. Brenda Cavalcanti,F,38,Logística,Fernanda Nunes,3284.61,2023-06-24,True
+296,Srta. Maria Helena Cavalcante,F,28,Administrativo,Ana Souza,3861.52,2024-03-06,True
+297,Isaque da Cunha,M,43,Operações,Carlos Silva,7016.35,2022-11-12,False
+298,Rafael da Luz,M,38,TI,Pedro Alves,3033.97,2022-07-15,True
+299,Rhavi Dias,M,43,Operações,Carlos Silva,5913.9,2022-03-18,False
+300,Antony Ferreira,M,41,Administrativo,Ana Souza,4941.49,2023-08-20,True
+301,Rael Almeida,M,26,RH,Juliana Costa,1668.44,2019-01-27,True
+302,Pietra Alves,F,29,Administrativo,Ana Souza,6537.27,2021-07-26,False
+303,Natália Oliveira,F,42,Financeiro,Roberto Lima,2801.16,2024-04-29,False
+304,Marcela Camargo,F,41,TI,Pedro Alves,7982.21,2026-03-30,True
+305,Ana Julia Vargas,F,34,Logística,Fernanda Nunes,6112.01,2018-06-20,False
+306,Luiz Felipe Fonseca,M,36,Financeiro,Roberto Lima,6126.76,2022-12-21,True
+307,Henry Gabriel Moraes,M,47,Logística,Fernanda Nunes,2288.86,2024-03-06,False
+308,Davi Marques,M,29,Manutenção,Ricardo Borges,3845.83,2021-01-02,False
+309,Enzo Mendonça,M,40,TI,Pedro Alves,1927.36,2019-02-24,True
+310,Ana Beatriz Dias,F,32,Manutenção,Ricardo Borges,6499.57,2020-10-29,False
+311,Erick Araújo,M,32,Logística,Fernanda Nunes,4424.83,2019-08-21,False
+312,Sr. Leonardo Costa,M,45,TI,Pedro Alves,4312.02,2021-01-22,False
+313,Luiz Felipe Moura,M,43,Administrativo,Ana Souza,3476.81,2021-12-02,True
+314,Giovanna Caldeira,F,43,RH,Juliana Costa,7658.64,2019-01-09,True
+315,Helena da Costa,F,48,Administrativo,Ana Souza,2775.96,2018-12-16,True
+316,Dr. Anthony Gabriel Silveira,M,35,Financeiro,Roberto Lima,4766.73,2019-01-24,True
+317,Cauê Souza,M,41,TI,Pedro Alves,5781.76,2018-06-20,True
+318,Heitor Sales,M,31,Operações,Carlos Silva,2027.95,2025-06-27,True
+319,Breno Freitas,M,38,Financeiro,Roberto Lima,6485.23,2025-06-19,True
+320,Vitória Camargo,F,33,Manutenção,Ricardo Borges,5672.4,2018-09-30,False
+321,Larissa Pastor,F,35,Vendas,Marcos Dias,4448.04,2025-05-09,False
+322,Sra. Alice Leão,F,40,Vendas,Marcos Dias,4518.87,2020-06-05,False
+323,Amanda Rios,F,26,Logística,Fernanda Nunes,7839.93,2020-06-01,False
+324,Dra. Ester Fernandes,F,55,Administrativo,Ana Souza,3071.3,2025-02-24,True
+325,Davi Lucas Camargo,M,24,TI,Pedro Alves,1828.93,2021-09-17,True
+326,Eduardo Novaes,M,22,Vendas,Marcos Dias,7757.46,2021-07-08,True
+327,João Guilherme Mendes,M,46,Logística,Fernanda Nunes,6460.29,2021-08-22,True
+328,Ana Lívia Moreira,F,42,Manutenção,Ricardo Borges,4732.91,2025-03-01,False
+329,Calebe Silveira,M,41,Manutenção,Ricardo Borges,2898.44,2021-02-12,False
+330,Esther Machado,F,41,Manutenção,Ricardo Borges,3357.36,2018-11-06,False
+331,Bruna Moreira,F,34,TI,Pedro Alves,6228.8,2023-09-22,True
+332,Thales Jesus,M,26,Vendas,Marcos Dias,5206.83,2023-07-19,True
+333,Elisa Cunha,F,35,Administrativo,Ana Souza,4777.66,2022-08-06,True
+334,Vinícius Pereira,M,28,Administrativo,Ana Souza,7838.04,2023-09-23,True
+335,Yasmin Fogaça,F,44,Logística,Fernanda Nunes,6407.27,2023-07-06,True
+336,Luiz Henrique Caldeira,M,33,Operações,Carlos Silva,1752.94,2018-12-11,True
+337,João Felipe Garcia,M,26,Manutenção,Ricardo Borges,5440.69,2019-05-21,False
+338,Pietro da Cunha,M,31,Logística,Fernanda Nunes,4054.2,2020-10-01,True
+339,Dra. Maria Flor Lima,F,39,Logística,Fernanda Nunes,6106.81,2022-06-06,True
+340,Kamilly Lima,F,29,Logística,Fernanda Nunes,5879.74,2026-04-02,True
+341,Luana Dias,F,26,Operações,Carlos Silva,3225.95,2024-11-04,True
+342,Diogo Câmara,M,37,RH,Juliana Costa,5292.9,2021-03-08,True
+343,Levi Sales,M,37,Vendas,Marcos Dias,6840.8,2025-07-04,True
+344,Dr. Mathias Pastor,M,29,Administrativo,Ana Souza,1623.09,2023-03-22,False
+345,Dra. Lara Teixeira,F,30,RH,Juliana Costa,4761.83,2022-01-11,True
+346,Heitor Duarte,M,37,Operações,Carlos Silva,4871.44,2018-05-28,True
+347,Eloah Gomes,F,20,Manutenção,Ricardo Borges,3539.39,2018-11-28,True
+348,Sra. Bruna Vasconcelos,F,20,Logística,Fernanda Nunes,5893.15,2021-10-07,False
+349,Liz Farias,F,27,Financeiro,Roberto Lima,2749.72,2025-02-11,True
+350,Elisa Azevedo,F,32,RH,Juliana Costa,6512.63,2025-07-28,True
+351,Srta. Olívia Pimenta,F,38,Manutenção,Ricardo Borges,4618.72,2022-05-15,True
+352,Lavínia Duarte,F,49,Financeiro,Roberto Lima,2292.18,2020-07-27,False
+353,Emilly Silveira,F,43,Vendas,Marcos Dias,7704.96,2022-07-26,False
+354,Renan Lima,M,33,Financeiro,Roberto Lima,3751.36,2021-11-23,True
+355,Diego Nascimento,M,34,Manutenção,Ricardo Borges,2813.44,2022-09-03,True
+356,Pedro Almeida,M,24,Financeiro,Roberto Lima,2209.97,2024-01-24,False
+357,Gael Henrique Nunes,M,34,Operações,Carlos Silva,5646.64,2021-06-08,False
+358,Noah Azevedo,M,32,Manutenção,Ricardo Borges,5927.75,2018-12-17,True
+359,Sra. Vitória Nunes,F,38,TI,Pedro Alves,5743.8,2023-08-01,True
+360,Hellena Aparecida,F,26,RH,Juliana Costa,3587.59,2019-08-06,True
+361,Bryan Correia,M,40,Administrativo,Ana Souza,4978.49,2019-02-06,True
+362,Isabel Pinto,F,50,TI,Pedro Alves,7234.59,2023-07-15,True
+363,Ana Clara Sousa,F,33,Vendas,Marcos Dias,2711.03,2021-08-01,True
+364,Pedro Henrique Lopes,M,39,Financeiro,Roberto Lima,1560.24,2025-03-22,False
+365,Stephany Oliveira,F,41,Logística,Fernanda Nunes,4453.27,2019-11-19,True
+366,Stephany Ramos,F,30,TI,Pedro Alves,3273.44,2024-05-17,True
+367,Maria Liz Cassiano,F,37,Manutenção,Ricardo Borges,6170.89,2023-05-14,False
+368,Henry Gabriel Novais,M,35,Financeiro,Roberto Lima,2640.72,2018-08-15,True
+369,Sra. Stella Gomes,F,35,Vendas,Marcos Dias,2063.8,2025-08-23,False
+370,Maria Cecília da Costa,F,27,TI,Pedro Alves,3603.41,2019-04-08,True
+371,Maria Sophia Lopes,F,35,RH,Juliana Costa,6399.42,2024-09-27,True
+372,Ana Beatriz Guerra,F,39,Operações,Carlos Silva,5748.94,2020-07-31,False
+373,Luiza da Costa,F,49,Administrativo,Ana Souza,3494.24,2019-01-04,True
+374,Sr. Calebe da Paz,M,44,Financeiro,Roberto Lima,5651.62,2026-03-31,True
+375,Erick Silva,M,56,RH,Juliana Costa,7722.84,2020-09-22,True
+376,Hadassa Cavalcante,F,27,Logística,Fernanda Nunes,6062.61,2023-05-04,True
+377,Sr. Vitor Hugo Pereira,M,43,RH,Juliana Costa,5922.22,2025-05-14,True
+378,Esther Ribeiro,F,36,Manutenção,Ricardo Borges,2007.67,2020-10-28,False
+379,Dr. Davi Lucas Rodrigues,M,56,RH,Juliana Costa,2569.49,2020-04-14,True
+380,Bianca Pacheco,F,26,RH,Juliana Costa,2091.12,2019-05-05,True
+381,Yan Cunha,M,26,Manutenção,Ricardo Borges,4836.11,2022-10-17,False
+382,Yasmin Albuquerque,F,29,Manutenção,Ricardo Borges,6201.32,2024-11-04,True
+383,Luiz Gustavo da Cruz,M,18,RH,Juliana Costa,1794.38,2018-05-16,False
+384,Miguel Aparecida,M,29,Operações,Carlos Silva,7909.89,2020-08-21,False
+385,Francisco Almeida,M,27,TI,Pedro Alves,6477.88,2018-07-20,True
+386,Giovanna Garcia,F,36,Vendas,Marcos Dias,7953.57,2022-02-06,True
+387,Bárbara Jesus,F,38,Vendas,Marcos Dias,2021.62,2022-10-04,True
+388,Larissa Ribeiro,F,53,TI,Pedro Alves,2271.12,2018-11-04,False
+389,Rafael Aparecida,M,44,TI,Pedro Alves,6926.34,2023-11-09,True
+390,Dra. Sarah Cavalcanti,F,29,Manutenção,Ricardo Borges,4957.57,2023-02-23,False
+391,Alexandre da Mata,M,26,Logística,Fernanda Nunes,3291.72,2021-07-27,True
+392,Breno Alves,M,39,Administrativo,Ana Souza,6761.61,2021-07-06,True
+393,Yuri Andrade,M,21,Operações,Carlos Silva,2839.53,2025-03-23,False
+394,Dr. Breno Sampaio,M,53,Operações,Carlos Silva,6313.52,2024-09-26,False
+395,Dr. Thiago Duarte,M,46,RH,Juliana Costa,2410.88,2019-06-03,False
+396,Sarah Casa Grande,F,30,Logística,Fernanda Nunes,3039.88,2022-01-28,True
+397,Srta. Cecilia Vieira,F,18,RH,Juliana Costa,3453.26,2022-03-24,True
+398,Hadassa Peixoto,F,48,TI,Pedro Alves,5113.03,2020-01-30,True
+399,Fernanda Viana,F,33,Vendas,Marcos Dias,6026.0,2025-11-05,False
+400,Marcela Costela,F,47,TI,Pedro Alves,3066.29,2023-06-07,True
+401,Dra. Rafaela das Neves,F,19,TI,Pedro Alves,7445.82,2026-02-19,True
+402,Luana Pimenta,F,29,TI,Pedro Alves,3078.58,2024-01-25,True
+403,Maria Fernanda Andrade,F,35,Manutenção,Ricardo Borges,2101.02,2022-10-05,False
+404,Vitória Almeida,F,35,Financeiro,Roberto Lima,5878.87,2018-12-28,True
+405,Thales Siqueira,M,30,RH,Juliana Costa,4616.06,2023-10-24,True
+406,João Pedro da Cunha,M,41,Operações,Carlos Silva,7591.54,2022-10-31,False
+407,Thiago Peixoto,M,24,Manutenção,Ricardo Borges,6021.57,2022-06-15,False
+408,Hadassa Viana,F,33,RH,Juliana Costa,6540.84,2026-01-01,True
+409,Olívia Barbosa,F,36,Logística,Fernanda Nunes,3200.15,2025-06-23,True
+410,Maria Helena Ramos,F,40,Administrativo,Ana Souza,6450.59,2020-12-23,True
+411,Manuella Macedo,F,42,Logística,Fernanda Nunes,1797.15,2020-03-02,True
+412,Rebeca Rios,F,23,Operações,Carlos Silva,5096.53,2026-03-24,False
+413,Diogo Ramos,M,19,Financeiro,Roberto Lima,2775.25,2019-06-15,True
+414,Lívia Sá,F,47,RH,Juliana Costa,5079.18,2019-11-17,True
+415,Clarice Pinto,F,38,Manutenção,Ricardo Borges,4495.39,2022-03-21,False
+416,Cecilia Rodrigues,F,27,TI,Pedro Alves,2696.31,2020-02-06,True
+417,Vitor Gabriel Moreira,M,50,Operações,Carlos Silva,6953.95,2023-09-10,True
+418,João Moreira,M,36,Operações,Carlos Silva,4180.55,2020-12-14,False
+419,Miguel Casa Grande,M,46,TI,Pedro Alves,2921.68,2020-08-15,False
+420,Aylla Machado,F,35,Manutenção,Ricardo Borges,1602.26,2018-11-15,False
+421,Maria Isis Cavalcanti,F,55,Operações,Carlos Silva,4982.3,2026-01-19,True
+422,Emanuel da Paz,M,52,Vendas,Marcos Dias,2195.61,2022-06-08,False
+423,Ester Lima,F,32,RH,Juliana Costa,6798.89,2023-11-03,True
+424,Maria Luiza Cirino,F,44,Logística,Fernanda Nunes,4483.49,2021-05-02,True
+425,Leandro Aragão,M,41,Financeiro,Roberto Lima,5749.28,2022-02-07,True
+426,Milena das Neves,F,48,Administrativo,Ana Souza,3965.22,2025-09-25,False
+427,Calebe da Conceição,M,25,Operações,Carlos Silva,2037.46,2018-11-29,False
+428,Erick Duarte,M,41,Logística,Fernanda Nunes,7316.14,2025-11-16,False
+429,Clara Sá,F,45,Manutenção,Ricardo Borges,1802.65,2019-03-08,True
+430,Sr. Asafe da Cunha,M,18,Operações,Carlos Silva,7536.98,2024-10-19,True
+431,Antonella Caldeira,F,23,TI,Pedro Alves,7537.69,2023-07-12,True
+432,Heloisa Brito,F,18,Vendas,Marcos Dias,3995.0,2022-11-09,True
+433,Mariana Barbosa,F,32,Administrativo,Ana Souza,1849.03,2025-12-26,True
+434,Maria Alice da Conceição,F,42,Logística,Fernanda Nunes,7797.98,2020-11-11,True
+435,Ana Luiza Caldeira,F,50,Manutenção,Ricardo Borges,2982.9,2025-12-06,False
+436,Ana Melo,F,35,TI,Pedro Alves,2057.01,2022-01-17,True
+437,Fernando Ribeiro,M,51,Administrativo,Ana Souza,3241.82,2021-01-11,True
+438,Srta. Bruna Jesus,F,21,TI,Pedro Alves,3558.41,2019-01-15,False
+439,Maria Fernanda Camargo,F,18,Financeiro,Roberto Lima,3839.46,2021-08-15,False
+440,Giovanna Porto,F,34,TI,Pedro Alves,4417.48,2024-10-02,True
+441,Luiz Miguel Moraes,M,38,Operações,Carlos Silva,3800.44,2023-11-09,True
+442,Ana Lívia da Cruz,F,34,Logística,Fernanda Nunes,1580.21,2020-05-25,True
+443,Caleb Pereira,M,18,RH,Juliana Costa,5954.55,2021-07-07,False
+444,Elisa Aparecida,F,34,Financeiro,Roberto Lima,2448.58,2026-02-19,False
+445,Sara Rocha,F,21,Financeiro,Roberto Lima,6587.33,2018-11-05,True
+446,Eduardo Borges,M,41,Manutenção,Ricardo Borges,4476.1,2020-08-23,False
+447,Emanuella Barros,F,38,Vendas,Marcos Dias,6970.49,2025-08-29,True
+448,Dra. Isabel Azevedo,F,25,Manutenção,Ricardo Borges,4299.01,2022-09-30,True
+449,Lorena Pires,F,29,TI,Pedro Alves,3584.32,2025-05-30,False
+450,Sr. Anthony Gabriel da Costa,M,24,Logística,Fernanda Nunes,7769.74,2018-07-05,False
+451,Dr. Leandro Monteiro,M,34,Manutenção,Ricardo Borges,3618.26,2021-11-12,True
+452,Lorenzo da Paz,M,44,Logística,Fernanda Nunes,7558.44,2018-11-28,True
+453,Matheus da Mota,M,25,TI,Pedro Alves,7694.53,2019-09-07,True
+454,Maria Vitória Cavalcanti,F,40,Manutenção,Ricardo Borges,6903.33,2019-03-09,True
+455,Heloisa Fogaça,F,29,Vendas,Marcos Dias,2404.66,2019-02-24,False
+456,Lara Ramos,F,27,TI,Pedro Alves,6629.0,2019-06-30,True
+457,Lorena Sá,F,33,Manutenção,Ricardo Borges,4973.39,2019-12-21,True
+458,Dr. Antony Peixoto,M,24,Vendas,Marcos Dias,6639.69,2019-03-23,True
+459,Bryan da Mata,M,29,Administrativo,Ana Souza,6498.2,2019-08-30,True
+460,Ayla Cavalcanti,F,23,Operações,Carlos Silva,7784.27,2018-07-15,True
+461,Enrico Melo,M,54,Administrativo,Ana Souza,2140.94,2019-10-01,True
+462,Amanda Leão,F,35,RH,Juliana Costa,3931.78,2026-03-29,True
+463,Ana Vitória da Rocha,F,28,TI,Pedro Alves,7985.07,2019-06-21,True
+464,Bernardo Almeida,M,37,Administrativo,Ana Souza,6903.57,2025-04-24,True
+465,Liz Correia,F,33,Logística,Fernanda Nunes,6597.75,2025-08-17,False
+466,Ísis Vasconcelos,F,32,Administrativo,Ana Souza,6192.96,2022-01-26,False
+467,Pedro Miguel da Conceição,M,41,Operações,Carlos Silva,1646.8,2021-12-09,False
+468,Gael Henrique Ramos,M,42,TI,Pedro Alves,4853.96,2018-11-04,True
+469,Isabela Pires,F,29,Vendas,Marcos Dias,3007.06,2020-12-18,False
+470,Ana Liz Martins,F,29,Vendas,Marcos Dias,1689.75,2021-12-26,False
+471,Lívia Sá,F,32,Vendas,Marcos Dias,1528.93,2022-10-14,False
+472,Dr. Luiz Fernando Fogaça,M,18,Administrativo,Ana Souza,6696.77,2019-09-02,False
+473,Milena das Neves,F,19,RH,Juliana Costa,2240.71,2024-08-17,False
+474,Alícia Oliveira,F,48,Logística,Fernanda Nunes,5473.5,2021-08-09,False
+475,Felipe Ramos,M,51,Manutenção,Ricardo Borges,6789.3,2019-04-28,False
+476,Sr. Enzo Gabriel Camargo,M,32,Administrativo,Ana Souza,3535.71,2018-06-24,False
+477,Thiago Fonseca,M,40,Logística,Fernanda Nunes,4820.36,2022-12-08,False
+478,Hadassa Martins,F,38,Vendas,Marcos Dias,2707.4,2024-08-05,True
+479,Vitor Gabriel Vieira,M,65,TI,Pedro Alves,4682.67,2020-10-01,True
+480,Benício da Rosa,M,46,Manutenção,Ricardo Borges,7125.89,2024-05-19,False
+481,Laís Azevedo,F,33,RH,Juliana Costa,7764.89,2023-04-10,True
+482,Srta. Natália Novaes,F,25,Manutenção,Ricardo Borges,6115.93,2021-12-17,False
+483,Theo Silva,M,18,Operações,Carlos Silva,3398.58,2023-09-12,False
+484,Maria Alice Vieira,F,37,TI,Pedro Alves,5176.73,2026-02-22,True
+485,Kevin Brito,M,27,Administrativo,Ana Souza,3241.28,2024-11-20,True
+486,Marina Silveira,F,20,Operações,Carlos Silva,5051.3,2021-08-29,False
+487,Melissa Duarte,F,28,RH,Juliana Costa,7186.26,2023-04-14,True
+488,Maria Cecília Sales,F,24,Administrativo,Ana Souza,7124.39,2020-01-18,True
+489,Srta. Joana Nogueira,F,51,RH,Juliana Costa,7096.82,2019-04-04,True
+490,Rhavi Fogaça,M,43,TI,Pedro Alves,6787.94,2020-12-14,True
+491,Augusto Cardoso,M,34,Financeiro,Roberto Lima,3603.75,2024-03-07,True
+492,Nathan da Luz,M,49,Financeiro,Roberto Lima,2381.33,2023-09-02,False
+493,Ana Carolina Brito,F,35,Operações,Carlos Silva,7135.81,2025-06-28,True
+494,Dr. José Pimenta,M,26,RH,Juliana Costa,6124.07,2025-09-14,True
+495,Ana Sophia Martins,F,50,Vendas,Marcos Dias,2424.12,2024-02-23,False
+496,Julia Moreira,F,40,Vendas,Marcos Dias,1990.86,2023-11-23,True
+497,Cecília Dias,F,24,Vendas,Marcos Dias,6015.57,2021-08-12,False
+498,Maria Cecília Moraes,F,33,Manutenção,Ricardo Borges,5282.71,2023-09-13,True
+499,Bruna Cardoso,F,26,Administrativo,Ana Souza,5626.46,2020-03-21,True
+500,Dr. Anthony Mendes,M,21,Vendas,Marcos Dias,7792.84,2021-02-19,False
+501,Isabel das Neves,F,44,Logística,Fernanda Nunes,3695.41,2025-03-09,True
+502,Ana Vitória Cavalcanti,F,54,Manutenção,Ricardo Borges,7312.01,2023-03-04,False
+503,Dr. Nicolas Cavalcante,M,21,Manutenção,Ricardo Borges,2307.54,2022-12-14,False
+504,Elisa Montenegro,F,40,Operações,Carlos Silva,2815.07,2019-11-15,False
+505,Henry Nunes,M,28,Financeiro,Roberto Lima,7183.75,2018-05-17,False
+506,Bruna Costela,F,30,Logística,Fernanda Nunes,2035.73,2025-05-07,False
+507,Agatha Rodrigues,F,29,Operações,Carlos Silva,5566.43,2025-03-03,True
+508,Théo Vasconcelos,M,26,Vendas,Marcos Dias,6074.04,2019-10-27,True
+509,José Miguel Teixeira,M,35,TI,Pedro Alves,4876.39,2024-11-30,False
+510,Erick Barbosa,M,26,Logística,Fernanda Nunes,7923.01,2025-08-13,False
+511,Dr. Benjamin Ferreira,M,37,Administrativo,Ana Souza,3989.95,2023-02-18,False
+512,Luiza Rezende,F,34,Logística,Fernanda Nunes,7226.43,2024-07-29,True
+513,Miguel Ramos,M,32,TI,Pedro Alves,1944.68,2021-03-09,True
+514,Isabelly Aragão,F,25,TI,Pedro Alves,3782.72,2025-04-24,True
+515,Amanda Melo,F,29,Vendas,Marcos Dias,7089.76,2021-09-16,False
+516,Sra. Nina Carvalho,F,42,Administrativo,Ana Souza,3784.98,2023-02-06,True
+517,Dra. Manuella Nunes,F,40,RH,Juliana Costa,5690.03,2021-10-29,True
+518,Yago Casa Grande,M,25,Financeiro,Roberto Lima,7011.3,2023-03-03,True
+519,Mariah Cardoso,F,35,RH,Juliana Costa,3421.02,2021-05-02,True
+520,Hellena Sales,F,42,RH,Juliana Costa,4008.26,2021-03-10,True
+521,Ravi Lucca Nogueira,M,18,Administrativo,Ana Souza,7914.74,2024-01-15,False
+522,Mariana Rezende,F,40,Vendas,Marcos Dias,5051.32,2024-08-21,True
+523,José Miguel Sá,M,28,Administrativo,Ana Souza,5317.86,2019-01-10,True
+524,Srta. Maria Alice Nunes,F,40,Operações,Carlos Silva,4792.97,2022-12-18,True
+525,Larissa da Rosa,F,27,Vendas,Marcos Dias,6061.77,2019-09-13,True
+526,Alexia Moura,F,18,TI,Pedro Alves,2043.38,2021-05-31,True
+527,Manuella Araújo,F,18,TI,Pedro Alves,4039.75,2022-05-22,True
+528,Heloísa da Mota,F,35,Administrativo,Ana Souza,6041.39,2023-05-28,True
+529,Fernando Araújo,M,37,Operações,Carlos Silva,2060.38,2022-11-23,False
+530,Joana Silva,F,25,Operações,Carlos Silva,5829.52,2023-07-29,False
+531,Dr. Heitor da Paz,M,41,Operações,Carlos Silva,6059.75,2025-10-28,True
+532,Thomas Guerra,M,18,Financeiro,Roberto Lima,3917.15,2018-06-26,True
+533,Juan Macedo,M,34,Administrativo,Ana Souza,3677.57,2019-06-24,True
+534,Otávio Ramos,M,22,Financeiro,Roberto Lima,4724.96,2025-06-14,False
+535,Mirella Ribeiro,F,28,TI,Pedro Alves,2522.51,2021-01-19,True
+536,Marcelo Lima,M,35,Administrativo,Ana Souza,6315.07,2023-12-20,True
+537,Luan Nascimento,M,26,Operações,Carlos Silva,1798.88,2020-03-18,True
+538,Luiz Henrique Correia,M,31,TI,Pedro Alves,5093.62,2023-11-22,True
+539,Joaquim Alves,M,45,Vendas,Marcos Dias,3591.71,2024-07-15,True
+540,Antônio Ferreira,M,29,Financeiro,Roberto Lima,5214.98,2019-02-08,True
+541,Ian Almeida,M,43,Operações,Carlos Silva,2950.7,2023-01-30,False
+542,Benício Pimenta,M,23,Vendas,Marcos Dias,7200.44,2021-12-20,True
+543,Lívia Nascimento,F,40,Financeiro,Roberto Lima,2061.51,2018-08-09,False
+544,Eloá da Cunha,F,49,Financeiro,Roberto Lima,6307.24,2024-06-23,True
+545,Isaque da Cruz,M,18,Manutenção,Ricardo Borges,6261.01,2023-03-21,True
+546,Thales Pires,M,27,TI,Pedro Alves,7560.58,2020-04-29,True
+547,Zoe Monteiro,F,40,Operações,Carlos Silva,1509.5,2021-02-18,True
+548,Luan Pires,M,32,Financeiro,Roberto Lima,2833.76,2021-04-06,True
+549,Luiz Fernando da Rocha,M,38,Operações,Carlos Silva,6125.74,2023-07-31,True
+550,Gabriela Cavalcanti,F,28,Vendas,Marcos Dias,4479.98,2026-03-22,True
+551,Dra. Catarina Jesus,F,35,TI,Pedro Alves,1986.4,2018-12-28,False
+552,João Miguel Nogueira,M,33,TI,Pedro Alves,3395.89,2019-07-25,True
+553,Lorena Pires,F,46,Vendas,Marcos Dias,3567.38,2024-09-21,False
+554,Gabriel Montenegro,M,37,RH,Juliana Costa,6569.59,2024-08-25,False
+555,Srta. Emanuelly Aparecida,F,38,TI,Pedro Alves,4529.36,2023-11-06,True
+556,Laura Machado,F,30,RH,Juliana Costa,3504.0,2021-09-04,False
+557,Srta. Gabriela Caldeira,F,30,TI,Pedro Alves,6871.51,2022-01-17,False
+558,Otávio Costa,M,30,Logística,Fernanda Nunes,2092.88,2019-12-17,False
+559,Dra. Gabriela Fogaça,F,38,Operações,Carlos Silva,3191.08,2019-08-22,False
+560,Vitória Monteiro,F,30,Vendas,Marcos Dias,5113.7,2024-09-13,False
+561,Luiz Miguel da Mota,M,37,Administrativo,Ana Souza,2289.45,2023-03-11,True
+562,Benjamin Aparecida,M,55,RH,Juliana Costa,2787.86,2025-06-10,True
+563,Letícia da Rosa,F,43,Administrativo,Ana Souza,7463.29,2021-08-22,True
+564,Eloah Carvalho,F,31,RH,Juliana Costa,6760.44,2021-03-26,True
+565,Dr. Otávio Mendonça,M,47,Logística,Fernanda Nunes,1777.53,2025-12-26,False
+566,Luiza Porto,F,30,Vendas,Marcos Dias,4724.82,2021-03-10,True
+567,Davi Lucca das Neves,M,18,Logística,Fernanda Nunes,7403.98,2021-10-03,False
+568,Joaquim Pires,M,24,TI,Pedro Alves,5491.69,2023-01-21,True
+569,Julia Viana,F,18,Manutenção,Ricardo Borges,7238.06,2026-04-18,False
+570,Leonardo Sousa,M,31,Vendas,Marcos Dias,4225.03,2018-11-10,True
+571,José Miguel Martins,M,35,RH,Juliana Costa,7931.12,2021-12-14,True
+572,Isadora Novais,F,51,Manutenção,Ricardo Borges,7432.4,2019-06-11,False
+573,Leandro Costa,M,38,TI,Pedro Alves,3572.7,2021-08-17,True
+574,Marcelo Mendes,M,32,Financeiro,Roberto Lima,6756.25,2025-12-10,True
+575,Rodrigo Almeida,M,43,RH,Juliana Costa,2150.87,2023-09-09,False
+576,Thiago Rios,M,18,Operações,Carlos Silva,5242.0,2021-11-20,False
+577,Vitor Hugo Ferreira,M,37,TI,Pedro Alves,3037.58,2021-04-01,True
+578,Henry Gabriel Ribeiro,M,42,Logística,Fernanda Nunes,6072.44,2025-03-24,True
+579,Henry Gabriel Costa,M,20,TI,Pedro Alves,6938.53,2024-04-01,True
+580,Breno Câmara,M,46,Financeiro,Roberto Lima,4687.84,2023-09-12,True
+581,Dr. Valentim Vieira,M,38,RH,Juliana Costa,4921.92,2020-07-23,True
+582,Dr. João Guilherme Moreira,M,30,RH,Juliana Costa,3714.93,2019-12-17,True
+583,Luiz Felipe da Cunha,M,41,Logística,Fernanda Nunes,1642.43,2019-03-04,True
+584,Laura Silva,F,57,Administrativo,Ana Souza,7743.63,2024-12-10,True
+585,Bryan Gonçalves,M,36,Vendas,Marcos Dias,3687.65,2022-07-20,True
+586,Beatriz Souza,F,37,Vendas,Marcos Dias,5719.67,2023-06-24,True
+587,Heitor da Conceição,M,30,Logística,Fernanda Nunes,5825.96,2023-05-06,False
+588,Lucas Gabriel Araújo,M,26,Financeiro,Roberto Lima,2655.1,2022-02-10,True
+589,Nathan Sales,M,43,Vendas,Marcos Dias,2683.53,2020-07-08,True
+590,Vicente Campos,M,26,RH,Juliana Costa,7588.47,2019-06-17,True
+591,Alícia Fernandes,F,35,RH,Juliana Costa,7885.47,2025-08-03,True
+592,Cecília Silveira,F,30,Administrativo,Ana Souza,4403.09,2022-08-11,True
+593,Laís Leão,F,39,Administrativo,Ana Souza,3168.28,2018-06-02,False
+594,Giovanna Nunes,F,38,Vendas,Marcos Dias,6261.8,2021-11-29,True
+595,Lunna Abreu,F,45,Manutenção,Ricardo Borges,3783.0,2020-10-21,True
+596,Luiz Fernando Moreira,M,29,RH,Juliana Costa,4433.37,2020-04-25,False
+597,Maria Alice Pereira,F,32,Operações,Carlos Silva,3197.33,2023-05-26,False
+598,Juan Azevedo,M,25,Vendas,Marcos Dias,6257.9,2021-09-11,True
+599,Helena da Paz,F,30,Administrativo,Ana Souza,5361.2,2026-02-03,True
+600,Ana Sophia Câmara,F,38,Operações,Carlos Silva,7625.87,2021-04-03,True
+601,Bruno Campos,M,42,TI,Pedro Alves,2158.18,2021-07-02,False
+602,Sra. Bárbara Sousa,F,25,Financeiro,Roberto Lima,3433.1,2021-05-30,True
+603,José Pedro Silveira,M,43,Manutenção,Ricardo Borges,1854.28,2021-06-11,False
+604,Sr. Luiz Miguel Monteiro,M,48,Manutenção,Ricardo Borges,2130.41,2021-08-31,False
+605,Ana Cecília Alves,F,39,Administrativo,Ana Souza,6984.5,2024-08-08,True
+606,Ana Beatriz Alves,F,53,Manutenção,Ricardo Borges,2092.39,2021-07-21,False
+607,Anna Liz Leão,F,27,Vendas,Marcos Dias,2712.79,2018-05-19,True
+608,Guilherme Mendonça,M,22,Financeiro,Roberto Lima,6941.01,2025-07-13,False
+609,Yan Brito,M,18,Administrativo,Ana Souza,5842.92,2021-06-20,False
+610,Arthur Gabriel Vargas,M,49,RH,Juliana Costa,6965.18,2018-12-29,True
+611,Bento Ramos,M,41,Manutenção,Ricardo Borges,4595.7,2025-02-18,True
+612,Sr. André Ramos,M,34,Operações,Carlos Silva,2281.83,2026-04-14,False
+613,Dr. Luiz Miguel Fonseca,M,37,TI,Pedro Alves,6754.99,2021-03-24,True
+614,Theodoro Lima,M,23,Vendas,Marcos Dias,7982.25,2024-06-01,True
+615,Laís Abreu,F,59,Financeiro,Roberto Lima,7420.23,2023-01-17,False
+616,Emanuelly Moraes,F,36,Vendas,Marcos Dias,5088.35,2025-11-02,True
+617,Lunna Pereira,F,36,Operações,Carlos Silva,2231.37,2023-11-27,False
+618,Caio da Mota,M,42,Administrativo,Ana Souza,5157.44,2023-11-03,True
+619,Sra. Maria Eduarda da Cruz,F,39,Logística,Fernanda Nunes,3216.89,2019-06-06,True
+620,Antônio Martins,M,37,Manutenção,Ricardo Borges,2619.3,2024-09-02,True
+621,Davi Luiz Casa Grande,M,27,Vendas,Marcos Dias,4072.65,2019-01-14,True
+622,Lavínia Ribeiro,F,39,Operações,Carlos Silva,7485.43,2019-05-04,False
+623,Sra. Beatriz Sales,F,53,Financeiro,Roberto Lima,3322.25,2026-02-04,True
+624,Ravi Lucca Teixeira,M,48,Administrativo,Ana Souza,2373.51,2019-10-29,False
+625,Ana Clara Pastor,F,50,Logística,Fernanda Nunes,6237.2,2020-11-01,False
+626,Luiz Fernando da Costa,M,29,Manutenção,Ricardo Borges,7437.31,2019-07-22,False
+627,Pietro Almeida,M,25,Logística,Fernanda Nunes,4849.25,2025-10-08,False
+628,Bento Pires,M,33,Vendas,Marcos Dias,6573.36,2025-07-17,True
+629,Sr. Arthur Gabriel Sá,M,35,TI,Pedro Alves,7188.67,2026-02-26,False
+630,Hellena Nunes,F,45,Operações,Carlos Silva,1828.64,2025-06-01,False
+631,Lívia da Mata,F,18,Logística,Fernanda Nunes,4783.32,2025-05-20,False
+632,Luiz Otávio Sampaio,M,50,Operações,Carlos Silva,3921.03,2022-07-11,False
+633,Luara Correia,F,33,Manutenção,Ricardo Borges,3737.62,2024-12-21,False
+634,Giovanna Cavalcante,F,30,Administrativo,Ana Souza,1678.43,2025-01-06,True
+635,Sr. Calebe Novais,M,24,RH,Juliana Costa,5707.97,2025-05-08,False
+636,Gabriel Gonçalves,M,18,Vendas,Marcos Dias,7120.09,2022-07-08,False
+637,Dr. Gabriel Andrade,M,43,Manutenção,Ricardo Borges,5707.92,2024-07-23,False
+638,Clara Vieira,F,35,Financeiro,Roberto Lima,6132.81,2020-03-12,True
+639,Juliana Montenegro,F,22,Vendas,Marcos Dias,4483.49,2024-12-25,False
+640,André Sá,M,22,Vendas,Marcos Dias,1547.76,2021-10-29,True
+641,Isadora Lopes,F,31,Logística,Fernanda Nunes,3440.09,2026-03-29,False
+642,Ana Laura Pastor,F,51,Financeiro,Roberto Lima,7099.7,2024-05-12,True
+643,Calebe Cirino,M,32,Financeiro,Roberto Lima,2474.54,2021-10-19,True
+644,Ana Júlia Barbosa,F,19,Vendas,Marcos Dias,5924.91,2021-04-12,False
+645,Ana Liz das Neves,F,32,Financeiro,Roberto Lima,7394.93,2018-09-08,True
+646,Ana Lívia Abreu,F,32,RH,Juliana Costa,6222.57,2024-09-01,True
+647,Evelyn Pires,F,18,Manutenção,Ricardo Borges,4797.55,2019-10-12,True
+648,Raquel Lopes,F,34,TI,Pedro Alves,2134.42,2019-12-04,False
+649,Rafaela Pinto,F,32,TI,Pedro Alves,5753.83,2018-06-11,True
+650,Maria Flor Peixoto,F,41,Financeiro,Roberto Lima,6622.59,2020-02-25,True
+651,Zoe da Rocha,F,53,Financeiro,Roberto Lima,7032.89,2021-01-06,True
+652,Cecília Freitas,F,46,Administrativo,Ana Souza,7281.27,2025-07-07,True
+653,Maria Fernanda Nogueira,F,32,Vendas,Marcos Dias,4185.2,2025-07-25,False
+654,Zoe Araújo,F,23,RH,Juliana Costa,4159.75,2025-05-12,True
+655,Levi Borges,M,60,Manutenção,Ricardo Borges,3556.49,2018-07-31,True
+656,Olívia Pimenta,F,35,Manutenção,Ricardo Borges,5601.71,2025-10-04,True
+657,Fernanda Azevedo,F,35,Operações,Carlos Silva,3277.93,2018-05-30,False
+658,Heloísa Ramos,F,34,TI,Pedro Alves,6603.87,2022-07-09,False
+659,Zoe da Mata,F,36,Vendas,Marcos Dias,4122.06,2024-05-01,False
+660,Yago da Luz,M,33,Operações,Carlos Silva,6249.28,2020-10-30,True
+661,Thiago Souza,M,29,RH,Juliana Costa,5898.86,2025-07-26,True
+662,Manuela Casa Grande,F,29,Logística,Fernanda Nunes,2338.05,2023-06-05,False
+663,Lucca da Luz,M,34,TI,Pedro Alves,6854.98,2019-10-10,True
+664,Maria Liz Castro,F,29,Logística,Fernanda Nunes,7271.83,2024-12-22,False
+665,Valentina Porto,F,27,Manutenção,Ricardo Borges,6375.75,2021-09-24,True
+666,Vitor Gabriel Casa Grande,M,36,Vendas,Marcos Dias,2984.72,2023-05-12,False
+667,Luigi Novaes,M,32,Operações,Carlos Silva,2300.55,2019-06-23,True
+668,Dra. Mariah Cunha,F,50,Vendas,Marcos Dias,6513.12,2026-03-07,True
+669,Luiz Fernando Costela,M,18,Operações,Carlos Silva,5748.19,2024-11-12,True
+670,Olivia da Conceição,F,45,Vendas,Marcos Dias,3971.65,2023-10-21,True
+671,Paulo Leão,M,47,TI,Pedro Alves,6018.75,2021-11-07,True
+672,Alexia Azevedo,F,18,Administrativo,Ana Souza,5548.19,2026-02-19,False
+673,Luigi Peixoto,M,31,Administrativo,Ana Souza,3337.59,2020-03-25,True
+674,Laís Cirino,F,31,RH,Juliana Costa,6904.74,2022-11-29,True
+675,Dra. Beatriz Nogueira,F,20,Vendas,Marcos Dias,2542.43,2026-01-26,True
+676,Fernanda Marques,F,27,Manutenção,Ricardo Borges,3024.28,2024-05-30,False
+677,Clara Barbosa,F,23,Administrativo,Ana Souza,2469.44,2020-01-26,False
+678,Luna Silva,F,52,Administrativo,Ana Souza,5688.19,2025-11-25,True
+679,Maria Clara Novaes,F,44,Financeiro,Roberto Lima,1825.52,2018-07-26,True
+680,Manuella Guerra,F,47,Financeiro,Roberto Lima,6710.37,2022-01-23,True
+681,Lucas Nogueira,M,42,Administrativo,Ana Souza,1562.87,2018-07-27,True
+682,Sophia Lima,F,23,Logística,Fernanda Nunes,7314.43,2020-08-10,False
+683,Vitória Camargo,F,29,Administrativo,Ana Souza,6797.27,2022-07-30,True
+684,Srta. Isabel Vieira,F,39,Manutenção,Ricardo Borges,6932.1,2023-10-10,False
+685,Luiz Gustavo Gonçalves,M,22,Vendas,Marcos Dias,2234.87,2019-05-20,False
+686,Dr. Eduardo Vargas,M,42,TI,Pedro Alves,4204.18,2025-09-11,True
+687,Enzo Gabriel Andrade,M,32,Manutenção,Ricardo Borges,5473.6,2023-01-05,True
+688,Kamilly da Mota,F,31,TI,Pedro Alves,7482.59,2019-05-25,True
+689,Dr. João Pedro Azevedo,M,42,Operações,Carlos Silva,3200.48,2023-10-06,True
+690,Ana Sophia Oliveira,F,39,RH,Juliana Costa,4874.15,2018-05-27,True
+691,Sr. Henry Araújo,M,31,Vendas,Marcos Dias,4632.54,2019-05-16,True
+692,Antony Nascimento,M,46,TI,Pedro Alves,1575.69,2025-02-14,True
+693,Sra. Ana Lívia Albuquerque,F,24,Manutenção,Ricardo Borges,7151.2,2020-04-21,False
+694,Raquel Sousa,F,41,RH,Juliana Costa,7805.94,2019-11-28,True
+695,Bella Garcia,F,40,Vendas,Marcos Dias,6811.17,2019-10-09,True
+696,Sr. Pietro Câmara,M,31,Manutenção,Ricardo Borges,7067.83,2021-10-26,False
+697,Luiz Otávio Lopes,M,38,Manutenção,Ricardo Borges,2167.18,2019-08-23,False
+698,Luiz Miguel Sousa,M,22,Operações,Carlos Silva,6646.59,2021-02-10,False
+699,Stephany da Mata,F,44,RH,Juliana Costa,7677.31,2022-05-27,False
+700,Sra. Sofia Rezende,F,33,RH,Juliana Costa,3657.82,2019-12-24,True
+701,Sophia Dias,F,29,Logística,Fernanda Nunes,2241.15,2023-02-15,False
+702,Ana Laura Carvalho,F,45,Logística,Fernanda Nunes,6894.25,2019-05-30,False
+703,Gustavo Henrique Souza,M,27,Logística,Fernanda Nunes,1797.56,2021-09-08,False
+704,Joaquim Fonseca,M,20,Vendas,Marcos Dias,3152.88,2021-03-24,False
+705,Yan Moura,M,19,Vendas,Marcos Dias,4470.8,2023-11-01,True
+706,Stella Cardoso,F,41,Administrativo,Ana Souza,1802.25,2022-02-09,True
+707,Ana Luiza Cavalcanti,F,22,Administrativo,Ana Souza,4473.02,2020-03-31,True
+708,Enzo Gabriel Mendes,M,52,Manutenção,Ricardo Borges,4947.37,2019-10-11,True
+709,Matheus Garcia,M,18,Manutenção,Ricardo Borges,5996.82,2018-10-20,True
+710,Sra. Agatha Cunha,F,51,Administrativo,Ana Souza,5773.89,2025-09-26,True
+711,Anna Liz Costela,F,37,Vendas,Marcos Dias,7866.75,2019-08-25,True
+712,Heloísa Silveira,F,34,Financeiro,Roberto Lima,7763.36,2026-02-26,True
+713,Joaquim Guerra,M,29,TI,Pedro Alves,4182.85,2021-09-26,True
+714,Maria Liz Albuquerque,F,38,Financeiro,Roberto Lima,6127.18,2025-11-30,True
+715,Léo Araújo,M,34,RH,Juliana Costa,5557.09,2020-12-02,True
+716,Davi Luiz Rios,M,46,TI,Pedro Alves,4775.31,2021-08-31,True
+717,Sra. Sara Rodrigues,F,36,Administrativo,Ana Souza,5154.82,2020-01-06,True
+718,Maria Laura Aparecida,F,36,Vendas,Marcos Dias,7203.6,2020-11-05,False
+719,Thiago da Mota,M,31,Administrativo,Ana Souza,3975.66,2025-07-10,False
+720,Breno Rodrigues,M,34,Financeiro,Roberto Lima,7892.96,2019-05-09,False
+721,Carolina Carvalho,F,38,Operações,Carlos Silva,2826.01,2023-03-17,False
+722,Benjamim Siqueira,M,18,Manutenção,Ricardo Borges,5504.71,2024-05-18,False
+723,Maria Vitória Cavalcanti,F,21,RH,Juliana Costa,3044.37,2019-11-27,True
+724,Ravi Fernandes,M,42,Financeiro,Roberto Lima,7522.15,2019-06-22,True
+725,Vitor Gabriel Porto,M,36,Logística,Fernanda Nunes,1584.27,2019-03-17,False
+726,Pedro Machado,M,33,Manutenção,Ricardo Borges,7424.66,2018-08-22,True
+727,Lucas Almeida,M,35,RH,Juliana Costa,3412.16,2025-03-12,True
+728,Murilo da Luz,M,38,TI,Pedro Alves,6278.02,2023-04-24,False
+729,Aurora Silva,F,29,Financeiro,Roberto Lima,2345.43,2025-07-06,False
+730,Larissa Martins,F,27,Logística,Fernanda Nunes,6112.98,2021-12-04,False
+731,Dr. Juan Abreu,M,36,Logística,Fernanda Nunes,6528.8,2023-11-02,True
+732,Dra. Anna Liz Brito,F,25,Financeiro,Roberto Lima,6634.4,2025-09-09,False
+733,Kaique Vieira,M,39,Logística,Fernanda Nunes,7720.42,2021-11-07,True
+734,Srta. Daniela Pires,F,18,TI,Pedro Alves,5030.02,2025-10-12,False
+735,Melina Alves,F,45,RH,Juliana Costa,3651.93,2023-04-21,True
+736,Luiz Otávio Brito,M,39,Manutenção,Ricardo Borges,2245.69,2025-02-18,False
+737,Danilo Dias,M,37,RH,Juliana Costa,5936.58,2025-05-27,True
+738,Dra. Maria Luiza Casa Grande,F,44,Administrativo,Ana Souza,3167.84,2022-12-05,False
+739,Eloah Cavalcanti,F,51,Logística,Fernanda Nunes,4664.23,2019-05-19,True
+740,Dom da Costa,M,45,Logística,Fernanda Nunes,7663.38,2023-01-12,True
+741,Luiz Henrique Ferreira,M,18,Operações,Carlos Silva,2870.08,2019-01-19,False
+742,Pedro Lucas Rodrigues,M,22,Vendas,Marcos Dias,2836.27,2019-02-22,True
+743,Anthony Gabriel Monteiro,M,28,Vendas,Marcos Dias,6354.79,2025-05-05,True
+744,Léo Azevedo,M,35,Logística,Fernanda Nunes,2068.89,2020-06-30,True
+745,Ravi Lucca Novais,M,40,Administrativo,Ana Souza,7421.41,2025-11-01,True
+746,Sra. Maria Andrade,F,27,Vendas,Marcos Dias,3556.63,2024-03-05,False
+747,João Gabriel Ribeiro,M,36,Operações,Carlos Silva,6413.74,2024-01-22,True
+748,Eduarda Porto,F,27,Administrativo,Ana Souza,7532.31,2024-09-20,True
+749,Josué Cassiano,M,28,Financeiro,Roberto Lima,3329.86,2025-02-10,True
+750,Sra. Ana Júlia da Luz,F,20,Operações,Carlos Silva,2516.1,2021-09-22,True
+751,Dr. Benício Farias,M,25,Financeiro,Roberto Lima,3437.37,2024-07-15,True
+752,Lucca Andrade,M,21,Logística,Fernanda Nunes,5097.91,2018-12-03,False
+753,Lívia Correia,F,25,Operações,Carlos Silva,4991.49,2022-06-04,False
+754,Kevin Casa Grande,M,45,Logística,Fernanda Nunes,4182.25,2025-08-29,True
+755,Luigi Pacheco,M,25,TI,Pedro Alves,2935.12,2021-08-15,False
+756,Fernando Moraes,M,61,TI,Pedro Alves,7034.02,2019-09-04,True
+757,Théo Melo,M,39,Manutenção,Ricardo Borges,3389.24,2024-06-10,False
+758,Clara Nunes,F,36,Manutenção,Ricardo Borges,3821.4,2023-02-22,False
+759,Dr. Luiz Miguel Carvalho,M,26,Financeiro,Roberto Lima,7350.77,2021-11-19,True
+760,João Gabriel Ribeiro,M,42,Financeiro,Roberto Lima,5176.09,2019-04-20,True
+761,Diego Cassiano,M,29,Vendas,Marcos Dias,1531.41,2021-01-07,False
+762,Melissa Lopes,F,36,Vendas,Marcos Dias,6960.72,2022-12-31,True
+763,Maria Fernanda Porto,F,60,Manutenção,Ricardo Borges,4394.83,2022-07-04,False
+764,Eduardo Correia,M,34,Administrativo,Ana Souza,5696.09,2020-03-17,True
+765,Diego Vargas,M,46,TI,Pedro Alves,3211.03,2019-06-11,False
+766,André Campos,M,27,Administrativo,Ana Souza,7022.32,2018-11-25,True
+767,Sr. Marcos Vinicius Viana,M,34,Vendas,Marcos Dias,7390.97,2025-05-14,True
+768,Dr. Ravy Fonseca,M,52,Manutenção,Ricardo Borges,3877.82,2021-01-16,True
+769,Felipe Rios,M,28,Financeiro,Roberto Lima,4520.56,2022-08-14,True
+770,Fernando Dias,M,53,Operações,Carlos Silva,7011.88,2021-11-26,True
+771,Luiz Henrique Ramos,M,42,TI,Pedro Alves,4400.43,2021-07-20,True
+772,Isabel Novais,F,29,TI,Pedro Alves,7604.64,2018-06-02,True
+773,Yuri Sales,M,41,RH,Juliana Costa,3218.32,2020-07-23,True
+774,Sofia Nunes,F,44,Logística,Fernanda Nunes,4552.88,2020-03-12,False
+775,Oliver Vasconcelos,M,41,Logística,Fernanda Nunes,6074.29,2018-08-17,True
+776,Cauã Brito,M,19,Financeiro,Roberto Lima,3948.29,2025-04-11,True
+777,Ana Sophia Leão,F,27,Administrativo,Ana Souza,3946.14,2025-06-27,True
+778,Sra. Lara Guerra,F,32,Logística,Fernanda Nunes,4664.6,2018-12-18,True
+779,Sra. Clarice da Rosa,F,34,TI,Pedro Alves,2576.44,2021-01-27,True
+780,Marcos Vinicius Brito,M,41,RH,Juliana Costa,2714.89,2021-03-21,True
+781,Sr. Rael Pinto,M,36,Administrativo,Ana Souza,4194.99,2021-06-02,False
+782,Júlia Martins,F,21,Manutenção,Ricardo Borges,2869.58,2023-11-03,True
+783,Levi Freitas,M,38,Operações,Carlos Silva,1780.44,2022-02-04,False
+784,Sr. Juan Araújo,M,41,Operações,Carlos Silva,1863.43,2020-05-06,False
+785,Rael Porto,M,40,Vendas,Marcos Dias,7210.31,2025-07-21,True
+786,Lucas Gabriel Rocha,M,45,Administrativo,Ana Souza,4419.82,2018-06-22,True
+787,Lucas Gabriel Pinto,M,43,TI,Pedro Alves,6897.36,2022-10-26,True
+788,Helena Azevedo,F,39,TI,Pedro Alves,2590.19,2023-11-05,True
+789,Luiz Henrique Aparecida,M,34,Administrativo,Ana Souza,3958.37,2025-02-05,False
+790,Luiz Gustavo Andrade,M,18,Vendas,Marcos Dias,5435.82,2019-06-06,True
+791,João Pedro Correia,M,39,Operações,Carlos Silva,2105.73,2026-04-02,True
+792,Beatriz Duarte,F,37,Operações,Carlos Silva,4893.29,2018-08-21,False
+793,João Gabriel Lopes,M,37,Vendas,Marcos Dias,7599.74,2025-07-14,True
+794,Dr. Vitor Gabriel da Cruz,M,22,Logística,Fernanda Nunes,4265.68,2025-05-11,True
+795,Ágatha Porto,F,24,Administrativo,Ana Souza,5388.9,2022-08-15,False
+796,Ravi Souza,M,45,Operações,Carlos Silva,5256.92,2025-11-27,False
+797,Srta. Zoe Correia,F,34,RH,Juliana Costa,4157.49,2025-11-03,True
+798,Elisa Monteiro,F,41,Financeiro,Roberto Lima,7057.35,2021-07-13,True
+799,Lunna Porto,F,35,Financeiro,Roberto Lima,6407.32,2024-12-02,True
+800,Dr. Yago Sá,M,35,Manutenção,Ricardo Borges,3906.38,2022-02-08,False
+801,Bella Sampaio,F,44,Financeiro,Roberto Lima,6532.26,2023-11-13,False
+802,Augusto Gonçalves,M,29,Administrativo,Ana Souza,4402.87,2023-07-20,False
+803,Catarina Pastor,F,35,RH,Juliana Costa,6609.53,2021-03-29,True
+804,Henry Cavalcanti,M,30,Operações,Carlos Silva,4029.17,2025-05-18,True
+805,Lorena Cavalcanti,F,30,TI,Pedro Alves,7518.1,2021-09-08,False
+806,Sophia Correia,F,31,RH,Juliana Costa,2020.26,2025-03-08,True
+807,Natália Duarte,F,37,Vendas,Marcos Dias,6125.44,2025-10-18,True
+808,Dra. Ana Luiza da Rocha,F,30,TI,Pedro Alves,4353.32,2023-08-03,True
+809,Lucas Gabriel Farias,M,47,Financeiro,Roberto Lima,1718.46,2021-09-12,True
+810,Yan Cunha,M,26,RH,Juliana Costa,5881.16,2020-05-19,True
+811,Diogo Cavalcante,M,33,TI,Pedro Alves,7979.31,2021-03-09,True
+812,Ana Sophia Duarte,F,30,Vendas,Marcos Dias,5309.52,2024-11-28,True
+813,Sr. Francisco Sampaio,M,49,Administrativo,Ana Souza,5072.35,2020-01-07,True
+814,Dra. Maysa Machado,F,36,Logística,Fernanda Nunes,7761.37,2019-08-10,True
+815,Maya Guerra,F,45,RH,Juliana Costa,7543.14,2024-01-25,True
+816,Dante Pereira,M,20,Vendas,Marcos Dias,5131.1,2024-11-05,False
+817,Evelyn Sampaio,F,37,Administrativo,Ana Souza,7194.73,2018-07-14,True
+818,Sarah Rocha,F,43,Manutenção,Ricardo Borges,5160.6,2020-10-21,True
+819,Júlia Silva,F,35,Manutenção,Ricardo Borges,7327.4,2025-03-22,False
+820,Vicente Silveira,M,45,Financeiro,Roberto Lima,3987.38,2019-05-26,False
+821,Srta. Isis Borges,F,29,RH,Juliana Costa,4180.77,2025-04-12,True
+822,Isaac Silva,M,49,Financeiro,Roberto Lima,3367.38,2019-07-31,True
+823,Diogo Machado,M,57,Logística,Fernanda Nunes,5104.58,2024-03-21,False
+824,Ana Carolina Sousa,F,31,RH,Juliana Costa,2688.1,2023-06-11,True
+825,Melissa Machado,F,30,RH,Juliana Costa,6291.23,2026-03-05,True
+826,José Pedro Monteiro,M,49,Financeiro,Roberto Lima,2989.85,2025-01-27,True
+827,Ravi Lucca Castro,M,50,Logística,Fernanda Nunes,6563.1,2024-05-03,False
+828,Pedro Henrique Machado,M,29,Manutenção,Ricardo Borges,6467.59,2024-01-08,False
+829,Isadora Ramos,F,30,Manutenção,Ricardo Borges,5534.34,2023-09-22,True
+830,Mariana Nascimento,F,32,Financeiro,Roberto Lima,2688.67,2024-07-05,True
+831,Diogo Garcia,M,21,Vendas,Marcos Dias,6376.1,2026-01-29,False
+832,Cecilia Cirino,F,25,Vendas,Marcos Dias,7607.75,2018-05-07,False
+833,Olivia Leão,F,24,TI,Pedro Alves,7847.3,2022-02-14,False
+834,Gustavo da Costa,M,27,Operações,Carlos Silva,5881.67,2023-04-05,False
+835,Manuella Siqueira,F,34,Logística,Fernanda Nunes,2716.49,2022-04-30,False
+836,Maria Sophia Pastor,F,37,Logística,Fernanda Nunes,2695.44,2024-12-16,False
+837,Fernanda Nogueira,F,50,Logística,Fernanda Nunes,7053.12,2020-03-20,False
+838,Benicio Fonseca,M,25,TI,Pedro Alves,6792.24,2021-01-20,True
+839,Rafaela Nascimento,F,44,Vendas,Marcos Dias,2774.41,2025-12-01,True
+840,Luiz Fernando Aparecida,M,32,Manutenção,Ricardo Borges,2647.95,2019-04-09,True
+841,Maria Liz Pires,F,34,Logística,Fernanda Nunes,3450.22,2025-02-16,True
+842,Rafael Moreira,M,41,Vendas,Marcos Dias,5988.53,2019-07-31,True
+843,Enzo Gabriel Cardoso,M,23,Manutenção,Ricardo Borges,4424.06,2021-12-10,False
+844,Caroline Sousa,F,38,Financeiro,Roberto Lima,1628.93,2022-06-17,True
+845,Nicolas Cardoso,M,36,RH,Juliana Costa,7865.93,2022-01-05,True
+846,Evelyn Araújo,F,39,Manutenção,Ricardo Borges,7282.61,2024-02-25,False
+847,Carlos Eduardo Moura,M,37,TI,Pedro Alves,5663.77,2022-11-02,True
+848,Dr. Felipe Ramos,M,59,Vendas,Marcos Dias,2014.23,2019-12-16,False
+849,Ana Vitória Rios,F,28,Financeiro,Roberto Lima,5435.0,2020-07-03,True
+850,Sabrina Macedo,F,29,Logística,Fernanda Nunes,4190.93,2019-12-23,False
+851,Natália Cavalcante,F,28,RH,Juliana Costa,7612.84,2025-03-24,False
+852,Sra. Elisa Machado,F,29,TI,Pedro Alves,2169.56,2023-06-07,True
+853,Sr. João Guilherme da Luz,M,28,Operações,Carlos Silva,6511.07,2019-02-04,True
+854,Evelyn das Neves,F,46,Administrativo,Ana Souza,5517.66,2025-05-30,True
+855,Alana Lopes,F,49,Vendas,Marcos Dias,2990.81,2025-09-08,False
+856,José Souza,M,29,TI,Pedro Alves,4923.83,2021-02-05,False
+857,Srta. Sabrina Fonseca,F,26,Logística,Fernanda Nunes,7117.57,2019-01-03,True
+858,Mariana Cavalcanti,F,39,Financeiro,Roberto Lima,2378.25,2020-08-07,True
+859,Ana Julia Carvalho,F,29,Manutenção,Ricardo Borges,4902.49,2019-07-10,False
+860,Sra. Camila Novais,F,41,Logística,Fernanda Nunes,5007.84,2024-07-17,False
+861,Maria Cecília Alves,F,37,Logística,Fernanda Nunes,3188.75,2022-03-24,False
+862,Emanuelly da Costa,F,19,TI,Pedro Alves,3363.95,2023-09-03,True
+863,Sra. Camila da Conceição,F,50,Manutenção,Ricardo Borges,3447.47,2022-08-04,True
+864,Leandro Nunes,M,52,RH,Juliana Costa,5063.38,2019-05-31,True
+865,Lara Alves,F,28,Vendas,Marcos Dias,3124.32,2018-10-21,True
+866,Mateus Porto,M,31,Vendas,Marcos Dias,3209.37,2025-03-03,False
+867,Helena Peixoto,F,37,Financeiro,Roberto Lima,5714.97,2025-04-01,True
+868,Yan Cardoso,M,38,RH,Juliana Costa,2685.65,2020-08-27,True
+869,Ana Beatriz Cirino,F,41,Manutenção,Ricardo Borges,6053.07,2021-11-17,False
+870,Yan Moura,M,55,TI,Pedro Alves,7803.16,2019-08-02,True
+871,Heloisa Araújo,F,33,Financeiro,Roberto Lima,2312.75,2020-11-04,False
+872,Cauê Freitas,M,27,Administrativo,Ana Souza,1595.71,2019-09-19,True
+873,Heloísa Novaes,F,21,Manutenção,Ricardo Borges,4513.95,2024-10-21,False
+874,Luiz Miguel Vargas,M,27,TI,Pedro Alves,3232.27,2023-01-26,True
+875,Luiz Henrique Aparecida,M,34,TI,Pedro Alves,7322.04,2020-03-27,True
+876,Dr. Thiago Sá,M,52,Operações,Carlos Silva,7834.89,2020-04-13,False
+877,Cauã Marques,M,29,Manutenção,Ricardo Borges,6294.52,2020-06-01,True
+878,Cauê Barros,M,37,Administrativo,Ana Souza,4573.37,2024-01-18,True
+879,Felipe Sampaio,M,34,Logística,Fernanda Nunes,5589.57,2022-11-27,True
+880,Luara Albuquerque,F,46,Administrativo,Ana Souza,4627.99,2019-09-16,True
+881,Dr. Paulo Câmara,M,60,Operações,Carlos Silva,7826.28,2024-06-30,False
+882,Arthur das Neves,M,29,Operações,Carlos Silva,6663.54,2021-08-01,False
+883,Luigi Leão,M,30,RH,Juliana Costa,7797.43,2022-02-19,True
+884,Emanuella Cirino,F,45,TI,Pedro Alves,6510.18,2020-12-31,True
+885,Valentim Pires,M,41,Logística,Fernanda Nunes,1888.54,2022-06-06,True
+886,Igor Sá,M,53,Administrativo,Ana Souza,4670.98,2023-04-14,True
+887,Pietra Sousa,F,40,Logística,Fernanda Nunes,6265.73,2022-11-27,False
+888,Eloá Araújo,F,31,TI,Pedro Alves,7341.31,2021-11-20,True
+889,Bianca Farias,F,40,Financeiro,Roberto Lima,2733.54,2022-04-30,True
+890,Dra. Maysa Campos,F,46,Manutenção,Ricardo Borges,7139.8,2019-06-18,True
+891,João Guilherme Pacheco,M,43,TI,Pedro Alves,4952.39,2018-11-21,True
+892,Emanuelly Cassiano,F,40,Logística,Fernanda Nunes,1504.68,2024-08-27,False
+893,Caio Lima,M,45,TI,Pedro Alves,5528.27,2026-03-21,True
+894,Lucas Gabriel Fernandes,M,46,Logística,Fernanda Nunes,5778.88,2025-04-23,False
+895,Apollo Garcia,M,48,Manutenção,Ricardo Borges,5484.76,2022-01-28,True
+896,João Lucas Freitas,M,41,Administrativo,Ana Souza,4900.8,2018-06-02,True
+897,Luiz Fernando Novaes,M,33,TI,Pedro Alves,7177.7,2023-06-06,True
+898,Ravi Lucca Camargo,M,36,Administrativo,Ana Souza,5211.58,2022-07-04,True
+899,João Guilherme Cavalcanti,M,47,Financeiro,Roberto Lima,3881.3,2023-02-22,False
+900,Ana Julia Marques,F,26,RH,Juliana Costa,7534.62,2024-10-29,True
+901,Olivia Mendes,F,38,Operações,Carlos Silva,5127.13,2022-05-04,False
+902,Dr. Isaque das Neves,M,31,Logística,Fernanda Nunes,6853.68,2024-05-02,False
+903,Bella Farias,F,35,Administrativo,Ana Souza,2006.58,2022-11-06,True
+904,Matheus Nogueira,M,47,Administrativo,Ana Souza,4955.8,2019-02-17,True
+905,Enzo Pereira,M,36,RH,Juliana Costa,5129.75,2026-01-14,True
+906,Gabrielly Barbosa,F,35,Logística,Fernanda Nunes,6066.58,2018-09-11,False
+907,Ana Lívia Viana,F,21,TI,Pedro Alves,4780.5,2023-04-06,True
+908,Aylla Cassiano,F,42,Manutenção,Ricardo Borges,7366.15,2022-11-27,True
+909,Sra. Luna Mendonça,F,41,Logística,Fernanda Nunes,6467.2,2019-09-13,True
+910,Enzo Gabriel Almeida,M,56,RH,Juliana Costa,3937.91,2024-11-28,True
+911,Bruna da Rocha,F,31,Logística,Fernanda Nunes,4408.75,2018-11-01,True
+912,Dr. Gael Henrique da Cunha,M,37,Financeiro,Roberto Lima,4864.46,2020-12-24,True
+913,Apollo da Conceição,M,37,Financeiro,Roberto Lima,2896.35,2019-07-13,True
+914,Dr. Luiz Gustavo Camargo,M,50,Financeiro,Roberto Lima,2112.87,2021-03-28,False
+915,Ágatha Montenegro,F,34,Financeiro,Roberto Lima,7282.56,2025-07-24,True
+916,Diego Campos,M,37,Financeiro,Roberto Lima,5208.17,2019-04-03,False
+917,Nina Vieira,F,41,Administrativo,Ana Souza,6653.88,2025-11-10,True
+918,Ana Vitória Gomes,F,36,Administrativo,Ana Souza,1742.92,2018-09-06,False
+919,Ana Carolina Macedo,F,30,Operações,Carlos Silva,3761.55,2026-01-08,False
+920,Igor da Cruz,M,36,Administrativo,Ana Souza,6359.91,2024-04-23,True
+921,Arthur Miguel Gonçalves,M,45,Vendas,Marcos Dias,3481.09,2019-08-09,True
+922,Mirella Vieira,F,24,TI,Pedro Alves,4765.61,2026-04-29,False
+923,Zoe Correia,F,36,Vendas,Marcos Dias,6393.46,2023-07-18,False
+924,Ana Beatriz Monteiro,F,27,Vendas,Marcos Dias,6611.39,2024-03-13,False
+925,Ian Cardoso,M,46,Manutenção,Ricardo Borges,5062.99,2023-05-30,False
+926,Luigi Sousa,M,19,Vendas,Marcos Dias,6453.21,2021-01-16,False
+927,João Miguel Macedo,M,29,Vendas,Marcos Dias,5147.59,2019-08-31,True
+928,Bento Ferreira,M,38,RH,Juliana Costa,3230.67,2018-07-24,True
+929,Henry Gabriel Correia,M,50,Administrativo,Ana Souza,5866.36,2021-08-17,True
+930,Aurora Mendes,F,34,Logística,Fernanda Nunes,5360.2,2021-02-13,False
+931,Rebeca Castro,F,29,Logística,Fernanda Nunes,5550.68,2018-07-23,True
+932,Luigi Sousa,M,53,RH,Juliana Costa,5954.83,2023-08-26,True
+933,Bernardo Cassiano,M,20,Administrativo,Ana Souza,6307.28,2024-05-22,True
+934,Manuela Porto,F,18,TI,Pedro Alves,1589.27,2021-03-07,False
+935,Lunna da Mata,F,39,Manutenção,Ricardo Borges,1647.86,2018-11-23,False
+936,Maria Júlia da Mata,F,29,RH,Juliana Costa,5067.2,2024-02-16,True
+937,Alice Cavalcanti,F,24,Operações,Carlos Silva,5289.53,2018-08-16,False
+938,Antônio Rodrigues,M,42,TI,Pedro Alves,3346.09,2021-12-01,True
+939,Helena Nascimento,F,37,Operações,Carlos Silva,5755.93,2020-11-24,False
+940,Manuela Carvalho,F,29,Financeiro,Roberto Lima,7117.83,2025-01-27,True
+941,Vitor Cirino,M,22,Vendas,Marcos Dias,7868.65,2023-09-30,True
+942,Raquel da Cruz,F,43,Logística,Fernanda Nunes,7134.02,2021-02-23,False
+943,Benjamim Cavalcante,M,41,Manutenção,Ricardo Borges,1758.39,2021-08-28,False
+944,Sra. Maria Helena da Costa,F,34,Manutenção,Ricardo Borges,6338.54,2023-04-25,True
+945,Olívia Cunha,F,53,Logística,Fernanda Nunes,3035.33,2024-07-24,True
+946,Sra. Daniela Machado,F,24,Operações,Carlos Silva,7211.4,2024-12-06,True
+947,Ana Lívia Almeida,F,19,Operações,Carlos Silva,2966.29,2022-08-05,False
+948,Gustavo Henrique Dias,M,28,TI,Pedro Alves,6244.28,2025-05-06,True
+949,Helena Macedo,F,34,RH,Juliana Costa,3062.35,2023-04-07,True
+950,Sophia Alves,F,37,Logística,Fernanda Nunes,5024.52,2023-04-06,False
+951,Bryan Macedo,M,32,RH,Juliana Costa,3508.49,2020-07-21,True
+952,Liz Borges,F,38,TI,Pedro Alves,7971.96,2018-05-15,False
+953,Milena Aragão,F,22,TI,Pedro Alves,1940.79,2026-03-26,True
+954,Ester Silveira,F,49,TI,Pedro Alves,6956.9,2024-05-21,False
+955,Rebeca Novaes,F,34,Logística,Fernanda Nunes,7747.78,2024-02-24,True
+956,Igor Rezende,M,46,Financeiro,Roberto Lima,6564.2,2021-06-19,False
+957,Sr. Emanuel Leão,M,38,Financeiro,Roberto Lima,5376.34,2020-05-16,False
+958,Ana Júlia Borges,F,39,Administrativo,Ana Souza,2371.56,2023-09-23,True
+959,Erick Fonseca,M,40,Logística,Fernanda Nunes,7038.84,2023-02-03,False
+960,Vitor da Costa,M,39,RH,Juliana Costa,1709.49,2019-10-06,False
+961,Clarice Andrade,F,41,Financeiro,Roberto Lima,2946.6,2025-08-07,False
+962,Sr. Luiz Miguel Rezende,M,48,RH,Juliana Costa,2651.01,2018-05-17,True
+963,Dra. Ana Beatriz Lima,F,36,Manutenção,Ricardo Borges,7134.04,2026-02-06,False
+964,Clara Santos,F,42,Operações,Carlos Silva,6181.31,2020-11-08,True
+965,José Machado,M,34,Operações,Carlos Silva,4435.46,2021-02-13,False
+966,Dra. Milena Pires,F,49,RH,Juliana Costa,7894.9,2022-03-23,True
+967,Bryan Vasconcelos,M,28,Operações,Carlos Silva,3392.67,2019-06-11,False
+968,Ayla Fernandes,F,53,Financeiro,Roberto Lima,2582.16,2025-04-16,True
+969,Ester Lima,F,34,TI,Pedro Alves,6894.31,2023-11-10,True
+970,Benjamim Jesus,M,20,Administrativo,Ana Souza,6561.75,2021-05-20,True
+971,Sra. Lara Moreira,F,36,TI,Pedro Alves,4188.14,2020-08-18,False
+972,Antonella Silva,F,28,RH,Juliana Costa,2086.17,2019-05-11,True
+973,Juan da Mata,M,43,TI,Pedro Alves,2092.74,2022-05-01,True
+974,Aylla Araújo,F,28,Administrativo,Ana Souza,6224.68,2018-10-31,True
+975,Alexia Fernandes,F,30,TI,Pedro Alves,5077.25,2019-07-04,False
+976,Sr. Mathias Mendonça,M,18,Logística,Fernanda Nunes,2553.81,2021-03-14,True
+977,Eloá da Costa,F,30,Operações,Carlos Silva,3502.4,2020-11-25,True
+978,José Pedro Souza,M,18,Financeiro,Roberto Lima,2264.1,2024-10-16,False
+979,Levi Vasconcelos,M,19,Financeiro,Roberto Lima,4481.18,2019-12-26,True
+980,Allana Nascimento,F,42,Operações,Carlos Silva,3046.21,2019-05-28,False
+981,Lívia Rezende,F,42,Vendas,Marcos Dias,2016.13,2018-06-06,False
+982,Enzo Correia,M,39,Financeiro,Roberto Lima,1817.97,2018-10-03,True
+983,Rafael Melo,M,25,Operações,Carlos Silva,7049.89,2019-08-25,True
+984,Maria Cecília Correia,F,34,Financeiro,Roberto Lima,7482.5,2024-06-25,True
+985,Vinicius Gonçalves,M,34,TI,Pedro Alves,5868.59,2018-05-09,True
+986,Alexia Leão,F,23,TI,Pedro Alves,6370.68,2020-05-07,False
+987,Sra. Hadassa Duarte,F,50,Financeiro,Roberto Lima,3895.7,2024-12-04,False
+988,Marcelo Camargo,M,43,Vendas,Marcos Dias,3403.41,2022-07-09,True
+989,Dra. Camila Vargas,F,32,Financeiro,Roberto Lima,4925.84,2025-10-31,True
+990,João Guilherme Guerra,M,35,Operações,Carlos Silva,5213.89,2018-08-30,True
+991,Alice Cardoso,F,37,Administrativo,Ana Souza,6206.48,2020-01-08,True
+992,Antonella Cardoso,F,18,Financeiro,Roberto Lima,5457.49,2025-06-27,True
+993,Lorenzo Gomes,M,32,Logística,Fernanda Nunes,5492.88,2025-12-05,True
+994,Maria Caldeira,F,28,Manutenção,Ricardo Borges,6751.87,2025-02-28,False
+995,Caleb Nascimento,M,24,Financeiro,Roberto Lima,1510.28,2021-12-10,False
+996,Benjamim Duarte,M,32,Administrativo,Ana Souza,6697.17,2024-03-08,True
+997,Maria Liz Porto,F,52,Logística,Fernanda Nunes,5142.7,2026-04-29,False
+998,Ana Beatriz Caldeira,F,41,RH,Juliana Costa,3153.71,2026-01-13,True
+999,José Gonçalves,M,29,Logística,Fernanda Nunes,2239.94,2025-04-05,False
+1000,Luiz Gustavo Novaes,M,40,Operações,Carlos Silva,2761.1,2020-12-12,True
+1001,Srta. Yasmin Ramos,F,48,Manutenção,Ricardo Borges,6682.15,2020-08-16,False
+1002,Sra. Raquel Ferreira,F,44,Manutenção,Ricardo Borges,4506.06,2020-02-08,True
+1003,Antonella da Rocha,F,35,Operações,Carlos Silva,5172.13,2022-08-12,True
+1004,Bryan da Cruz,M,28,Operações,Carlos Silva,5253.08,2021-11-04,True
+1005,João Lucas Rodrigues,M,41,Logística,Fernanda Nunes,7802.49,2024-07-26,False
+1006,Yan Vasconcelos,M,38,Vendas,Marcos Dias,5211.38,2021-04-25,True
+1007,Eloá Moura,F,43,Financeiro,Roberto Lima,6113.96,2023-12-09,False
+1008,Stella Montenegro,F,41,RH,Juliana Costa,4437.39,2021-06-18,True
+1009,Rael Correia,M,45,Financeiro,Roberto Lima,2229.5,2022-11-24,True
+1010,Sarah Rios,F,29,Administrativo,Ana Souza,4788.97,2020-07-09,True
+1011,Lucas da Luz,M,48,TI,Pedro Alves,3710.75,2019-11-23,True
+1012,Juliana Alves,F,36,Financeiro,Roberto Lima,2431.42,2025-11-05,True
+1013,Cauã Ramos,M,55,TI,Pedro Alves,6209.71,2024-10-24,True
+1014,Pedro Henrique Costa,M,28,Administrativo,Ana Souza,3521.38,2022-03-02,True
+1015,Caroline Nunes,F,52,Administrativo,Ana Souza,4534.69,2024-04-28,True
+1016,Arthur Gabriel Aragão,M,36,Financeiro,Roberto Lima,5254.14,2021-02-10,True
+1017,Paulo Andrade,M,28,Logística,Fernanda Nunes,2751.55,2021-06-09,False
+1018,Antônio Ribeiro,M,30,Manutenção,Ricardo Borges,3272.25,2026-04-03,False
+1019,Sr. Théo Brito,M,31,Administrativo,Ana Souza,5026.44,2024-03-06,True
+1020,Marcelo Garcia,M,39,Financeiro,Roberto Lima,2613.29,2020-02-11,True
+1021,Carlos Eduardo Araújo,M,40,Manutenção,Ricardo Borges,2345.48,2019-03-19,False
+1022,Sofia Araújo,F,29,Administrativo,Ana Souza,1849.7,2024-06-17,False
+1023,Ana Sophia Azevedo,F,34,Manutenção,Ricardo Borges,3530.86,2022-05-25,True
+1024,Larissa Camargo,F,56,Administrativo,Ana Souza,5190.63,2021-03-03,True
+1025,Isaque Silveira,M,52,Manutenção,Ricardo Borges,4461.3,2025-03-02,True
+1026,Maria Júlia Vargas,F,39,Manutenção,Ricardo Borges,3006.01,2024-04-10,True
+1027,Emanuella Sá,F,35,Financeiro,Roberto Lima,4048.5,2022-12-20,True
+1028,Marina Nascimento,F,36,Logística,Fernanda Nunes,4668.79,2025-10-19,False
+1029,Joana Porto,F,41,Manutenção,Ricardo Borges,6997.48,2025-12-06,False
+1030,Bernardo Pacheco,M,24,TI,Pedro Alves,4136.96,2021-11-23,False
+1031,Emilly Abreu,F,32,Administrativo,Ana Souza,4962.85,2026-01-19,True
+1032,Gabriel Jesus,M,18,RH,Juliana Costa,7830.3,2019-05-23,False
+1033,Maria Isis das Neves,F,38,Vendas,Marcos Dias,5186.87,2019-01-28,True
+1034,Arthur Gabriel Guerra,M,41,TI,Pedro Alves,6305.89,2020-07-28,True
+1035,Ana Sophia da Costa,F,30,Administrativo,Ana Souza,3614.96,2022-02-02,True
+1036,Srta. Eloá da Conceição,F,50,Financeiro,Roberto Lima,1952.45,2019-01-23,True
+1037,Srta. Isabelly Almeida,F,22,Vendas,Marcos Dias,4712.92,2021-02-03,False
+1038,Theodoro Fernandes,M,20,TI,Pedro Alves,6421.01,2023-04-06,False
+1039,Valentina Garcia,F,37,Financeiro,Roberto Lima,5501.22,2024-10-05,False
+1040,Luna da Rosa,F,45,Logística,Fernanda Nunes,5206.8,2025-05-22,False
+1041,Sra. Agatha Alves,F,51,Vendas,Marcos Dias,7936.88,2021-02-22,True
+1042,Luan Cavalcante,M,30,Vendas,Marcos Dias,7041.28,2023-04-09,True
+1043,Vitor Rezende,M,45,Operações,Carlos Silva,6071.8,2019-01-21,False
+1044,Yan Moura,M,34,Financeiro,Roberto Lima,3029.07,2018-07-23,True
+1045,Ana Lívia Alves,F,33,Logística,Fernanda Nunes,4139.21,2020-11-07,False
+1046,Ester Machado,F,43,TI,Pedro Alves,2403.95,2020-05-05,True
+1047,Sarah Gomes,F,41,Logística,Fernanda Nunes,2502.74,2021-04-15,True
+1048,Mathias Gonçalves,M,19,TI,Pedro Alves,1966.35,2019-12-21,True
+1049,Maya da Luz,F,49,Manutenção,Ricardo Borges,7837.34,2020-02-15,False
+1050,Mariana Sá,F,48,Vendas,Marcos Dias,7308.29,2021-11-10,True
+1051,Vitória Pereira,F,28,TI,Pedro Alves,4811.2,2025-03-13,True
+1052,Diogo Duarte,M,38,Logística,Fernanda Nunes,2707.64,2022-05-03,True
+1053,Maria Julia Brito,F,39,RH,Juliana Costa,4170.45,2022-05-15,True
+1054,Maria Vitória Câmara,F,37,Operações,Carlos Silva,6081.74,2024-12-26,True
+1055,Lorenzo Cunha,M,29,Administrativo,Ana Souza,6246.21,2020-05-03,True
+1056,Ana Beatriz Porto,F,28,Financeiro,Roberto Lima,4860.17,2022-02-01,True
+1057,Sophie Casa Grande,F,34,RH,Juliana Costa,5599.31,2020-09-03,True
+1058,Lorenzo Sá,M,46,Financeiro,Roberto Lima,7373.3,2022-12-20,False
+1059,Sra. Letícia da Cunha,F,40,Manutenção,Ricardo Borges,5230.77,2018-11-11,False
+1060,Maria Helena Campos,F,31,Financeiro,Roberto Lima,2588.8,2020-05-04,True
+1061,Srta. Raquel Fonseca,F,42,Financeiro,Roberto Lima,1899.22,2021-10-03,False
+1062,Sabrina Nogueira,F,18,Operações,Carlos Silva,6757.82,2023-02-19,False
+1063,Paulo da Mata,M,46,Administrativo,Ana Souza,4786.37,2022-12-04,True
+1064,Caroline Vasconcelos,F,18,TI,Pedro Alves,3288.91,2025-01-26,True
+1065,Vicente Alves,M,31,TI,Pedro Alves,5784.51,2018-08-25,False
+1066,Ayla Correia,F,23,RH,Juliana Costa,2675.26,2022-07-01,False
+1067,Sr. Henry Gabriel Araújo,M,22,Administrativo,Ana Souza,5371.04,2022-02-07,True
+1068,Lavínia Borges,F,46,Vendas,Marcos Dias,3046.66,2025-11-22,True
+1069,Isabela Alves,F,30,RH,Juliana Costa,1853.12,2020-04-23,True
+1070,Bento Alves,M,38,Operações,Carlos Silva,4516.1,2019-03-02,True
+1071,Cecília Jesus,F,34,RH,Juliana Costa,5942.81,2023-06-30,True
+1072,Arthur da Rosa,M,39,Vendas,Marcos Dias,3377.15,2021-03-11,False
+1073,Murilo Aparecida,M,35,Logística,Fernanda Nunes,2132.87,2023-04-15,False
+1074,Beatriz Teixeira,F,22,Vendas,Marcos Dias,3677.29,2019-12-15,False
+1075,Julia Siqueira,F,44,Vendas,Marcos Dias,6525.48,2026-02-12,True
+1076,Aylla Fernandes,F,30,RH,Juliana Costa,5905.17,2022-10-05,True
+1077,Vitor Gabriel Moraes,M,19,Operações,Carlos Silva,6905.98,2023-03-28,False
+1078,Mirella da Costa,F,30,Administrativo,Ana Souza,3784.86,2022-03-31,True
+1079,Enzo Andrade,M,50,Operações,Carlos Silva,5526.08,2018-12-26,True
+1080,José Pedro Campos,M,43,RH,Juliana Costa,6102.49,2026-01-29,True
+1081,Maria Julia Albuquerque,F,31,TI,Pedro Alves,5766.57,2022-01-06,True
+1082,Sr. Isaac Porto,M,31,TI,Pedro Alves,6021.75,2019-04-09,True
+1083,Ana Sophia Andrade,F,31,Administrativo,Ana Souza,7497.52,2024-07-02,True
+1084,Heloísa Martins,F,55,Logística,Fernanda Nunes,2552.78,2020-03-21,True
+1085,Maria Azevedo,F,38,Vendas,Marcos Dias,3662.26,2022-07-06,True
+1086,Oliver Moraes,M,39,Financeiro,Roberto Lima,4363.74,2024-03-10,True
+1087,Sr. José Pimenta,M,45,Vendas,Marcos Dias,5695.64,2022-01-22,True
+1088,João Pedro Aragão,M,37,Vendas,Marcos Dias,5490.78,2025-07-22,True
+1089,Diogo Cavalcanti,M,32,Financeiro,Roberto Lima,1726.6,2021-05-08,True
+1090,Rodrigo Pereira,M,33,Manutenção,Ricardo Borges,7327.33,2018-05-29,True
+1091,Catarina Brito,F,34,Operações,Carlos Silva,3231.84,2022-08-02,True
+1092,Isis Silveira,F,34,Operações,Carlos Silva,4607.91,2021-09-18,True
+1093,Eduardo Marques,M,42,Administrativo,Ana Souza,1521.5,2022-10-05,True
+1094,Théo Mendes,M,35,Manutenção,Ricardo Borges,5187.09,2020-02-02,False
+1095,Ester Vargas,F,42,Financeiro,Roberto Lima,1858.77,2021-02-27,True
+1096,Sara Oliveira,F,34,Logística,Fernanda Nunes,2022.97,2023-08-18,True
+1097,Sr. Josué Carvalho,M,35,RH,Juliana Costa,5104.09,2021-12-06,True
+1098,Ayla Azevedo,F,18,Financeiro,Roberto Lima,7326.99,2025-03-08,False
+1099,Aylla Pacheco,F,44,Administrativo,Ana Souza,6279.61,2019-03-25,True
+1100,Ana Julia Machado,F,38,RH,Juliana Costa,4026.99,2022-06-05,True
+1101,Maria Helena Farias,F,44,Manutenção,Ricardo Borges,7782.73,2025-07-08,False
+1102,Dr. Cauã Aragão,M,18,Logística,Fernanda Nunes,4135.8,2024-09-19,False
+1103,Sr. Daniel Fonseca,M,55,Manutenção,Ricardo Borges,6316.83,2022-01-16,False
+1104,Júlia Barbosa,F,33,TI,Pedro Alves,5749.9,2026-02-06,True
+1105,Luigi Fogaça,M,46,Operações,Carlos Silva,6058.43,2021-05-27,False
+1106,Sofia Sales,F,24,Operações,Carlos Silva,6834.8,2021-01-13,False
+1107,Valentim Pastor,M,41,Administrativo,Ana Souza,2242.17,2019-04-03,True
+1108,Diogo Teixeira,M,24,Administrativo,Ana Souza,4270.37,2025-11-25,True
+1109,Luiza Castro,F,28,Vendas,Marcos Dias,2285.22,2021-04-21,False
+1110,João Lucas Duarte,M,54,Logística,Fernanda Nunes,6467.48,2025-01-07,False
+1111,Lara Caldeira,F,33,Administrativo,Ana Souza,2418.04,2023-11-16,True
+1112,Esther Carvalho,F,37,TI,Pedro Alves,3083.69,2020-12-21,False
+1113,João Vitor Leão,M,43,Vendas,Marcos Dias,1601.6,2020-02-01,False
+1114,Bryan Vargas,M,39,TI,Pedro Alves,6093.82,2021-09-30,True
+1115,João Felipe Alves,M,36,Manutenção,Ricardo Borges,2840.04,2020-05-30,True
+1116,Emanuel Monteiro,M,38,Vendas,Marcos Dias,7597.58,2018-09-16,False
+1117,Sofia Araújo,F,59,TI,Pedro Alves,5478.32,2024-06-27,True
+1118,Lunna Albuquerque,F,34,Financeiro,Roberto Lima,4222.11,2025-06-10,False
+1119,Mariane Pastor,F,37,Administrativo,Ana Souza,7107.75,2021-02-07,True
+1120,Caio Casa Grande,M,45,Manutenção,Ricardo Borges,3296.77,2022-12-04,True
+1121,Maria Flor Cassiano,F,46,Manutenção,Ricardo Borges,2646.1,2025-07-23,False
+1122,Maya da Cruz,F,46,Logística,Fernanda Nunes,2862.33,2023-09-11,True
+1123,Pietro Melo,M,41,Manutenção,Ricardo Borges,2178.74,2020-01-21,False
+1124,Fernando Moreira,M,23,TI,Pedro Alves,4652.9,2022-03-12,True
+1125,Zoe Barbosa,F,51,Manutenção,Ricardo Borges,4223.93,2022-01-29,True
+1126,Francisco Mendonça,M,23,RH,Juliana Costa,3619.86,2023-06-25,True
+1127,Aylla Pimenta,F,38,RH,Juliana Costa,7293.87,2026-01-27,True
+1128,Sra. Daniela Pastor,F,27,Operações,Carlos Silva,2442.12,2021-05-23,False
+1129,Isadora Andrade,F,34,Vendas,Marcos Dias,2386.63,2026-02-23,False
+1130,Mathias Ramos,M,38,Financeiro,Roberto Lima,3683.29,2019-04-07,True
+1131,Dr. Cauê Fernandes,M,38,Financeiro,Roberto Lima,2222.21,2026-03-16,False
+1132,Sr. Bernardo Rezende,M,39,Logística,Fernanda Nunes,7261.66,2019-03-01,True
+1133,Caio Lima,M,51,TI,Pedro Alves,2062.08,2024-10-03,True
+1134,Carolina Pinto,F,39,RH,Juliana Costa,6940.43,2023-09-04,True
+1135,Carlos Eduardo Moraes,M,32,RH,Juliana Costa,3627.42,2022-08-16,True
+1136,Thales Pacheco,M,44,TI,Pedro Alves,4215.52,2019-08-16,True
+1137,Mirella Gomes,F,46,Operações,Carlos Silva,4952.29,2026-04-20,True
+1138,Alice Silva,F,22,Administrativo,Ana Souza,4719.35,2020-03-16,True
+1139,Enzo Gabriel Lopes,M,40,Vendas,Marcos Dias,2362.63,2025-08-14,True
+1140,Ravy Barros,M,42,Administrativo,Ana Souza,4618.59,2019-11-30,True
+1141,Allana Cardoso,F,32,Operações,Carlos Silva,4514.44,2020-08-18,True
+1142,Melissa Albuquerque,F,48,TI,Pedro Alves,5574.27,2020-10-01,False
+1143,Maria Clara Moraes,F,33,Administrativo,Ana Souza,7307.32,2021-09-11,False
+1144,Ana Júlia Costa,F,36,Vendas,Marcos Dias,6037.36,2023-04-12,True
+1145,Lucas Vargas,M,33,RH,Juliana Costa,5532.96,2021-09-12,True
+1146,Diogo Pacheco,M,35,Logística,Fernanda Nunes,2221.28,2025-08-08,False
+1147,Heloisa Farias,F,24,Logística,Fernanda Nunes,2639.24,2024-10-22,False
+1148,Lucca Sá,M,20,RH,Juliana Costa,7878.14,2019-03-19,False
+1149,Dr. Brayan Vieira,M,50,Manutenção,Ricardo Borges,6395.63,2018-07-28,False
+1150,Maitê Duarte,F,26,Financeiro,Roberto Lima,3301.44,2023-05-22,True
+1151,Bruno da Rocha,M,25,Manutenção,Ricardo Borges,4556.07,2023-11-04,True
+1152,Maria Luiza das Neves,F,18,Financeiro,Roberto Lima,5536.18,2025-06-22,True
+1153,Bernardo Moura,M,28,Administrativo,Ana Souza,7297.37,2024-08-25,False
+1154,Gabriela Lima,F,21,TI,Pedro Alves,7728.67,2020-09-17,False
+1155,Oliver Ribeiro,M,51,Administrativo,Ana Souza,4726.14,2020-01-25,True
+1156,Dra. Laís Lima,F,45,Operações,Carlos Silva,4207.49,2019-02-14,True
+1157,Stephany Correia,F,28,Manutenção,Ricardo Borges,4230.84,2021-06-29,False
+1158,Otto Nascimento,M,57,RH,Juliana Costa,1643.24,2021-01-26,True
+1159,Valentina Pacheco,F,44,Logística,Fernanda Nunes,5261.58,2021-08-18,True
+1160,Ana Castro,F,31,Manutenção,Ricardo Borges,4477.05,2022-03-22,True
+1161,Dr. Leonardo Moraes,M,18,Financeiro,Roberto Lima,6630.24,2019-09-23,False
+1162,Arthur Campos,M,57,Financeiro,Roberto Lima,2464.2,2019-08-14,True
+1163,Catarina Cirino,F,21,TI,Pedro Alves,2684.82,2025-03-15,True
+1164,Leandro Sampaio,M,18,TI,Pedro Alves,3046.38,2020-09-30,False
+1165,Maria Helena Machado,F,45,TI,Pedro Alves,3192.65,2019-05-10,True
+1166,Julia Vasconcelos,F,59,Operações,Carlos Silva,7857.15,2021-04-03,True
+1167,Mirella Correia,F,48,TI,Pedro Alves,2289.69,2019-03-30,True
+1168,Lorena da Paz,F,40,TI,Pedro Alves,7530.77,2022-07-27,True
+1169,Dra. Luna Rocha,F,40,Logística,Fernanda Nunes,4580.42,2025-01-11,True
+1170,Bruna Sampaio,F,43,TI,Pedro Alves,3701.45,2018-07-23,True
+1171,Juan Machado,M,42,Operações,Carlos Silva,5907.05,2019-09-28,False
+1172,Luana Aparecida,F,37,RH,Juliana Costa,3823.06,2020-02-14,True
+1173,Valentim Camargo,M,36,RH,Juliana Costa,6578.34,2020-02-23,True
+1174,Maria Helena da Mota,F,34,Administrativo,Ana Souza,5900.91,2026-02-22,True
+1175,Théo Aragão,M,27,Vendas,Marcos Dias,4688.02,2021-05-03,True
+1176,Isabel Fogaça,F,32,Operações,Carlos Silva,4084.13,2025-04-23,False
+1177,Aurora Andrade,F,18,Vendas,Marcos Dias,1579.24,2023-03-07,False
+1178,Sr. José Pedro Vasconcelos,M,34,Manutenção,Ricardo Borges,2902.02,2022-04-19,True
+1179,Hellena Sales,F,25,Vendas,Marcos Dias,3376.12,2020-04-11,True
+1180,Maria Luiza Rios,F,23,Vendas,Marcos Dias,2407.19,2021-08-22,False
+1181,Yasmin Correia,F,36,RH,Juliana Costa,4584.99,2025-02-10,True
+1182,Srta. Ana Lívia da Costa,F,48,Administrativo,Ana Souza,2074.91,2023-10-13,True
+1183,Luiz Gustavo Camargo,M,44,Vendas,Marcos Dias,5112.79,2023-02-11,True
+1184,André Moreira,M,19,TI,Pedro Alves,2709.04,2023-05-04,True
+1185,Maria Helena Sampaio,F,25,Operações,Carlos Silva,6924.8,2024-06-17,True
+1186,Bernardo Caldeira,M,44,Manutenção,Ricardo Borges,1674.46,2020-02-11,False
+1187,João Miguel Garcia,M,25,Manutenção,Ricardo Borges,5749.78,2020-06-06,False
+1188,Bernardo Nunes,M,32,Manutenção,Ricardo Borges,1684.88,2023-12-21,False
+1189,Sabrina Cunha,F,40,Administrativo,Ana Souza,5276.93,2025-07-27,True
+1190,Carlos Eduardo Cassiano,M,25,Manutenção,Ricardo Borges,3925.81,2024-04-12,False
+1191,Antony Vieira,M,36,Financeiro,Roberto Lima,5280.75,2024-05-15,True
+1192,Luara Moura,F,21,TI,Pedro Alves,2561.51,2019-03-30,False
+1193,Thales Novaes,M,28,Logística,Fernanda Nunes,3384.07,2022-06-24,True
+1194,Luiz Fernando Câmara,M,38,RH,Juliana Costa,6470.48,2018-10-19,True
+1195,Emanuella Albuquerque,F,19,Logística,Fernanda Nunes,6874.34,2022-10-04,False
+1196,Sr. Igor da Costa,M,39,Logística,Fernanda Nunes,4973.73,2026-04-05,False
+1197,Raquel Brito,F,34,TI,Pedro Alves,3924.59,2022-04-17,True
+1198,Josué Almeida,M,40,TI,Pedro Alves,2916.2,2021-03-06,True
+1199,Dra. Maria Isis da Cruz,F,37,Administrativo,Ana Souza,4493.19,2024-10-14,True
+1200,Ayla Silva,F,48,Operações,Carlos Silva,3763.36,2023-08-25,False
+1201,Srta. Maria Júlia Nascimento,F,36,Manutenção,Ricardo Borges,2619.35,2020-05-28,True
+1202,Luan Campos,M,30,Administrativo,Ana Souza,2336.64,2022-04-19,True
+1203,Dr. Thales da Paz,M,36,Financeiro,Roberto Lima,2863.97,2019-10-10,True
+1204,Sr. Gustavo Machado,M,40,Administrativo,Ana Souza,1622.24,2023-11-19,True
+1205,Dr. Felipe Barbosa,M,35,RH,Juliana Costa,1713.15,2021-11-28,True
+1206,Caio Pastor,M,35,Manutenção,Ricardo Borges,7405.44,2019-02-22,False
+1207,Felipe da Luz,M,27,Operações,Carlos Silva,6585.41,2021-07-18,False
+1208,Guilherme Cirino,M,28,RH,Juliana Costa,5858.9,2021-02-10,True
+1209,Maria Cecília Viana,F,20,Financeiro,Roberto Lima,3789.32,2023-08-17,True
+1210,Enzo Gabriel da Luz,M,52,RH,Juliana Costa,2144.19,2021-07-16,False
+1211,Enrico Santos,M,22,RH,Juliana Costa,7767.71,2025-07-17,True
+1212,Sr. Yago da Rosa,M,28,Operações,Carlos Silva,7507.51,2026-03-22,True
+1213,Dra. Isis Aparecida,F,27,Manutenção,Ricardo Borges,6037.86,2018-09-26,True
+1214,Enzo Gabriel Garcia,M,43,Administrativo,Ana Souza,6925.82,2020-07-31,True
+1215,Clarice Rocha,F,32,RH,Juliana Costa,2233.5,2023-03-02,False
+1216,Sr. Vitor Lima,M,47,Administrativo,Ana Souza,4722.8,2019-09-01,True
+1217,Breno Rodrigues,M,28,Operações,Carlos Silva,3632.75,2024-05-27,False
+1218,Emanuelly Nascimento,F,37,Financeiro,Roberto Lima,2968.18,2025-07-22,True
+1219,João Lucas Gonçalves,M,26,Vendas,Marcos Dias,7069.03,2021-03-27,True
+1220,Nicolas Alves,M,56,Logística,Fernanda Nunes,1583.11,2019-04-28,True
+1221,Carolina Guerra,F,23,Vendas,Marcos Dias,4897.31,2025-01-25,False
+1222,Sabrina Costela,F,38,Vendas,Marcos Dias,6017.74,2019-02-06,True
+1223,Lucca Pinto,M,41,TI,Pedro Alves,3864.11,2024-06-21,False
+1224,Ravi Sá,M,39,Vendas,Marcos Dias,3013.65,2019-12-07,True
+1225,Heloisa Melo,F,33,Financeiro,Roberto Lima,3814.63,2018-12-09,True
+1226,Sra. Lavínia Cirino,F,33,Manutenção,Ricardo Borges,2457.93,2019-06-11,False
+1227,Olívia da Cruz,F,35,Manutenção,Ricardo Borges,3000.34,2022-03-15,False
+1228,Anthony Gabriel Abreu,M,33,Operações,Carlos Silva,4737.88,2023-02-12,False
+1229,Luiz Otávio da Mota,M,44,Logística,Fernanda Nunes,3467.89,2018-10-09,True
+1230,Hadassa Rezende,F,57,Manutenção,Ricardo Borges,2812.56,2025-05-19,False
+1231,Laís Lopes,F,29,Financeiro,Roberto Lima,6761.63,2025-10-15,False
+1232,Pietra Castro,F,21,Operações,Carlos Silva,7220.82,2025-02-07,False
+1233,Mariana Pires,F,34,Vendas,Marcos Dias,4487.77,2018-08-07,True
+1234,Asafe Garcia,M,60,Financeiro,Roberto Lima,4694.62,2018-11-01,True
+1235,Luiz Miguel Montenegro,M,26,Manutenção,Ricardo Borges,5197.56,2025-11-04,True
+1236,Maria Sophia Aparecida,F,51,Manutenção,Ricardo Borges,5154.66,2021-10-05,False
+1237,Olívia Carvalho,F,51,Financeiro,Roberto Lima,5341.79,2021-03-04,True
+1238,Anna Liz Rios,F,29,Financeiro,Roberto Lima,1899.26,2021-11-18,False
+1239,Hadassa Fonseca,F,40,Logística,Fernanda Nunes,6762.1,2020-11-11,True
+1240,Alice Montenegro,F,51,Logística,Fernanda Nunes,2132.78,2025-02-04,False
+1241,Josué Carvalho,M,31,Logística,Fernanda Nunes,5798.06,2023-06-15,True
+1242,Caleb Siqueira,M,32,Administrativo,Ana Souza,7148.11,2019-07-26,True
+1243,Mateus Rezende,M,29,Logística,Fernanda Nunes,4495.91,2021-02-04,True
+1244,Maria Julia Sampaio,F,24,Vendas,Marcos Dias,1632.61,2024-05-29,False
+1245,Liz das Neves,F,28,Logística,Fernanda Nunes,5207.3,2025-08-17,False
+1246,Apollo Viana,M,22,Manutenção,Ricardo Borges,5990.62,2025-07-06,False
+1247,Alexandre Jesus,M,35,Logística,Fernanda Nunes,5496.38,2026-03-20,False
+1248,Davi Lucca Marques,M,27,Manutenção,Ricardo Borges,6962.47,2019-01-23,False
+1249,Eloah Rocha,F,37,Operações,Carlos Silva,7975.48,2019-09-25,False
+1250,Pietro Lima,M,19,Administrativo,Ana Souza,5347.12,2025-09-14,True
+1251,Maria Laura da Paz,F,38,Manutenção,Ricardo Borges,2863.3,2022-08-23,True
+1252,Dra. Emilly Correia,F,43,Financeiro,Roberto Lima,4313.92,2022-03-13,False
+1253,Mirella Vargas,F,18,Vendas,Marcos Dias,5562.27,2026-03-04,True
+1254,Dr. Yago Sampaio,M,38,TI,Pedro Alves,5580.99,2024-08-07,False
+1255,Dr. Leonardo da Rosa,M,47,Manutenção,Ricardo Borges,5795.24,2025-08-28,True
+1256,Natália Lima,F,22,Financeiro,Roberto Lima,7575.13,2020-09-04,False
+1257,Olivia Jesus,F,51,RH,Juliana Costa,4506.16,2023-07-25,True
+1258,Bruna da Rocha,F,39,Financeiro,Roberto Lima,4166.69,2026-02-24,True
+1259,Melina da Mota,F,27,RH,Juliana Costa,3235.08,2023-02-04,True
+1260,Srta. Sara Gomes,F,34,RH,Juliana Costa,3050.14,2019-04-15,False
+1261,Dra. Maysa Barros,F,40,Financeiro,Roberto Lima,4654.99,2021-08-17,True
+1262,Bryan Santos,M,35,Operações,Carlos Silva,2535.83,2023-02-15,False
+1263,Mathias Peixoto,M,40,Financeiro,Roberto Lima,5687.91,2019-04-27,True
+1264,Juan Sampaio,M,25,Operações,Carlos Silva,7087.3,2021-07-02,True
+1265,Pietra da Cruz,F,36,Administrativo,Ana Souza,7329.03,2023-11-12,True
+1266,Gael Henrique Melo,M,20,Vendas,Marcos Dias,3034.27,2020-08-19,False
+1267,Maria Liz Cavalcante,F,33,Administrativo,Ana Souza,4726.93,2022-09-13,True
+1268,Cecilia Carvalho,F,25,Logística,Fernanda Nunes,6910.17,2023-04-13,True
+1269,Maria Clara Fonseca,F,27,RH,Juliana Costa,2917.05,2024-02-05,True
+1270,Maitê Vieira,F,47,Financeiro,Roberto Lima,4154.44,2022-11-23,False
+1271,Heitor Casa Grande,M,45,Logística,Fernanda Nunes,3557.18,2025-05-26,True
+1272,Thomas Guerra,M,41,Financeiro,Roberto Lima,3859.49,2022-08-26,True
+1273,Henry Brito,M,24,Operações,Carlos Silva,6969.57,2021-07-18,True
+1274,Ana Vitória Pacheco,F,31,RH,Juliana Costa,5092.73,2023-11-13,True
+1275,Léo Caldeira,M,47,Logística,Fernanda Nunes,4976.92,2021-06-11,True
+1276,Ana Júlia Sampaio,F,36,Operações,Carlos Silva,7528.8,2019-11-12,False
+1277,Isabella Cardoso,F,58,RH,Juliana Costa,2867.51,2026-03-29,True
+1278,Maria Isis da Cunha,F,38,Logística,Fernanda Nunes,6630.56,2020-08-31,False
+1279,Ana Lívia Pinto,F,36,Manutenção,Ricardo Borges,6290.12,2023-12-24,False
+1280,Renan Novais,M,31,Vendas,Marcos Dias,6858.61,2024-08-23,True
+1281,Isabela Ferreira,F,36,Logística,Fernanda Nunes,5413.75,2019-08-28,True
+1282,Dr. Luiz Gustavo Leão,M,33,Manutenção,Ricardo Borges,6452.84,2023-05-06,False
+1283,Mathias Araújo,M,42,Manutenção,Ricardo Borges,1519.99,2021-07-02,False
+1284,Bryan Castro,M,44,Administrativo,Ana Souza,2525.85,2020-02-02,True
+1285,Brenda Pinto,F,27,TI,Pedro Alves,6652.17,2023-06-24,True
+1286,Sra. Luara Aparecida,F,21,TI,Pedro Alves,2627.61,2022-10-07,False
+1287,Noah Ribeiro,M,18,Financeiro,Roberto Lima,2048.59,2025-01-11,False
+1288,Mathias Abreu,M,40,Vendas,Marcos Dias,1634.78,2022-07-27,False
+1289,Davi Luiz Vargas,M,23,RH,Juliana Costa,7831.83,2019-04-19,True
+1290,André Souza,M,18,TI,Pedro Alves,4106.73,2022-07-16,False
+1291,Srta. Maria Flor Rezende,F,38,Administrativo,Ana Souza,2605.8,2020-08-17,False
+1292,Juliana Cunha,F,59,Vendas,Marcos Dias,6877.17,2018-06-07,False
+1293,José Miguel Araújo,M,34,RH,Juliana Costa,7649.34,2023-12-19,True
+1294,Ana da Conceição,F,43,Manutenção,Ricardo Borges,2346.3,2020-09-08,False
+1295,Dom Porto,M,35,Financeiro,Roberto Lima,4219.15,2020-11-16,False
+1296,Clara Albuquerque,F,34,Financeiro,Roberto Lima,3030.66,2023-02-10,True
+1297,Noah Cavalcanti,M,44,Manutenção,Ricardo Borges,1567.08,2021-06-17,False
+1298,Dr. Felipe Aparecida,M,32,Vendas,Marcos Dias,6136.68,2018-06-12,True
+1299,Dr. Rael Alves,M,37,Financeiro,Roberto Lima,2119.32,2023-03-04,False
+1300,Srta. Sofia Vieira,F,38,RH,Juliana Costa,7403.47,2019-01-02,True
+1301,Oliver Rocha,M,28,Operações,Carlos Silva,3148.77,2024-07-30,False
+1302,Gabriela Pereira,F,44,Vendas,Marcos Dias,2359.55,2023-04-17,False
+1303,Olívia Albuquerque,F,33,TI,Pedro Alves,2604.13,2023-01-20,True
+1304,Sr. Luiz Felipe Aragão,M,27,Manutenção,Ricardo Borges,2082.71,2023-06-19,False
+1305,Dr. Ravi Lucca Gomes,M,40,Financeiro,Roberto Lima,3536.25,2023-12-10,True
+1306,Sabrina Câmara,F,26,Financeiro,Roberto Lima,7520.54,2023-07-08,True
+1307,Brenda Andrade,F,35,Financeiro,Roberto Lima,4332.54,2023-07-26,True
+1308,Luiz Miguel Moreira,M,34,Manutenção,Ricardo Borges,5111.89,2019-02-13,True
+1309,Anthony Silveira,M,45,Manutenção,Ricardo Borges,2727.98,2020-10-28,False
+1310,Srta. Lavínia Borges,F,39,Manutenção,Ricardo Borges,2563.11,2018-11-15,False
+1311,Sr. Léo Pereira,M,34,Manutenção,Ricardo Borges,4369.88,2021-03-04,True
+1312,Kamilly Fogaça,F,43,Manutenção,Ricardo Borges,2231.19,2022-04-26,False
+1313,Cauã Correia,M,48,Logística,Fernanda Nunes,2824.27,2024-03-26,True
+1314,Gustavo Henrique Pastor,M,40,Financeiro,Roberto Lima,5293.06,2024-02-08,True
+1315,Manuella Fonseca,F,35,TI,Pedro Alves,7482.69,2025-01-01,True
+1316,Mariana das Neves,F,21,Administrativo,Ana Souza,1668.75,2024-07-07,True
+1317,Maysa Fogaça,F,24,Vendas,Marcos Dias,5337.2,2020-11-23,True
+1318,Pedro Henrique Sales,M,31,TI,Pedro Alves,2026.91,2025-03-22,True
+1319,Marina Ferreira,F,28,Manutenção,Ricardo Borges,5362.33,2019-02-23,True
+1320,Dra. Brenda Nascimento,F,33,Manutenção,Ricardo Borges,7658.22,2022-02-11,True
+1321,Kaique Mendonça,M,35,TI,Pedro Alves,7111.31,2019-09-10,True
+1322,Dr. Caleb Moreira,M,40,Operações,Carlos Silva,5056.52,2023-09-14,False
+1323,Isaque Rodrigues,M,34,Financeiro,Roberto Lima,3060.52,2024-09-30,True
+1324,Felipe Macedo,M,39,Operações,Carlos Silva,2559.11,2026-01-15,False
+1325,Sr. Dante Casa Grande,M,35,TI,Pedro Alves,3440.55,2024-03-22,True
+1326,Thales Machado,M,18,Financeiro,Roberto Lima,3833.79,2021-05-14,False
+1327,Lunna da Luz,F,25,RH,Juliana Costa,4395.38,2024-01-07,True
+1328,Vicente Souza,M,33,Vendas,Marcos Dias,6417.19,2022-10-21,True
+1329,Eloah Freitas,F,22,Vendas,Marcos Dias,2104.16,2019-11-18,True
+1330,Caleb Teixeira,M,40,RH,Juliana Costa,7549.34,2019-12-24,True
+1331,Maria Fernanda Cunha,F,50,Administrativo,Ana Souza,4543.42,2018-12-12,True
+1332,Ravi Gonçalves,M,47,Financeiro,Roberto Lima,7897.21,2026-03-13,True
+1333,Luísa Peixoto,F,32,RH,Juliana Costa,3420.63,2021-12-29,False
+1334,Calebe Nascimento,M,49,Operações,Carlos Silva,4819.24,2025-04-13,False
+1335,Dra. Nina da Rocha,F,36,Financeiro,Roberto Lima,3156.59,2023-06-14,True
+1336,Ana Júlia Cirino,F,31,Administrativo,Ana Souza,2667.09,2023-10-16,True
+1337,Lívia Brito,F,28,Administrativo,Ana Souza,7198.91,2023-12-06,True
+1338,Mirella Vasconcelos,F,31,Manutenção,Ricardo Borges,5554.77,2022-07-23,True
+1339,Davi Miguel Gonçalves,M,31,TI,Pedro Alves,2703.07,2026-01-21,True
+1340,Ana Lívia Ribeiro,F,36,Administrativo,Ana Souza,4973.44,2022-12-30,False
+1341,Raquel Gonçalves,F,36,TI,Pedro Alves,4491.06,2018-05-19,True
+1342,Lara Vieira,F,35,Manutenção,Ricardo Borges,5520.25,2024-07-16,False
+1343,Daniela Montenegro,F,39,Vendas,Marcos Dias,2069.63,2024-12-04,False
+1344,Caio da Luz,M,46,Operações,Carlos Silva,7083.58,2018-09-25,True
+1345,Mariana Vargas,F,44,RH,Juliana Costa,6973.58,2025-01-10,True
+1346,Evelyn Caldeira,F,20,Administrativo,Ana Souza,6503.19,2025-11-25,True
+1347,Otávio Silveira,M,18,Administrativo,Ana Souza,7365.7,2023-01-21,False
+1348,Maria Luiza Cassiano,F,44,Manutenção,Ricardo Borges,1627.58,2019-11-23,False
+1349,Isabel Teixeira,F,21,Financeiro,Roberto Lima,1830.99,2024-12-02,True
+1350,Catarina Brito,F,32,Vendas,Marcos Dias,7016.01,2021-10-19,True
+1351,Vitor Câmara,M,23,Financeiro,Roberto Lima,4668.73,2019-06-16,True
+1352,Ravy Andrade,M,18,Manutenção,Ricardo Borges,6142.89,2019-10-12,False
+1353,João Felipe Barros,M,40,Logística,Fernanda Nunes,3241.02,2026-02-08,True
+1354,Srta. Maysa Cunha,F,42,Administrativo,Ana Souza,5547.53,2020-01-22,True
+1355,João Lucas Siqueira,M,29,Vendas,Marcos Dias,2548.67,2019-11-11,True
+1356,Kaique da Mota,M,18,Manutenção,Ricardo Borges,4799.63,2019-02-20,False
+1357,Sr. Otto Pereira,M,29,Manutenção,Ricardo Borges,7240.63,2024-11-09,False
+1358,Bruna Novaes,F,38,Vendas,Marcos Dias,6673.82,2018-08-24,True
+1359,Dra. Gabrielly Borges,F,20,RH,Juliana Costa,5989.53,2020-08-11,True
+1360,Lucas da Mota,M,36,TI,Pedro Alves,2516.04,2021-08-02,True
+1361,Alana Aragão,F,34,Manutenção,Ricardo Borges,3025.67,2019-03-23,True
+1362,Olivia Silveira,F,40,Logística,Fernanda Nunes,3820.79,2022-05-01,True
+1363,Henry Gabriel Melo,M,36,Operações,Carlos Silva,3695.28,2025-07-16,False
+1364,Sra. Maysa Oliveira,F,25,RH,Juliana Costa,3175.84,2018-10-25,True
+1365,Dra. Aylla Castro,F,46,Operações,Carlos Silva,7326.07,2026-03-10,True
+1366,Sr. Theo Brito,M,33,Administrativo,Ana Souza,7523.11,2020-08-31,True
+1367,Sr. Diego Siqueira,M,34,Administrativo,Ana Souza,6580.74,2025-06-09,True
+1368,Thales Caldeira,M,25,Administrativo,Ana Souza,4797.49,2022-01-08,False
+1369,Srta. Caroline Pires,F,30,RH,Juliana Costa,2520.71,2020-08-24,True
+1370,Sr. Noah Cardoso,M,26,Manutenção,Ricardo Borges,2502.92,2020-01-27,True
+1371,Dr. Murilo Cirino,M,33,Administrativo,Ana Souza,4354.2,2021-01-02,True
+1372,Isabel Pinto,F,52,RH,Juliana Costa,3718.58,2019-10-14,False
+1373,Giovanna Cavalcante,F,21,Logística,Fernanda Nunes,3844.18,2024-02-29,False
+1374,Davi Luiz da Costa,M,18,Vendas,Marcos Dias,2396.96,2018-05-20,True
+1375,Srta. Manuella Mendes,F,49,Manutenção,Ricardo Borges,7634.31,2025-05-21,True
+1376,Dr. Pietro Cirino,M,32,Administrativo,Ana Souza,3698.97,2023-11-27,True
+1377,Joaquim Rezende,M,28,Vendas,Marcos Dias,4056.23,2018-08-08,True
+1378,Diego Teixeira,M,45,TI,Pedro Alves,7855.26,2023-01-29,True
+1379,Júlia Oliveira,F,28,Financeiro,Roberto Lima,4113.02,2024-10-22,True
+1380,Ana Cecília Marques,F,53,Financeiro,Roberto Lima,7410.0,2026-01-13,True
+1381,Isabela Lopes,F,41,TI,Pedro Alves,4400.23,2024-06-22,True
+1382,Jade Sales,F,30,Manutenção,Ricardo Borges,7269.89,2021-07-14,False
+1383,Mariane da Luz,F,56,RH,Juliana Costa,2047.83,2023-06-11,True
+1384,Sra. Rafaela da Luz,F,28,TI,Pedro Alves,2889.27,2025-12-14,True
+1385,Dr. Enzo Lopes,M,42,Logística,Fernanda Nunes,1652.24,2024-01-22,False
+1386,Sr. Renan Albuquerque,M,37,Financeiro,Roberto Lima,6909.49,2025-09-30,True
+1387,Benjamim Guerra,M,48,Administrativo,Ana Souza,6970.29,2021-09-13,True
+1388,José Pedro Pimenta,M,50,Administrativo,Ana Souza,6417.64,2023-02-22,True
+1389,Sarah Câmara,F,35,Operações,Carlos Silva,3703.37,2025-08-23,True
+1390,Maria Laura Dias,F,27,RH,Juliana Costa,3444.81,2022-01-16,True
+1391,Emanuelly da Rosa,F,39,TI,Pedro Alves,4877.83,2024-01-08,True
+1392,Luísa Moreira,F,28,RH,Juliana Costa,4453.01,2021-05-27,True
+1393,Bryan Cavalcanti,M,55,Vendas,Marcos Dias,2099.62,2018-06-30,False
+1394,Dra. Maria Clara Ferreira,F,36,RH,Juliana Costa,2007.47,2018-06-24,True
+1395,Gabriela Mendonça,F,31,Vendas,Marcos Dias,5297.97,2022-09-16,True
+1396,Fernanda Cavalcante,F,36,Manutenção,Ricardo Borges,6854.78,2018-08-16,False
+1397,Yago Casa Grande,M,21,Manutenção,Ricardo Borges,7792.21,2021-03-04,False
+1398,Dra. Marina Sales,F,25,RH,Juliana Costa,4576.81,2025-03-07,True
+1399,João Vitor Aragão,M,47,Logística,Fernanda Nunes,5410.4,2024-09-28,False
+1400,Sr. Valentim Correia,M,28,Financeiro,Roberto Lima,4898.05,2021-08-15,True
+1401,Eduarda Alves,F,24,Logística,Fernanda Nunes,3410.88,2020-09-23,False
+1402,Sr. Benjamin Guerra,M,40,Vendas,Marcos Dias,7589.33,2022-06-08,False
+1403,Bárbara da Rosa,F,46,TI,Pedro Alves,1513.56,2018-11-04,False
+1404,Kamilly Mendes,F,42,Operações,Carlos Silva,4627.65,2020-10-24,False
+1405,Maitê Martins,F,44,Logística,Fernanda Nunes,4588.98,2025-06-11,True
+1406,Eduarda da Rosa,F,27,TI,Pedro Alves,6450.91,2023-05-13,False
+1407,Sr. Levi Pereira,M,20,Logística,Fernanda Nunes,6698.78,2022-07-05,False
+1408,Rafaela Rodrigues,F,50,RH,Juliana Costa,3703.49,2019-05-15,True
+1409,Isis Câmara,F,31,Manutenção,Ricardo Borges,5698.46,2024-08-25,True
+1410,Levi Castro,M,32,Financeiro,Roberto Lima,5685.44,2018-11-18,True
+1411,Bernardo Almeida,M,48,Operações,Carlos Silva,6378.63,2021-11-13,False
+1412,Anthony Gabriel Fernandes,M,40,TI,Pedro Alves,3287.26,2021-02-22,True
+1413,Luiz Henrique Pinto,M,39,Manutenção,Ricardo Borges,6744.99,2022-12-24,False
+1414,Bella Araújo,F,56,Operações,Carlos Silva,7102.83,2021-04-14,True
+1415,Samuel Lopes,M,28,Vendas,Marcos Dias,7087.71,2019-02-21,False
+1416,Eduardo Marques,M,44,Administrativo,Ana Souza,5021.57,2018-10-08,True
+1417,Antony Viana,M,35,Administrativo,Ana Souza,3494.16,2025-06-04,False
+1418,João Gabriel Leão,M,37,Logística,Fernanda Nunes,1676.61,2019-03-24,False
+1419,Gael Henrique Fogaça,M,50,Logística,Fernanda Nunes,4183.35,2019-11-01,False
+1420,Isaac Montenegro,M,40,Administrativo,Ana Souza,2816.64,2023-03-30,True
+1421,Agatha Aparecida,F,40,Manutenção,Ricardo Borges,7670.82,2022-04-26,False
+1422,Luiz Henrique Moraes,M,45,Vendas,Marcos Dias,4647.11,2020-02-11,False
+1423,Emilly Silveira,F,31,Operações,Carlos Silva,5101.49,2021-02-23,False
+1424,Sarah Campos,F,26,TI,Pedro Alves,5193.6,2022-10-12,True
+1425,Cauã da Rocha,M,24,RH,Juliana Costa,3926.48,2022-08-23,True
+1426,Rebeca Alves,F,18,Vendas,Marcos Dias,1771.65,2020-03-18,True
+1427,Luiz Felipe da Rocha,M,55,Financeiro,Roberto Lima,1503.53,2025-02-28,True
+1428,Sophie Novaes,F,23,Financeiro,Roberto Lima,7995.07,2023-03-19,False
+1429,Nicolas Gonçalves,M,32,Financeiro,Roberto Lima,2549.21,2020-01-18,False
+1430,Sra. Juliana Macedo,F,32,Administrativo,Ana Souza,6039.79,2019-09-20,True
+1431,Dra. Cecília Casa Grande,F,38,Financeiro,Roberto Lima,2870.53,2023-09-14,True
+1432,Eloah Pimenta,F,43,Logística,Fernanda Nunes,7867.66,2020-05-10,False
+1433,Heloisa Montenegro,F,43,Logística,Fernanda Nunes,2869.06,2022-06-25,False
+1434,Luiz Fernando Vasconcelos,M,29,TI,Pedro Alves,5457.11,2023-06-01,False
+1435,Sophia Ramos,F,33,TI,Pedro Alves,5112.64,2024-01-29,True
+1436,Davi Lucas Jesus,M,37,Vendas,Marcos Dias,6617.48,2023-05-31,False
+1437,Bárbara Souza,F,32,Operações,Carlos Silva,5869.6,2024-10-19,True
+1438,Srta. Maria Julia Santos,F,51,Logística,Fernanda Nunes,2651.71,2025-07-20,True
+1439,Asafe Barros,M,39,Operações,Carlos Silva,4507.5,2021-11-18,False
+1440,Dr. Levi Cavalcanti,M,42,RH,Juliana Costa,6429.74,2020-12-02,True
+1441,Vitor Rios,M,41,RH,Juliana Costa,6805.83,2023-05-20,True
+1442,Lorenzo da Rocha,M,46,RH,Juliana Costa,7870.77,2024-12-26,False
+1443,Vitor Gabriel Nogueira,M,36,Manutenção,Ricardo Borges,1546.38,2019-01-18,False
+1444,Luna Oliveira,F,22,Administrativo,Ana Souza,5199.16,2018-05-17,True
+1445,Benjamin Nunes,M,38,TI,Pedro Alves,5323.07,2023-07-18,False
+1446,Lívia Fernandes,F,28,RH,Juliana Costa,2747.04,2025-06-05,True
+1447,Maria Júlia Cassiano,F,29,Financeiro,Roberto Lima,1512.71,2020-03-25,True
+1448,Dra. Mariane Dias,F,40,Operações,Carlos Silva,4311.56,2020-09-23,False
+1449,Hadassa da Costa,F,47,Manutenção,Ricardo Borges,3849.57,2025-11-11,True
+1450,Davi Leão,M,35,RH,Juliana Costa,3306.56,2022-08-16,True
+1451,Júlia da Mata,F,38,Operações,Carlos Silva,2764.95,2025-08-19,True
+1452,Raul Silva,M,52,Operações,Carlos Silva,7857.62,2025-06-03,False
+1453,Thomas Fogaça,M,37,RH,Juliana Costa,2569.13,2019-05-25,True
+1454,Caio Azevedo,M,61,Administrativo,Ana Souza,4619.78,2025-10-07,True
+1455,Maria Fernanda da Conceição,F,40,Logística,Fernanda Nunes,3106.5,2020-01-03,True
+1456,Ana Liz Carvalho,F,18,Operações,Carlos Silva,4877.89,2021-09-30,False
+1457,Isaac da Cunha,M,42,Manutenção,Ricardo Borges,5564.77,2024-03-21,False
+1458,Dom Sales,M,38,Operações,Carlos Silva,3953.07,2025-04-19,True
+1459,Luigi Rios,M,47,TI,Pedro Alves,7474.25,2021-10-06,True
+1460,Sr. José Monteiro,M,41,Vendas,Marcos Dias,2161.88,2025-11-21,False
+1461,Sofia Cardoso,F,33,Vendas,Marcos Dias,2122.9,2021-07-11,False
+1462,Emilly da Rocha,F,22,Operações,Carlos Silva,3995.48,2019-09-24,True
+1463,Clarice Cavalcante,F,32,Administrativo,Ana Souza,5730.99,2025-08-22,False
+1464,João Pedro Siqueira,M,26,Logística,Fernanda Nunes,2202.04,2023-08-12,True
+1465,Dr. João Lucas Rodrigues,M,29,RH,Juliana Costa,5642.86,2023-06-09,True
+1466,Gael Casa Grande,M,40,Manutenção,Ricardo Borges,3080.49,2023-11-28,False
+1467,Elisa Melo,F,51,Financeiro,Roberto Lima,4835.32,2018-09-28,True
+1468,Davi Miguel Pacheco,M,38,TI,Pedro Alves,4551.9,2018-08-25,True
+1469,Matheus Ferreira,M,23,Operações,Carlos Silva,1872.56,2019-07-22,False
+1470,Hellena Ramos,F,39,Operações,Carlos Silva,3734.8,2022-05-16,True
+1471,Sr. Ravi Lucca Nogueira,M,46,RH,Juliana Costa,3720.09,2024-11-20,True
+1472,Heloísa Rocha,F,28,Manutenção,Ricardo Borges,7038.06,2026-03-01,False
+1473,Alícia Cassiano,F,33,Financeiro,Roberto Lima,3636.02,2021-09-15,True
+1474,Stella Teixeira,F,35,Operações,Carlos Silva,2926.14,2025-08-25,False
+1475,Liz da Costa,F,27,RH,Juliana Costa,5555.48,2022-07-12,True
+1476,Lavínia Cassiano,F,41,Logística,Fernanda Nunes,2834.56,2021-04-10,True
+1477,Davi Lucas Barros,M,33,Logística,Fernanda Nunes,1979.25,2025-01-29,False
+1478,Maria Vitória Andrade,F,39,Financeiro,Roberto Lima,2763.62,2023-12-21,True
+1479,Marcos Vinicius Lima,M,26,Operações,Carlos Silva,2794.3,2019-08-24,False
+1480,Léo Nogueira,M,30,Financeiro,Roberto Lima,3708.81,2020-10-05,False
+1481,Henry Rocha,M,42,Operações,Carlos Silva,6978.73,2025-08-20,False
+1482,Milena Silva,F,31,TI,Pedro Alves,5756.65,2025-07-21,True
+1483,Maria Vitória Rezende,F,52,RH,Juliana Costa,4465.32,2022-05-17,True
+1484,Rafaela Porto,F,31,TI,Pedro Alves,7209.52,2022-06-30,False
+1485,Murilo Vieira,M,37,TI,Pedro Alves,2745.93,2023-07-09,True
+1486,Oliver Alves,M,44,Vendas,Marcos Dias,7486.59,2019-02-18,True
+1487,Gabriel Azevedo,M,20,Financeiro,Roberto Lima,3629.92,2023-02-28,True
+1488,Daniela Barros,F,18,TI,Pedro Alves,2860.04,2021-06-02,True
+1489,Danilo Pacheco,M,19,Administrativo,Ana Souza,4805.99,2024-06-15,True
+1490,Alice Moura,F,47,Logística,Fernanda Nunes,4872.8,2021-01-19,True
+1491,Júlia Cirino,F,29,Manutenção,Ricardo Borges,4579.43,2024-08-15,True
+1492,Oliver Dias,M,60,Operações,Carlos Silva,2926.92,2018-11-17,True
+1493,Gustavo Henrique Aparecida,M,29,Vendas,Marcos Dias,3488.99,2025-07-15,True
+1494,Lunna Moraes,F,36,Logística,Fernanda Nunes,5078.59,2025-07-11,False
+1495,Dra. Maysa Santos,F,50,Manutenção,Ricardo Borges,2996.15,2025-05-20,True
+1496,Eloá Leão,F,55,Logística,Fernanda Nunes,4432.48,2021-12-10,False
+1497,Jade Pacheco,F,55,Manutenção,Ricardo Borges,3274.63,2019-04-30,False
+1498,Sr. José Pedro Brito,M,47,Financeiro,Roberto Lima,3834.1,2019-12-24,True
+1499,Pietra da Cruz,F,45,Administrativo,Ana Souza,7522.94,2025-01-13,False
+1500,Sr. Josué Rezende,M,40,Operações,Carlos Silva,3669.43,2022-05-12,False
+1501,Antônio Viana,M,42,Financeiro,Roberto Lima,6086.68,2022-11-27,True
+1502,Dr. Augusto da Rosa,M,29,Financeiro,Roberto Lima,6505.49,2025-01-13,True
+1503,Srta. Alana Alves,F,26,Vendas,Marcos Dias,6842.1,2024-06-12,False
+1504,Heloísa Oliveira,F,34,TI,Pedro Alves,2979.26,2022-10-02,False
+1505,Evelyn Barbosa,F,33,RH,Juliana Costa,6196.32,2019-12-02,True
+1506,Gustavo Henrique Nunes,M,30,Logística,Fernanda Nunes,4287.15,2023-01-12,False
+1507,Brenda Pires,F,41,Manutenção,Ricardo Borges,7044.14,2020-03-20,False
+1508,Sra. Eduarda Gonçalves,F,44,TI,Pedro Alves,7631.8,2021-11-30,True
+1509,Maria Helena Andrade,F,35,Logística,Fernanda Nunes,2965.69,2025-09-08,True
+1510,Carolina Porto,F,49,Financeiro,Roberto Lima,5315.21,2019-03-17,False
+1511,Breno Garcia,M,23,TI,Pedro Alves,7852.08,2021-03-19,True
+1512,Letícia Cavalcante,F,33,Vendas,Marcos Dias,2827.33,2020-10-15,True
+1513,Ana Cecília Montenegro,F,27,RH,Juliana Costa,2206.15,2025-10-19,True
+1514,José Miguel Monteiro,M,18,Financeiro,Roberto Lima,2614.25,2021-12-13,False
+1515,Felipe Siqueira,M,34,Manutenção,Ricardo Borges,2713.5,2021-10-14,True
+1516,Ravy Teixeira,M,33,Financeiro,Roberto Lima,3014.76,2023-02-10,False
+1517,Sra. Rebeca Melo,F,50,Operações,Carlos Silva,4870.46,2020-10-28,True
+1518,Dra. Nina Fogaça,F,41,Vendas,Marcos Dias,2520.73,2021-06-25,True
+1519,Henry Gabriel Barbosa,M,24,Manutenção,Ricardo Borges,4028.45,2023-06-19,False
+1520,Dra. Lara Casa Grande,F,53,RH,Juliana Costa,4309.3,2023-02-03,True
+1521,Lucas Moreira,M,47,Financeiro,Roberto Lima,4766.09,2024-01-14,True
+1522,Lucas Leão,M,40,Operações,Carlos Silva,4397.26,2021-01-20,True
+1523,Luiza Macedo,F,32,RH,Juliana Costa,7416.97,2022-08-28,True
+1524,Leandro Casa Grande,M,25,Operações,Carlos Silva,3371.43,2021-12-27,False
+1525,Alícia Casa Grande,F,31,Financeiro,Roberto Lima,5484.68,2022-01-28,False
+1526,Sr. Luiz Miguel da Paz,M,45,RH,Juliana Costa,7349.77,2023-08-15,True
+1527,Enzo Gabriel Moraes,M,53,TI,Pedro Alves,4058.08,2018-05-24,False
+1528,Luana Fernandes,F,50,TI,Pedro Alves,7236.61,2024-02-16,True
+1529,Eduardo Cunha,M,30,Administrativo,Ana Souza,7406.79,2023-01-23,True
+1530,Emanuelly Porto,F,23,Administrativo,Ana Souza,1997.47,2023-05-17,True
+1531,Maria Luísa da Mata,F,36,Logística,Fernanda Nunes,4431.08,2020-07-10,True
+1532,Mateus Oliveira,M,18,Manutenção,Ricardo Borges,1975.77,2020-11-26,False
+1533,Dra. Aylla Marques,F,38,Vendas,Marcos Dias,6348.72,2022-01-03,False
+1534,Sra. Sofia Silveira,F,33,Operações,Carlos Silva,2245.44,2023-06-11,False
+1535,Maria Alice da Costa,F,30,Manutenção,Ricardo Borges,4498.82,2025-06-01,True
+1536,Nathan Sampaio,M,19,Manutenção,Ricardo Borges,4560.12,2022-10-08,False
+1537,Felipe Sá,M,40,Operações,Carlos Silva,2652.04,2020-09-11,True
+1538,Sr. Isaac Mendonça,M,29,TI,Pedro Alves,5864.05,2023-12-04,True
+1539,Srta. Mariana da Luz,F,23,Manutenção,Ricardo Borges,2656.61,2020-07-20,True
+1540,Ana Julia Martins,F,18,RH,Juliana Costa,6028.83,2019-10-11,True
+1541,Maria Eduarda da Cruz,F,34,Administrativo,Ana Souza,5987.25,2022-02-12,True
+1542,Natália da Rosa,F,52,Operações,Carlos Silva,6486.24,2024-01-21,False
+1543,Heitor Nunes,M,51,RH,Juliana Costa,2094.01,2022-12-08,True
+1544,Luiz Miguel da Cunha,M,30,Logística,Fernanda Nunes,5919.74,2019-10-05,True
+1545,Dr. Pietro Freitas,M,28,Administrativo,Ana Souza,6206.07,2024-12-14,True
+1546,Luiza Barbosa,F,39,Logística,Fernanda Nunes,5153.35,2019-05-07,False
+1547,Sara Farias,F,25,Vendas,Marcos Dias,2285.23,2025-01-10,False
+1548,Diego Teixeira,M,38,TI,Pedro Alves,4113.91,2023-10-08,True
+1549,Dr. Antony Azevedo,M,42,Manutenção,Ricardo Borges,1929.11,2021-02-19,False
+1550,Sr. Arthur Nascimento,M,47,Logística,Fernanda Nunes,1937.65,2025-02-18,False
+1551,Erick Lopes,M,33,Manutenção,Ricardo Borges,6131.45,2022-12-29,True
+1552,Fernanda Porto,F,32,TI,Pedro Alves,7733.73,2020-09-29,True
+1553,Felipe Cavalcanti,M,26,Vendas,Marcos Dias,3658.3,2019-05-12,True
+1554,Isabel Gomes,F,26,Logística,Fernanda Nunes,1938.84,2019-05-16,True
+1555,Dra. Letícia Garcia,F,32,Manutenção,Ricardo Borges,4821.67,2019-12-26,False
+1556,Lucas Gabriel Martins,M,38,Operações,Carlos Silva,1637.89,2022-09-26,False
+1557,Luna Siqueira,F,44,RH,Juliana Costa,6422.1,2021-07-05,False
+1558,Liz Sampaio,F,26,Logística,Fernanda Nunes,3428.0,2024-05-03,False
+1559,João Pedro Sá,M,49,Operações,Carlos Silva,7502.16,2020-04-17,True
+1560,Diogo Abreu,M,32,Logística,Fernanda Nunes,3307.82,2025-06-02,True
+1561,Dra. Bianca da Luz,F,34,Vendas,Marcos Dias,6378.58,2023-11-11,True
+1562,Theo Barbosa,M,27,Logística,Fernanda Nunes,2837.81,2019-08-10,True
+1563,Otávio Farias,M,18,RH,Juliana Costa,5452.41,2021-05-29,False
+1564,Igor Almeida,M,43,Manutenção,Ricardo Borges,1920.01,2023-08-19,True
+1565,Dr. Luiz Felipe Sá,M,42,Operações,Carlos Silva,7598.78,2025-05-21,False
+1566,Thiago Melo,M,32,RH,Juliana Costa,4798.26,2021-06-30,True
+1567,Benicio Pires,M,35,TI,Pedro Alves,3092.01,2024-06-11,True
+1568,Juliana Moreira,F,40,Financeiro,Roberto Lima,7790.22,2021-03-13,True
+1569,Oliver Ramos,M,19,Manutenção,Ricardo Borges,7681.59,2019-11-24,False
+1570,Sophie Correia,F,29,Manutenção,Ricardo Borges,4247.53,2019-06-07,False
+1571,Dra. Ana Julia Cassiano,F,42,TI,Pedro Alves,1628.77,2023-11-21,True
+1572,Heitor da Rocha,M,22,Financeiro,Roberto Lima,5093.54,2023-02-12,False
+1573,Gabriela Oliveira,F,37,Financeiro,Roberto Lima,3340.97,2023-12-07,True
+1574,Nathan Novais,M,21,Logística,Fernanda Nunes,6146.61,2025-07-06,True
+1575,Alexandre Rocha,M,39,Operações,Carlos Silva,7100.76,2021-12-28,False
+1576,Pietra Ribeiro,F,34,Vendas,Marcos Dias,7611.85,2020-06-16,False
+1577,Stella Dias,F,18,Manutenção,Ricardo Borges,5666.82,2020-05-14,False
+1578,Vicente Fernandes,M,46,Operações,Carlos Silva,4001.37,2019-09-26,False
+1579,Isabella da Rosa,F,27,Vendas,Marcos Dias,6513.26,2022-03-02,False
+1580,Maria Cecília Aragão,F,26,Manutenção,Ricardo Borges,6026.96,2022-07-23,True
+1581,Sr. Pietro Andrade,M,37,RH,Juliana Costa,4605.22,2020-11-10,True
+1582,Cauê Machado,M,46,Operações,Carlos Silva,3198.65,2022-03-16,True
+1583,Gael Novais,M,24,Financeiro,Roberto Lima,5413.97,2020-04-06,True
+1584,Nicolas Aparecida,M,35,Operações,Carlos Silva,6511.32,2020-08-12,True
+1585,Arthur Gabriel da Luz,M,39,Vendas,Marcos Dias,4870.49,2023-03-29,True
+1586,Rebeca Jesus,F,41,Vendas,Marcos Dias,5996.94,2020-09-19,True
+1587,Srta. Laura Costela,F,36,Vendas,Marcos Dias,6270.57,2023-11-10,True
+1588,Sr. Leonardo Brito,M,31,Administrativo,Ana Souza,5635.17,2021-03-07,True
+1589,Jade Camargo,F,26,TI,Pedro Alves,6366.75,2023-09-26,True
+1590,Diogo Guerra,M,35,Financeiro,Roberto Lima,7915.67,2021-09-03,False
+1591,Sarah Oliveira,F,24,Administrativo,Ana Souza,4912.25,2018-11-07,True
+1592,Dr. Ravi da Conceição,M,18,TI,Pedro Alves,3935.23,2024-11-12,False
+1593,Enzo da Rosa,M,39,TI,Pedro Alves,4429.3,2022-04-03,False
+1594,Gael Pimenta,M,44,Operações,Carlos Silva,6759.66,2020-08-17,True
+1595,Maya Montenegro,F,18,Vendas,Marcos Dias,5574.44,2025-01-26,True
+1596,Isaac da Cunha,M,24,TI,Pedro Alves,3405.32,2025-01-16,False
+1597,Mathias Azevedo,M,41,Logística,Fernanda Nunes,5306.7,2019-01-28,True
+1598,Enzo Gabriel Moura,M,55,Administrativo,Ana Souza,1896.87,2025-03-19,False
+1599,Eduardo Fogaça,M,35,Operações,Carlos Silva,2871.94,2022-06-11,False
+1600,Julia Campos,F,27,Financeiro,Roberto Lima,4576.01,2021-08-19,True
+1601,Pietra Aparecida,F,33,Logística,Fernanda Nunes,7996.39,2022-01-13,True
+1602,Luana Lopes,F,48,Vendas,Marcos Dias,5470.26,2021-10-26,True
+1603,Isaque Dias,M,28,Administrativo,Ana Souza,4469.98,2026-02-26,True
+1604,Davi Miguel Correia,M,27,TI,Pedro Alves,5412.41,2024-04-21,False
+1605,Ágatha Mendonça,F,30,RH,Juliana Costa,4437.47,2018-07-29,True
+1606,Paulo Nogueira,M,25,Vendas,Marcos Dias,1520.34,2021-08-31,True
+1607,Vitor Hugo Marques,M,36,Logística,Fernanda Nunes,5619.55,2021-05-28,True
+1608,Marcela Araújo,F,51,Logística,Fernanda Nunes,3018.13,2023-12-30,True
+1609,Raquel Costela,F,38,Administrativo,Ana Souza,4281.46,2019-06-20,True
+1610,Dra. Jade Moura,F,32,Administrativo,Ana Souza,3410.11,2025-08-14,False
+1611,Brayan Vieira,M,32,Operações,Carlos Silva,4736.51,2021-08-01,True
+1612,Pedro Lucas Sousa,M,19,Manutenção,Ricardo Borges,7326.66,2021-09-05,False
+1613,Arthur Miguel Moreira,M,43,RH,Juliana Costa,2875.67,2024-01-07,True
+1614,Francisco Pacheco,M,34,Administrativo,Ana Souza,4326.81,2021-03-27,False
+1615,Mariane Costa,F,33,Logística,Fernanda Nunes,6481.01,2023-08-28,False
+1616,Sr. Caio Barros,M,65,Manutenção,Ricardo Borges,5825.6,2020-09-02,True
+1617,Calebe Lima,M,37,Manutenção,Ricardo Borges,6671.01,2021-03-12,False
+1618,Rebeca Castro,F,27,Administrativo,Ana Souza,3950.57,2020-12-01,True
+1619,Esther Brito,F,30,Vendas,Marcos Dias,6754.91,2024-08-31,False
+1620,Ravi Lucca Vieira,M,46,Administrativo,Ana Souza,2079.41,2024-06-06,True
+1621,Ana Carolina Vargas,F,36,Administrativo,Ana Souza,2328.21,2022-05-08,False
+1622,Emilly Aragão,F,20,Operações,Carlos Silva,1902.25,2024-09-17,False
+1623,Sra. Sophia Teixeira,F,44,Vendas,Marcos Dias,6513.33,2023-04-11,True
+1624,Yago Marques,M,28,TI,Pedro Alves,2192.81,2021-10-23,True
+1625,Enzo Gabriel Sousa,M,53,Logística,Fernanda Nunes,6804.96,2025-03-16,False
+1626,Henrique da Mata,M,45,Manutenção,Ricardo Borges,5409.53,2026-02-10,True
+1627,Brenda Moraes,F,30,Operações,Carlos Silva,3507.79,2024-05-12,False
+1628,Daniel Cardoso,M,47,Manutenção,Ricardo Borges,4717.67,2018-07-03,False
+1629,Dr. Davi Lucas Pacheco,M,35,Logística,Fernanda Nunes,6881.25,2020-02-13,True
+1630,Cauê Ramos,M,43,RH,Juliana Costa,7500.53,2020-04-28,True
+1631,Clara Souza,F,39,Vendas,Marcos Dias,7898.53,2021-05-15,True
+1632,Fernanda Rios,F,26,Operações,Carlos Silva,3693.17,2020-11-14,True
+1633,Maria Sophia Azevedo,F,28,Vendas,Marcos Dias,1966.85,2021-06-29,False
+1634,Isabel Cavalcante,F,45,RH,Juliana Costa,2132.58,2020-12-17,True
+1635,Giovanna Melo,F,31,Operações,Carlos Silva,4473.96,2025-12-23,False
+1636,Mirella Caldeira,F,30,Manutenção,Ricardo Borges,7331.92,2023-11-23,True
+1637,Gael Henrique Cardoso,M,25,RH,Juliana Costa,3854.47,2022-02-05,False
+1638,Ana Sophia Casa Grande,F,39,TI,Pedro Alves,7677.59,2018-08-17,True
+1639,Augusto Pacheco,M,55,Operações,Carlos Silva,3811.3,2025-11-03,True
+1640,Camila Fonseca,F,24,Administrativo,Ana Souza,5357.05,2025-04-08,True
+1641,Sr. Marcelo Novaes,M,35,Vendas,Marcos Dias,1720.95,2025-10-24,False
+1642,Isadora Farias,F,49,TI,Pedro Alves,6543.02,2024-02-08,True
+1643,Maria Helena Gonçalves,F,34,Administrativo,Ana Souza,7121.82,2020-10-17,True
+1644,Carolina Leão,F,39,Manutenção,Ricardo Borges,1575.42,2022-07-21,False
+1645,Renan Mendes,M,24,RH,Juliana Costa,5314.53,2025-08-08,True
+1646,Sr. Liam Nascimento,M,39,Administrativo,Ana Souza,3995.74,2018-05-28,True
+1647,Dr. Ravi Lucca Machado,M,33,Financeiro,Roberto Lima,2146.37,2022-04-01,True
+1648,Maria Júlia Rocha,F,44,TI,Pedro Alves,6783.64,2023-07-16,True
+1649,Miguel Moraes,M,46,Manutenção,Ricardo Borges,4872.86,2022-06-27,True
+1650,Sr. Brayan Cavalcante,M,60,Administrativo,Ana Souza,7776.93,2025-02-14,False
+1651,Francisco Moreira,M,40,TI,Pedro Alves,5105.69,2022-05-23,False
+1652,Ian Aragão,M,38,TI,Pedro Alves,5742.16,2021-08-09,True
+1653,Mateus da Costa,M,36,Operações,Carlos Silva,7869.53,2021-03-31,False
+1654,Alice Pereira,F,31,TI,Pedro Alves,7851.17,2022-01-28,False
+1655,Ana Luiza Garcia,F,38,Operações,Carlos Silva,5784.52,2023-02-08,True
+1656,Mirella Cardoso,F,32,Logística,Fernanda Nunes,5440.12,2022-03-09,True
+1657,Caleb Nogueira,M,36,Operações,Carlos Silva,1738.77,2022-12-19,True
+1658,Sr. Davi Miguel Duarte,M,48,RH,Juliana Costa,5413.94,2023-07-31,True
+1659,Brenda Peixoto,F,24,TI,Pedro Alves,1983.34,2018-07-26,False
+1660,Luana Pacheco,F,46,TI,Pedro Alves,4464.44,2022-01-26,True
+1661,Dom Cassiano,M,48,TI,Pedro Alves,1958.63,2022-11-13,True
+1662,Ana Cecília Câmara,F,33,RH,Juliana Costa,5163.67,2019-05-13,True
+1663,Olívia Teixeira,F,18,TI,Pedro Alves,6840.19,2020-07-14,True
+1664,Gael Gonçalves,M,28,Vendas,Marcos Dias,7766.12,2025-01-26,False
+1665,Mariana Costela,F,47,Administrativo,Ana Souza,1928.74,2022-12-16,False
+1666,Liz Mendonça,F,34,Logística,Fernanda Nunes,2451.14,2018-10-31,False
+1667,Isabela Garcia,F,25,Administrativo,Ana Souza,7866.65,2025-08-05,True
+1668,Sr. Bryan Fogaça,M,29,Administrativo,Ana Souza,4922.09,2022-01-22,True
+1669,Vitor Nascimento,M,43,Manutenção,Ricardo Borges,4938.24,2021-09-01,True
+1670,Luiz Gustavo das Neves,M,40,Financeiro,Roberto Lima,7327.71,2020-08-18,True
+1671,Joaquim Ramos,M,32,Vendas,Marcos Dias,3743.62,2024-12-02,True
+1672,Sra. Hadassa Souza,F,31,Vendas,Marcos Dias,5350.02,2018-06-26,True
+1673,Asafe Peixoto,M,31,TI,Pedro Alves,2427.36,2023-08-08,False
+1674,Davi Luiz Jesus,M,25,Logística,Fernanda Nunes,5908.4,2022-01-16,True
+1675,Maria Cecília Lima,F,51,Manutenção,Ricardo Borges,6690.05,2022-04-28,False
+1676,Sr. Miguel Pastor,M,31,Vendas,Marcos Dias,3483.72,2024-04-18,True
+1677,Maria Cecília Nunes,F,47,Vendas,Marcos Dias,6994.1,2024-05-08,False
+1678,Dante Campos,M,50,RH,Juliana Costa,2573.24,2024-12-22,True
+1679,Bernardo Machado,M,44,Manutenção,Ricardo Borges,7754.08,2018-12-30,True
+1680,Catarina da Cunha,F,30,TI,Pedro Alves,4735.73,2020-12-09,True
+1681,Ana Vitória Fonseca,F,39,Administrativo,Ana Souza,1590.35,2022-08-26,True
+1682,Letícia da Cruz,F,34,Operações,Carlos Silva,6066.85,2018-05-07,False
+1683,Dra. Maria Liz Azevedo,F,25,Operações,Carlos Silva,7770.21,2021-02-22,True
+1684,Antônio Rocha,M,38,RH,Juliana Costa,1988.3,2024-11-19,True
+1685,Maria Fernanda Duarte,F,23,Operações,Carlos Silva,4720.8,2023-09-01,True
+1686,Diego Pacheco,M,46,Logística,Fernanda Nunes,6906.22,2024-09-17,True
+1687,Laura Caldeira,F,30,Financeiro,Roberto Lima,4640.31,2026-01-20,False
+1688,Breno Vargas,M,37,Vendas,Marcos Dias,7499.87,2020-09-11,True
+1689,Clarice Nascimento,F,37,Operações,Carlos Silva,7301.21,2025-02-06,False
+1690,Maria Sales,F,32,Operações,Carlos Silva,3635.59,2023-03-10,False
+1691,Bianca Pereira,F,40,TI,Pedro Alves,3804.46,2026-03-11,True
+1692,Daniel Mendes,M,30,Administrativo,Ana Souza,4169.67,2020-05-24,False
+1693,Calebe Moraes,M,43,Financeiro,Roberto Lima,4559.54,2025-09-27,True
+1694,Luana Rezende,F,21,TI,Pedro Alves,2206.52,2022-08-12,True
+1695,Dr. Nicolas Santos,M,36,TI,Pedro Alves,3799.3,2024-04-02,True
+1696,Dr. Yan Sampaio,M,54,RH,Juliana Costa,2732.19,2024-10-13,True
+1697,Pietro da Mota,M,24,Logística,Fernanda Nunes,2542.03,2022-04-05,False
+1698,Davi Vargas,M,28,Financeiro,Roberto Lima,4237.12,2023-11-10,True
+1699,Cecília Fonseca,F,40,TI,Pedro Alves,6382.08,2024-06-21,True
+1700,Isaque Casa Grande,M,36,Vendas,Marcos Dias,2213.26,2025-01-22,False
+1701,Srta. Rafaela Pacheco,F,38,TI,Pedro Alves,4750.01,2018-12-20,False
+1702,Ana Júlia da Cunha,F,39,Logística,Fernanda Nunes,7846.85,2025-08-13,False
+1703,Olivia Melo,F,41,Financeiro,Roberto Lima,4658.54,2024-07-21,False
+1704,Apollo da Mata,M,46,TI,Pedro Alves,3121.53,2026-01-13,True
+1705,Maria Luísa Sales,F,39,RH,Juliana Costa,2789.68,2020-07-21,True
+1706,Thales da Luz,M,32,TI,Pedro Alves,7951.59,2023-08-19,True
+1707,Dr. João Pedro da Rosa,M,41,RH,Juliana Costa,2359.92,2024-06-24,True
+1708,Sara Brito,F,53,TI,Pedro Alves,1614.8,2026-02-24,True
+1709,Mariana Nogueira,F,33,Vendas,Marcos Dias,4912.31,2024-09-12,True
+1710,Ana Clara Ramos,F,25,RH,Juliana Costa,4269.49,2023-11-29,True
+1711,Ester da Cunha,F,46,Operações,Carlos Silva,2215.36,2021-03-25,True
+1712,Breno Santos,M,33,Vendas,Marcos Dias,3578.97,2024-01-05,False
+1713,Ana Luiza Caldeira,F,18,Operações,Carlos Silva,2877.85,2020-03-14,True
+1714,Dra. Aurora Camargo,F,43,Administrativo,Ana Souza,2701.46,2025-12-09,True
+1715,Bryan Lopes,M,29,Financeiro,Roberto Lima,2129.77,2024-08-13,True
+1716,Amanda da Cunha,F,34,TI,Pedro Alves,3843.7,2019-06-06,True
+1717,Arthur Sá,M,38,Logística,Fernanda Nunes,5726.61,2020-10-22,False
+1718,Nathan Sousa,M,36,Administrativo,Ana Souza,5592.13,2020-04-27,False
+1719,Diego Rezende,M,42,RH,Juliana Costa,6080.29,2024-02-12,False
+1720,Eduarda Duarte,F,30,Logística,Fernanda Nunes,6214.78,2022-03-02,False
+1721,Paulo Farias,M,40,TI,Pedro Alves,2330.91,2021-05-07,True
+1722,Raquel Peixoto,F,32,Logística,Fernanda Nunes,4415.13,2018-05-28,True
+1723,Maria Luiza Souza,F,42,Administrativo,Ana Souza,4223.53,2024-11-13,True
+1724,Mathias Ferreira,M,41,Operações,Carlos Silva,5394.5,2019-01-09,False
+1725,Breno da Rosa,M,25,Operações,Carlos Silva,6663.54,2025-05-18,True
+1726,Milena da Mata,F,45,Vendas,Marcos Dias,5950.51,2019-12-22,True
+1727,Maria Helena Correia,F,29,TI,Pedro Alves,6379.73,2020-06-07,True
+1728,Alice da Rosa,F,43,Vendas,Marcos Dias,2845.01,2022-02-09,True
+1729,Sara Ribeiro,F,38,Operações,Carlos Silva,4774.82,2018-07-04,False
+1730,Dra. Maria Flor Ribeiro,F,53,RH,Juliana Costa,6103.66,2025-04-20,True
+1731,Vinícius Rocha,M,32,Operações,Carlos Silva,3396.98,2025-03-24,True
+1732,Sr. João Guilherme Porto,M,31,Financeiro,Roberto Lima,3257.83,2018-11-19,True
+1733,Lucca Aparecida,M,34,RH,Juliana Costa,4974.87,2026-01-25,True
+1734,Maya da Cruz,F,31,Logística,Fernanda Nunes,2041.1,2026-02-20,False
+1735,Srta. Letícia Cavalcanti,F,42,TI,Pedro Alves,7339.18,2025-03-14,True
+1736,Camila Azevedo,F,18,Operações,Carlos Silva,2925.32,2023-05-03,False
+1737,Dr. Thales Novaes,M,24,Operações,Carlos Silva,6196.91,2021-11-25,True
+1738,Marcelo Camargo,M,24,Financeiro,Roberto Lima,6809.51,2021-06-15,False
+1739,Dr. Isaque Machado,M,44,Vendas,Marcos Dias,4399.36,2023-03-14,False
+1740,Bruna Moura,F,52,TI,Pedro Alves,2108.99,2019-07-08,False
+1741,Apollo Vargas,M,33,TI,Pedro Alves,5202.78,2020-02-02,False
+1742,Théo Barros,M,33,Financeiro,Roberto Lima,3516.04,2025-07-19,True
+1743,Dr. Otto da Cunha,M,35,RH,Juliana Costa,2432.9,2018-07-20,True
+1744,Gabriel Cassiano,M,46,Vendas,Marcos Dias,6207.99,2024-06-13,True
+1745,Enrico Silva,M,25,Operações,Carlos Silva,3956.19,2023-05-31,True
+1746,Isaac Pinto,M,37,Operações,Carlos Silva,3114.23,2025-08-05,False
+1747,Guilherme Camargo,M,44,Operações,Carlos Silva,7724.51,2024-10-02,True
+1748,Eduardo da Cruz,M,40,Logística,Fernanda Nunes,2815.09,2021-07-16,True
+1749,Josué Moura,M,36,Manutenção,Ricardo Borges,3498.0,2024-11-21,False
+1750,Sr. Valentim Ribeiro,M,45,Financeiro,Roberto Lima,1637.85,2019-06-04,True
+1751,Sophie Brito,F,18,Administrativo,Ana Souza,2421.93,2018-11-16,False
+1752,Dra. Laís Santos,F,41,Vendas,Marcos Dias,2457.95,2018-08-26,False
+1753,Paulo Pastor,M,28,Vendas,Marcos Dias,4696.83,2025-12-06,False
+1754,Emanuelly Correia,F,18,Financeiro,Roberto Lima,1995.88,2022-02-14,False
+1755,Bryan Novaes,M,40,Administrativo,Ana Souza,5429.29,2020-12-25,True
+1756,Bella Correia,F,48,TI,Pedro Alves,2476.43,2021-01-18,False
+1757,Julia Fonseca,F,33,Financeiro,Roberto Lima,7190.11,2025-12-30,True
+1758,Maria Mendes,F,44,Logística,Fernanda Nunes,6769.68,2025-04-24,False
+1759,Diogo Duarte,M,51,Operações,Carlos Silva,6555.6,2019-07-21,False
+1760,Gabrielly da Rosa,F,48,Manutenção,Ricardo Borges,6795.22,2025-02-09,False
+1761,Benjamim Novais,M,51,Financeiro,Roberto Lima,2087.91,2024-04-08,False
+1762,Gabriela Monteiro,F,42,Vendas,Marcos Dias,3575.55,2026-01-21,True
+1763,Maria Isis Porto,F,35,Vendas,Marcos Dias,2398.44,2025-12-06,True
+1764,Camila da Costa,F,18,Vendas,Marcos Dias,5070.71,2025-01-20,False
+1765,Dra. Clarice Silveira,F,32,RH,Juliana Costa,2043.52,2020-01-12,True
+1766,Yuri Marques,M,26,RH,Juliana Costa,3028.75,2026-01-21,True
+1767,Maria Laura Garcia,F,56,Operações,Carlos Silva,5129.43,2021-10-22,True
+1768,Marina Rocha,F,33,Operações,Carlos Silva,3845.58,2021-06-12,True
+1769,Maysa Mendes,F,36,TI,Pedro Alves,4492.52,2021-02-14,True
+1770,Pedro Miguel Almeida,M,40,Vendas,Marcos Dias,2869.79,2022-06-02,True
+1771,Sr. Asafe Santos,M,35,Administrativo,Ana Souza,3953.5,2018-09-06,True
+1772,Kevin Pires,M,51,Logística,Fernanda Nunes,6059.11,2026-03-30,False
+1773,Cauê Pires,M,28,TI,Pedro Alves,2454.76,2022-12-15,False
+1774,Sra. Maria Alice Camargo,F,36,Operações,Carlos Silva,2473.16,2019-11-28,True
+1775,Isabela Pinto,F,27,Financeiro,Roberto Lima,4174.9,2022-06-10,True
+1776,Ana Sophia da Costa,F,21,Operações,Carlos Silva,2223.23,2022-04-07,False
+1777,José Pedro Jesus,M,28,TI,Pedro Alves,1570.64,2018-11-22,True
+1778,Sra. Ana Júlia da Mota,F,34,Manutenção,Ricardo Borges,7474.48,2023-11-26,True
+1779,Dr. Erick Viana,M,30,Vendas,Marcos Dias,3266.88,2026-03-03,False
+1780,Dr. Enzo Santos,M,28,TI,Pedro Alves,4102.62,2026-03-02,True
+1781,Manuela Caldeira,F,20,Administrativo,Ana Souza,4603.21,2021-05-05,False
+1782,Mathias Rocha,M,34,Vendas,Marcos Dias,1855.37,2021-10-11,False
+1783,Sr. Guilherme Cunha,M,19,Financeiro,Roberto Lima,2178.6,2022-04-09,True
+1784,Léo Novaes,M,42,Logística,Fernanda Nunes,3056.94,2021-03-14,False
+1785,Dr. Valentim Rodrigues,M,35,RH,Juliana Costa,6417.39,2023-09-09,True
+1786,Bernardo Farias,M,20,Operações,Carlos Silva,3249.59,2023-04-05,False
+1787,Asafe Moraes,M,31,Manutenção,Ricardo Borges,1812.32,2023-06-17,False
+1788,Maria Sophia Rios,F,27,Logística,Fernanda Nunes,7731.8,2018-12-17,False
+1789,Ísis Vargas,F,38,Vendas,Marcos Dias,7830.03,2026-04-13,False
+1790,Dr. Marcelo Vieira,M,48,Vendas,Marcos Dias,4764.15,2022-09-16,False
+1791,Emanuelly Nunes,F,18,Vendas,Marcos Dias,5311.33,2021-06-25,False
+1792,Sophia Sales,F,36,TI,Pedro Alves,2011.89,2020-10-11,True
+1793,Erick Silveira,M,33,RH,Juliana Costa,6748.59,2020-12-30,True
+1794,Dra. Daniela Nascimento,F,41,TI,Pedro Alves,4408.62,2022-10-13,True
+1795,Liam Azevedo,M,37,Vendas,Marcos Dias,7289.42,2025-11-17,False
+1796,Thiago Marques,M,27,RH,Juliana Costa,7727.1,2018-09-10,True
+1797,João Miguel Macedo,M,31,Administrativo,Ana Souza,2427.05,2019-01-16,True
+1798,Ana Lívia Novaes,F,27,Administrativo,Ana Souza,2111.74,2023-09-03,True
+1799,Pedro Nunes,M,45,TI,Pedro Alves,3320.76,2020-11-09,False
+1800,Isabelly Correia,F,35,TI,Pedro Alves,3176.64,2024-05-17,True
+1801,Caio Rios,M,54,Manutenção,Ricardo Borges,7608.89,2020-04-30,False
+1802,Alana Costela,F,34,Logística,Fernanda Nunes,4106.1,2020-05-23,True
+1803,Dra. Amanda Sales,F,27,TI,Pedro Alves,3883.76,2019-10-31,True
+1804,Luiz Otávio Lopes,M,19,Logística,Fernanda Nunes,5934.31,2023-09-24,False
+1805,Dr. Luigi Almeida,M,18,Operações,Carlos Silva,6316.78,2024-01-19,True
+1806,Theo Garcia,M,19,Operações,Carlos Silva,7044.89,2026-02-01,False
+1807,Davi Gonçalves,M,37,Vendas,Marcos Dias,2949.83,2018-05-26,True
+1808,Maria Isis Montenegro,F,40,Logística,Fernanda Nunes,4545.18,2020-05-17,True
+1809,Gabriel Câmara,M,19,Administrativo,Ana Souza,2671.78,2023-04-18,True
+1810,Lorena Moura,F,43,Vendas,Marcos Dias,2796.56,2024-10-18,False
+1811,Marcelo Peixoto,M,30,Manutenção,Ricardo Borges,6064.89,2024-07-01,False
+1812,Rael Rezende,M,36,Operações,Carlos Silva,7665.47,2022-03-31,False
+1813,Ana Vitória Silveira,F,51,Operações,Carlos Silva,1905.6,2020-03-07,True
+1814,Carlos Eduardo Cardoso,M,43,Manutenção,Ricardo Borges,1851.5,2019-08-03,True
+1815,Ana Julia Rocha,F,32,Vendas,Marcos Dias,3138.46,2026-04-07,False
+1816,Luiza Campos,F,26,Financeiro,Roberto Lima,2031.11,2019-09-28,False
+1817,Felipe Vargas,M,18,Vendas,Marcos Dias,5852.69,2020-11-07,True
+1818,Ana Carolina Novais,F,27,Administrativo,Ana Souza,3723.12,2026-03-11,False
+1819,Srta. Eloá Borges,F,32,Logística,Fernanda Nunes,4630.56,2022-05-13,True
+1820,Carolina Rezende,F,25,Vendas,Marcos Dias,7431.89,2019-07-05,True
+1821,Sr. Leonardo Mendes,M,33,RH,Juliana Costa,6197.7,2023-08-23,False
+1822,João Felipe Duarte,M,35,Logística,Fernanda Nunes,2478.29,2021-01-29,False
+1823,Bruno Melo,M,32,Logística,Fernanda Nunes,6648.11,2024-02-16,False
+1824,Laura Pires,F,28,Operações,Carlos Silva,7631.6,2024-08-06,True
+1825,Luiz Otávio Campos,M,36,Administrativo,Ana Souza,2921.05,2025-06-12,True
+1826,Dra. Zoe Lopes,F,39,TI,Pedro Alves,2904.89,2020-06-02,False
+1827,Manuella Barros,F,24,Operações,Carlos Silva,6789.57,2019-09-04,True
+1828,Gabrielly Cassiano,F,49,Administrativo,Ana Souza,5717.93,2019-04-07,True
+1829,Isadora Barros,F,34,Logística,Fernanda Nunes,4900.6,2024-12-17,False
+1830,Dra. Olívia Pacheco,F,35,TI,Pedro Alves,4284.49,2022-07-12,True
+1831,Sabrina Cavalcante,F,42,Vendas,Marcos Dias,3352.68,2025-01-08,True
+1832,Sr. Rodrigo Novaes,M,37,Financeiro,Roberto Lima,7969.86,2024-03-06,False
+1833,Evelyn Sousa,F,44,Operações,Carlos Silva,2173.89,2019-03-01,False
+1834,Maria Luísa Camargo,F,37,Administrativo,Ana Souza,4771.85,2019-02-12,True
+1835,Davi Brito,M,28,Vendas,Marcos Dias,2948.72,2024-02-15,False
+1836,Maria Helena Cardoso,F,38,RH,Juliana Costa,7678.58,2024-08-02,True
+1837,Jade Oliveira,F,23,Manutenção,Ricardo Borges,7401.96,2024-10-18,True
+1838,Dr. Carlos Eduardo Sousa,M,36,Vendas,Marcos Dias,7607.51,2020-04-13,True
+1839,Mariane Casa Grande,F,34,Financeiro,Roberto Lima,3498.08,2024-12-15,True
+1840,Luigi Silveira,M,32,RH,Juliana Costa,7351.22,2024-01-28,False
+1841,Olivia Camargo,F,33,TI,Pedro Alves,6965.0,2024-06-23,True
+1842,Manuella Alves,F,18,Logística,Fernanda Nunes,2607.67,2018-07-19,False
+1843,Dr. João Felipe Leão,M,29,Vendas,Marcos Dias,5505.74,2024-07-16,False
+1844,Luigi Duarte,M,35,Vendas,Marcos Dias,7606.05,2023-06-09,True
+1845,Srta. Isis da Cruz,F,36,Vendas,Marcos Dias,4862.3,2024-06-07,False
+1846,Sr. Pedro Henrique Novais,M,24,TI,Pedro Alves,5604.37,2022-02-24,True
+1847,Matheus Cardoso,M,47,Financeiro,Roberto Lima,7666.55,2021-04-06,False
+1848,Lucas Gabriel Cunha,M,26,Vendas,Marcos Dias,5587.81,2018-12-18,False
+1849,Joana Silva,F,44,Administrativo,Ana Souza,1664.38,2020-05-08,True
+1850,Daniel Teixeira,M,39,Logística,Fernanda Nunes,3058.19,2019-12-25,False
+1851,Rafaela Castro,F,28,RH,Juliana Costa,6507.55,2019-12-27,True
+1852,José Pedro da Rosa,M,52,TI,Pedro Alves,5649.51,2025-12-24,False
+1853,Calebe Martins,M,23,Manutenção,Ricardo Borges,2196.0,2023-08-11,False
+1854,Thomas Duarte,M,44,Administrativo,Ana Souza,4712.59,2019-11-02,True
+1855,Davi Luiz Aparecida,M,45,Vendas,Marcos Dias,4691.74,2023-05-01,False
+1856,Kaique Camargo,M,28,Administrativo,Ana Souza,5967.69,2023-04-09,True
+1857,Dom Guerra,M,48,Manutenção,Ricardo Borges,2668.74,2024-03-30,False
+1858,Vicente Mendonça,M,32,Operações,Carlos Silva,7843.45,2023-10-09,False
+1859,Dante Andrade,M,37,Operações,Carlos Silva,4891.37,2023-06-08,False
+1860,Bryan Pastor,M,37,Operações,Carlos Silva,4866.97,2021-01-14,False
+1861,Pedro Freitas,M,33,Logística,Fernanda Nunes,7340.72,2026-03-05,False
+1862,Benício da Luz,M,43,Administrativo,Ana Souza,3239.34,2018-09-12,True
+1863,Sra. Isis Farias,F,42,Logística,Fernanda Nunes,4535.78,2020-03-02,False
+1864,Bryan Lopes,M,18,Vendas,Marcos Dias,3125.61,2026-04-26,True
+1865,Luna Lima,F,48,Financeiro,Roberto Lima,2168.81,2021-03-28,True
+1866,Davi Miguel Pereira,M,18,TI,Pedro Alves,7699.45,2026-04-07,True
+1867,Maria Alice Sampaio,F,45,Vendas,Marcos Dias,6803.3,2018-05-20,True
+1868,Dr. Daniel Santos,M,46,Vendas,Marcos Dias,5186.42,2019-06-03,True
+1869,Sra. Ana Carolina Barbosa,F,24,Administrativo,Ana Souza,2587.12,2020-09-21,True
+1870,Dra. Alexia Andrade,F,30,Vendas,Marcos Dias,5425.23,2021-11-09,True
+1871,Sara Souza,F,23,Logística,Fernanda Nunes,1694.61,2022-02-25,False
+1872,Ana Sophia Aparecida,F,32,TI,Pedro Alves,3094.57,2025-06-15,True
+1873,Dra. Rebeca Rios,F,31,TI,Pedro Alves,2294.97,2025-08-15,False
+1874,Lorenzo Macedo,M,42,Logística,Fernanda Nunes,4524.95,2025-05-05,True
+1875,Emilly Pires,F,48,Administrativo,Ana Souza,3343.49,2022-06-06,True
+1876,Sr. Marcelo Rios,M,48,Financeiro,Roberto Lima,5230.66,2023-03-04,True
+1877,Ayla Rios,F,29,Vendas,Marcos Dias,6787.06,2024-02-14,False
+1878,Liz Rodrigues,F,32,Manutenção,Ricardo Borges,1804.15,2021-03-31,False
+1879,José Miguel Pereira,M,18,Manutenção,Ricardo Borges,5409.3,2019-03-13,False
+1880,Mariah Souza,F,26,Operações,Carlos Silva,1615.94,2024-11-07,False
+1881,Luiza Marques,F,44,Operações,Carlos Silva,3348.38,2018-08-27,False
+1882,Rebeca Mendonça,F,51,Operações,Carlos Silva,5691.04,2026-02-25,False
+1883,Sophia Sá,F,22,Vendas,Marcos Dias,3285.38,2020-09-14,False
+1884,Isabelly Lopes,F,29,Logística,Fernanda Nunes,5480.08,2020-04-03,True
+1885,Aylla da Cunha,F,34,Manutenção,Ricardo Borges,7016.37,2025-04-19,False
+1886,Carlos Eduardo Sá,M,37,Logística,Fernanda Nunes,1690.37,2020-11-14,False
+1887,Luana Rezende,F,26,Administrativo,Ana Souza,7099.03,2025-07-08,True
+1888,Igor Azevedo,M,39,Administrativo,Ana Souza,6206.7,2019-06-10,True
+1889,Daniel Pastor,M,30,Operações,Carlos Silva,3187.97,2024-01-04,False
+1890,Benjamim Andrade,M,34,Financeiro,Roberto Lima,3214.23,2025-06-28,True
+1891,Maria Sophia Lima,F,40,Vendas,Marcos Dias,6041.32,2020-06-22,True
+1892,Bryan Souza,M,35,Administrativo,Ana Souza,3575.66,2020-03-19,True
+1893,Manuela Martins,F,30,Vendas,Marcos Dias,5843.53,2019-02-20,False
+1894,Ísis Costa,F,33,Manutenção,Ricardo Borges,7846.27,2022-06-14,True
+1895,João Guilherme Vargas,M,34,RH,Juliana Costa,3214.78,2024-09-18,False
+1896,Sr. Kaique Novais,M,31,RH,Juliana Costa,6017.27,2021-04-03,True
+1897,Benjamin Silva,M,32,RH,Juliana Costa,5858.24,2025-01-18,True
+1898,Arthur Ferreira,M,50,Manutenção,Ricardo Borges,3712.93,2020-12-12,True
+1899,Gabriela Rocha,F,40,Logística,Fernanda Nunes,6105.33,2023-08-21,True
+1900,Sr. José Pedro da Costa,M,32,Administrativo,Ana Souza,2922.1,2025-08-11,True
+1901,Bianca Cassiano,F,41,RH,Juliana Costa,2721.7,2020-02-04,True
+1902,Vitor Hugo Gonçalves,M,31,Financeiro,Roberto Lima,2457.38,2022-04-18,True
+1903,Dr. Carlos Eduardo Porto,M,46,RH,Juliana Costa,7311.64,2020-05-02,False
+1904,Antonella Moraes,F,38,Manutenção,Ricardo Borges,3226.26,2018-12-14,False
+1905,Benicio Martins,M,33,Vendas,Marcos Dias,2479.03,2024-06-19,False
+1906,Hellena Vargas,F,39,Operações,Carlos Silva,3271.83,2019-06-04,True
+1907,Noah Lima,M,19,Vendas,Marcos Dias,3411.04,2023-05-12,False
+1908,Alana Alves,F,23,Manutenção,Ricardo Borges,2209.7,2025-09-05,False
+1909,Theo Teixeira,M,23,Administrativo,Ana Souza,2248.72,2022-08-11,False
+1910,Benjamim Lima,M,36,RH,Juliana Costa,4958.86,2021-04-05,True
+1911,Ana Carolina Aparecida,F,52,Vendas,Marcos Dias,4053.76,2018-07-29,True
+1912,Srta. Milena Costela,F,57,Financeiro,Roberto Lima,2837.08,2023-01-10,True
+1913,Ester Cardoso,F,41,Financeiro,Roberto Lima,6270.23,2026-04-12,True
+1914,Laura Sampaio,F,40,Manutenção,Ricardo Borges,7041.67,2022-10-27,False
+1915,Luigi Machado,M,18,Administrativo,Ana Souza,2717.74,2023-11-18,False
+1916,Sarah Moura,F,29,Operações,Carlos Silva,4281.5,2025-02-22,True
+1917,Lucas Fogaça,M,27,Administrativo,Ana Souza,5914.82,2022-05-02,True
+1918,Mathias Mendes,M,28,Manutenção,Ricardo Borges,4674.0,2025-02-05,False
+1919,Raquel Campos,F,33,Operações,Carlos Silva,6929.83,2024-06-29,False
+1920,Ian Carvalho,M,30,TI,Pedro Alves,2149.95,2024-12-19,False
+1921,Isadora Vasconcelos,F,18,Manutenção,Ricardo Borges,7933.66,2025-05-08,False
+1922,Júlia Sousa,F,42,Logística,Fernanda Nunes,1588.15,2023-09-27,True
+1923,Davi Miguel Cirino,M,24,Manutenção,Ricardo Borges,3254.59,2022-07-18,False
+1924,Ana Clara Siqueira,F,37,TI,Pedro Alves,7065.73,2024-11-26,False
+1925,Samuel Vasconcelos,M,55,Manutenção,Ricardo Borges,3088.39,2018-09-21,True
+1926,José Pedro Montenegro,M,25,Logística,Fernanda Nunes,6338.37,2026-04-18,True
+1927,Ana Laura Teixeira,F,18,Administrativo,Ana Souza,7201.44,2021-07-19,True
+1928,Dr. João Vitor Lima,M,32,Manutenção,Ricardo Borges,3224.51,2020-03-12,True
+1929,Maria Cardoso,F,46,Vendas,Marcos Dias,7644.23,2019-06-07,False
+1930,Bruno Souza,M,54,Logística,Fernanda Nunes,4317.49,2021-01-23,True
+1931,Caroline Camargo,F,22,Logística,Fernanda Nunes,2216.24,2021-11-10,True
+1932,Sra. Stella Marques,F,39,TI,Pedro Alves,5926.0,2025-09-29,True
+1933,Rafaela Fogaça,F,30,TI,Pedro Alves,4664.36,2021-02-19,True
+1934,Caleb Vasconcelos,M,33,Manutenção,Ricardo Borges,2912.61,2024-03-19,False
+1935,Maria Vitória Rodrigues,F,61,Manutenção,Ricardo Borges,1533.09,2021-11-15,True
+1936,Sra. Olívia Machado,F,19,Operações,Carlos Silva,2395.17,2019-05-13,False
+1937,Sr. Davi Lucas da Conceição,M,37,TI,Pedro Alves,6135.78,2018-12-02,True
+1938,Rhavi Araújo,M,39,Vendas,Marcos Dias,3390.21,2024-02-04,True
+1939,Maria Alice Martins,F,45,RH,Juliana Costa,4246.66,2022-04-22,False
+1940,Sara Pimenta,F,35,Financeiro,Roberto Lima,5380.75,2018-09-01,True
+1941,Bernardo Barros,M,38,Logística,Fernanda Nunes,5941.59,2019-07-20,False
+1942,Srta. Ana Clara Albuquerque,F,31,RH,Juliana Costa,3482.47,2024-07-05,True
+1943,Arthur Correia,M,37,Manutenção,Ricardo Borges,3943.78,2024-07-12,False
+1944,Srta. Maria Helena Vasconcelos,F,31,TI,Pedro Alves,6011.87,2024-03-26,True
+1945,Isadora Rodrigues,F,41,Logística,Fernanda Nunes,3802.26,2024-08-14,True
+1946,Ravy Barbosa,M,31,Manutenção,Ricardo Borges,7431.63,2019-01-26,True
+1947,Lorenzo Oliveira,M,38,Administrativo,Ana Souza,5498.86,2025-09-05,True
+1948,Emanuel Pimenta,M,34,Logística,Fernanda Nunes,5535.78,2021-06-15,True
+1949,Natália Sousa,F,46,Operações,Carlos Silva,2318.58,2021-02-12,False
+1950,Dr. Emanuel Azevedo,M,34,Manutenção,Ricardo Borges,2050.28,2025-03-14,True
+1951,Maria Alice Siqueira,F,18,Administrativo,Ana Souza,5363.21,2019-09-10,True
+1952,Dr. Dom Câmara,M,47,Logística,Fernanda Nunes,2289.38,2018-08-05,False
+1953,Lucas Teixeira,M,25,Operações,Carlos Silva,4855.72,2024-12-07,True
+1954,Theo Araújo,M,28,TI,Pedro Alves,7317.84,2025-03-30,False
+1955,Isaque Moura,M,29,Financeiro,Roberto Lima,6736.51,2018-08-04,False
+1956,Dr. Vitor Gabriel Pereira,M,48,Administrativo,Ana Souza,2494.64,2021-08-04,True
+1957,Henry Gabriel Vasconcelos,M,18,RH,Juliana Costa,2173.45,2025-01-29,False
+1958,Heitor Pacheco,M,65,Vendas,Marcos Dias,7519.29,2023-11-12,True
+1959,Dr. Davi Lucas da Mata,M,45,TI,Pedro Alves,6971.19,2024-12-14,True
+1960,Sr. Vitor Gabriel Sales,M,37,Manutenção,Ricardo Borges,4310.3,2020-04-04,False
+1961,Sr. Gael Camargo,M,34,RH,Juliana Costa,4824.85,2019-03-12,True
+1962,Maria Laura Cavalcanti,F,37,Manutenção,Ricardo Borges,3381.42,2021-04-14,True
+1963,Giovanna Martins,F,40,Logística,Fernanda Nunes,4042.73,2018-11-27,False
+1964,Sarah Nogueira,F,41,Vendas,Marcos Dias,2463.08,2023-06-08,False
+1965,Pedro Henrique Silveira,M,40,Vendas,Marcos Dias,5273.5,2019-10-29,True
+1966,Lucca Farias,M,35,Manutenção,Ricardo Borges,7402.7,2024-05-28,False
+1967,Luana Cassiano,F,33,Manutenção,Ricardo Borges,1559.28,2026-02-16,False
+1968,Ana Clara Machado,F,33,RH,Juliana Costa,7366.58,2025-07-10,True
+1969,Caio da Mata,M,33,TI,Pedro Alves,3787.14,2019-12-12,True
+1970,Srta. Ágatha Rezende,F,46,TI,Pedro Alves,6602.25,2018-05-08,True
+1971,Joana Cunha,F,40,Administrativo,Ana Souza,3947.4,2023-01-28,True
+1972,Sr. Lucas Gabriel Pimenta,M,18,Financeiro,Roberto Lima,6035.5,2024-06-05,True
+1973,Enzo Gabriel Azevedo,M,41,Vendas,Marcos Dias,1792.04,2024-09-08,False
+1974,Dr. Luiz Fernando Porto,M,36,Administrativo,Ana Souza,4746.32,2019-04-02,True
+1975,Sr. João Lucas Lima,M,34,RH,Juliana Costa,2185.31,2022-03-09,True
+1976,Kamilly Novais,F,31,Vendas,Marcos Dias,7495.44,2019-03-08,False
+1977,Eduardo Jesus,M,46,Operações,Carlos Silva,4369.93,2023-12-27,True
+1978,Dr. Vitor Almeida,M,44,Operações,Carlos Silva,3587.53,2021-04-07,False
+1979,João Pedro Pimenta,M,27,RH,Juliana Costa,3141.22,2018-06-18,True
+1980,Sr. Benício da Mata,M,39,RH,Juliana Costa,4321.41,2026-02-22,True
+1981,Enzo Gabriel Oliveira,M,25,Administrativo,Ana Souza,5589.25,2018-11-19,False
+1982,Liam Monteiro,M,21,TI,Pedro Alves,3837.15,2023-04-26,True
+1983,Jade Vasconcelos,F,28,Administrativo,Ana Souza,2704.48,2018-12-05,True
+1984,Dr. Diogo da Conceição,M,43,Manutenção,Ricardo Borges,6910.62,2025-08-23,False
+1985,Srta. Emanuelly Albuquerque,F,44,Logística,Fernanda Nunes,5520.11,2025-05-21,False
+1986,Lívia Ribeiro,F,40,Administrativo,Ana Souza,4278.83,2021-07-02,False
+1987,João Pedro Fogaça,M,42,Administrativo,Ana Souza,6585.52,2020-05-30,False
+1988,André Cavalcanti,M,40,RH,Juliana Costa,5409.68,2020-10-08,True
+1989,Isabelly Oliveira,F,28,Financeiro,Roberto Lima,4037.77,2019-11-11,True
+1990,Letícia Sousa,F,39,TI,Pedro Alves,1986.05,2021-06-29,True
+1991,Srta. Emilly Pinto,F,43,Financeiro,Roberto Lima,5521.19,2021-04-04,True
+1992,Dra. Maria Sophia Silveira,F,42,Manutenção,Ricardo Borges,5746.01,2025-08-23,False
+1993,Sra. Lorena Mendonça,F,46,RH,Juliana Costa,7272.18,2026-01-09,True
+1994,Dr. Ravi das Neves,M,42,Logística,Fernanda Nunes,3031.51,2026-03-10,True
+1995,Lavínia Barbosa,F,38,Operações,Carlos Silva,7876.86,2026-02-16,True
+1996,Marina da Rosa,F,45,Administrativo,Ana Souza,7652.9,2020-06-08,False
+1997,Milena Oliveira,F,34,Operações,Carlos Silva,4799.43,2024-04-08,False
+1998,Arthur Gabriel Silveira,M,26,Financeiro,Roberto Lima,1639.38,2024-04-16,True
+1999,Zoe Brito,F,33,RH,Juliana Costa,5932.62,2023-02-16,True
+2000,Olivia da Paz,F,27,Operações,Carlos Silva,6476.93,2018-06-15,False
